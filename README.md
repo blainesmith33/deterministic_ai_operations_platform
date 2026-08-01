@@ -1,20 +1,20 @@
-# Deterministic AI Infrastructure & Diagnostics Platform
+# Deterministic AI Operations Platform
 
-**Deterministic AI Infrastructure & Diagnostics Platform (DAIDP)** is a governed AI infrastructure platform that turns probabilistic analysis into policy-controlled, human-authorized, deterministic operations.
+**Deterministic AI Operations Platform (DAIOP)** is a governed platform for turning probabilistic AI analysis into policy-controlled, human-authorized, deterministic operations.
 
-It is designed to let AI observe systems, interpret evidence, and propose actions without allowing the model itself to become the execution authority.
+It is designed to let AI observe systems, interpret evidence, and propose actions without allowing the model itself to become the execution authority. Diagnostics and remediation are its first implemented use case, but the platform is intended to govern a much broader range of consequential technical operations.
 
 > **AI proposes. Humans authorize. Governance executes.**
 
 ## Project status
 
-DAIDP is an active research and development project.
+DAIOP is an active research and development project.
 
 The project is beyond the conceptual stage: it has an early working diagnostic vertical slice, a formal governance architecture, an established capability-registry foundation, policy and approval contracts, and partial execution and audit infrastructure. The complete end-to-end platform is still under development.
 
-DAIDP is **not yet production-ready**. Deterministic execution, fully bound run artifacts, replay verification, cross-platform validation, infrastructure drift detection, and remote execution controls remain incomplete or planned.
+DAIOP is **not yet production-ready**. Deterministic execution, fully bound run artifacts, replay verification, cross-platform validation, infrastructure drift detection, and remote execution controls remain incomplete or planned.
 
-## Why DAIDP exists
+## Why DAIOP exists
 
 AI models are useful for interpreting complicated evidence, recognizing patterns, explaining likely causes, and proposing possible solutions. They are not inherently reliable execution authorities.
 
@@ -27,7 +27,7 @@ An ordinary AI-assisted operations workflow may allow a model to:
 - produce results that cannot be reproduced later;
 - or leave no authoritative record of what was proposed, approved, and executed.
 
-DAIDP addresses this problem by placing deterministic infrastructure around probabilistic AI reasoning.
+DAIOP addresses this problem by placing deterministic operational controls around probabilistic AI reasoning.
 
 The model may analyze and recommend. It may not independently invent and execute arbitrary operations. Every consequential action must be represented by a registered capability, evaluated by policy, explicitly authorized when required, executed through a controlled boundary, and recorded as part of an auditable run.
 
@@ -61,9 +61,9 @@ At every transition, the platform must either produce a valid governed result or
 
 ## What the platform does
 
-### Collects and preserves diagnostic evidence
+### Collects and preserves operational evidence
 
-DAIDP collects technical evidence from local or remote target environments and preserves its provenance. Evidence is treated as part of the run record, not as disposable model context.
+DAIOP collects technical evidence from local or remote target environments and preserves its provenance. Evidence is treated as part of the run record, not as disposable model context. Diagnostic evidence is the first implemented evidence class, not the platform's final boundary.
 
 ### Uses AI for analysis and planning
 
@@ -111,7 +111,7 @@ Replay is intended to verify whether a governed run can be reconstructed and whe
 
 ## What “deterministic” means
 
-DAIDP does not depend on the language model itself being perfectly deterministic.
+DAIOP does not claim that the language model itself is deterministic.
 
 Determinism is established around the model by controlling and recording:
 
@@ -129,7 +129,7 @@ The model may reason probabilistically. The operational system surrounding it mu
 
 ## Architecture
 
-DAIDP is organized into eleven governed subsystems:
+DAIOP is organized into eleven governed subsystems:
 
 | Subsystem | Responsibility | Current maturity |
 |---|---|---|
@@ -195,11 +195,11 @@ The project originated in a local AI-assisted diagnostics workflow that demonstr
 6. execute in dry-run or explicitly authorized modes;
 7. preserve logs and transcripts.
 
-That prototype proved the central concept, but DAIDP has evolved beyond a single diagnostic or computer-repair application. The platform is intended to provide reusable governed execution infrastructure for any technical system in which AI recommendations may lead to consequential operational changes.
+That prototype proved the central concept, but DAIOP has evolved beyond a single diagnostic or computer-repair application. The platform is intended to provide reusable governed operations infrastructure for technical systems in which AI recommendations may lead to consequential changes.
 
 ## Intended use cases
 
-DAIDP is being designed for areas such as:
+DAIOP is being designed for areas such as:
 
 - workstation and server diagnostics;
 - controlled remediation planning;
@@ -215,7 +215,7 @@ The same architecture may eventually support other consequential domains, but ex
 
 ## Security boundary
 
-DAIDP treats model output as untrusted input.
+DAIOP treats model output as untrusted input.
 
 The intended execution boundary prohibits:
 
@@ -245,7 +245,7 @@ The immediate engineering priorities are:
 
 ## Contributing
 
-DAIDP is currently under active architectural and implementation development. Contribution guidance, development-environment instructions, testing requirements, and governance procedures will be added as the repository is prepared for external collaboration.
+DAIOP is currently under active architectural and implementation development. Contribution guidance, development-environment instructions, testing requirements, and governance procedures will be added as the repository is prepared for external collaboration.
 
 Changes affecting capability contracts, policy semantics, approval rules, execution behavior, artifact schemas, or determinism guarantees should be treated as governance changes—not ordinary implementation details.
 
@@ -255,4 +255,4 @@ No license has been declared in this README. Until a license is added to the rep
 
 ---
 
-**Deterministic AI Infrastructure & Diagnostics Platform** exists to make AI operationally useful without surrendering human authority, evidentiary traceability, or control over consequential action.
+**Deterministic AI Operations Platform** exists to make AI operationally useful without surrendering human authority, evidentiary traceability, or control over consequential action.

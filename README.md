@@ -6,6 +6,8 @@ It is designed to let AI observe systems, interpret evidence, and propose action
 
 > **AI proposes. Humans authorize. Governance executes.**
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. Implementation and validation claims below refer to historical project work; source and test evidence have not yet been consolidated here.
+
 ## Project status
 
 DAIOP is an active research and development project.

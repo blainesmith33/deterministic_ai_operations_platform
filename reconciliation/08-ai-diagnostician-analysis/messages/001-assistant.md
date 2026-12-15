@@ -1,0 +1,1 @@
+I’m going to analyze only the conversations belonging to the Ai Diagnostician project, keeping unrelated systems and similarly named projects out of scope. I’m using the Personal Context skill because your request depends on reconstructing the project’s prior design decisions and actual progress from its chat history.

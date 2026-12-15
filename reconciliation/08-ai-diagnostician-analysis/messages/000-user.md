@@ -1,0 +1,1 @@
+please do an analysis of the chats in this project and provide me with a detailed explanation of what this is, what it does, and how far along is it

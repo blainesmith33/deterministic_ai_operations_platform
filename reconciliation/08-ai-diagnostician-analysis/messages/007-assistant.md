@@ -1,0 +1,1 @@
+I can compare them, but I want to base the answer on the actual depth and recency of each project’s chat history—not assume the newer-named project is automatically more complete. I’m using the Personal Context skill because this depends on comparing two separate project histories and determining which one contains the authoritative design record.

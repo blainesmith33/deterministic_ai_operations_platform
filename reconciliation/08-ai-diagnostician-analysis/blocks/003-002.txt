@@ -1,0 +1,10 @@
+data/runs/<RUN_ID>/
+├── metadata.json
+├── diagnostics.json
+├── analysis.json
+├── capabilities.json
+├── plan.json
+├── approvals.json
+├── events.jsonl
+├── transcript.log
+└── hashes.json

@@ -1,0 +1,1 @@
+so I DO have two projects right now that are the same thing? Ai Diagnostician, and Deterministic AI Operations Platform?

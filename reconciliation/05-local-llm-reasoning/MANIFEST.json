@@ -1,0 +1,76 @@
+{
+  "conversation": "5. Local LLM & Reasoning",
+  "conversation_id": "696d3ec7-5740-8330-80cf-9c9b0e932c7f",
+  "source_markdown": "exported chats/5. Local LLM & Reasoning_696d3ec7-5740-8330-80cf-9c9b0e932c7f.md",
+  "source_markdown_blob": "1f46c1f72a518351e464cea58ebe361ac26643ba",
+  "source_raw_json": "exported chats/5. Local LLM & Reasoning_696d3ec7-5740-8330-80cf-9c9b0e932c7f.raw.json",
+  "source_raw_blob": "40415e4b635d549c93bfb43c4957ad214423decd",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "All five active visible messages were read and matched to raw JSON. Recovered the reasoning-layer scope, user requirements and full Non-Negotiable I/O specification. No actual model schema, grammar, repair prompt, runtime changes or model tests are provided here.",
+  "graph": {
+    "nodes": 8,
+    "active": 6,
+    "visible": 5,
+    "matched": 5,
+    "raw_only": 0,
+    "alternate_visible": 2
+  },
+  "payload_count": 5,
+  "entries": [
+    {
+      "path": "messages/000-user.md",
+      "kind": "historical-message",
+      "source_message_id": "82f2ecb4-5100-4248-b1b7-37717552b89f",
+      "source_markdown_lines": [
+        12,
+        34
+      ],
+      "role": "user",
+      "characters": 275
+    },
+    {
+      "path": "messages/001-user.md",
+      "kind": "historical-message",
+      "source_message_id": "648cd24f-dd99-4ae7-b97d-7e7806966497",
+      "source_markdown_lines": [
+        38,
+        53
+      ],
+      "role": "user",
+      "characters": 484
+    },
+    {
+      "path": "messages/002-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "b3c9431f-22ad-4456-ad9d-f9fd981b035e",
+      "source_markdown_lines": [
+        57,
+        96
+      ],
+      "role": "assistant",
+      "characters": 1270
+    },
+    {
+      "path": "messages/003-user.md",
+      "kind": "historical-message",
+      "source_message_id": "92b5291e-2323-479d-ac39-f30c33753cfc",
+      "source_markdown_lines": [
+        100,
+        117
+      ],
+      "role": "user",
+      "characters": 502
+    },
+    {
+      "path": "messages/004-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "956bf42b-c9ba-4f5d-b1d4-30ec89e96283",
+      "source_markdown_lines": [
+        121,
+        221
+      ],
+      "role": "assistant",
+      "characters": 4541
+    }
+  ]
+}

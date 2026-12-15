@@ -22,9 +22,9 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | 3c. Execution Engine & Remote Ops | First-pass complete | [03c-execution-engine-remote-ops](03c-execution-engine-remote-ops/FINDINGS.md) |
 | 4. Hardware & System Diagnostics | First-pass complete | [04-hardware-system-diagnostics](04-hardware-system-diagnostics/FINDINGS.md) |
 | 5. Local LLM & Reasoning | First-pass complete | [05-local-llm-reasoning](05-local-llm-reasoning/FINDINGS.md) |
-| 6. UX, Workflow & Professional Use | Next | Pending |
-| 7. Knowledge Base & Learning | Pending | Pending |
+| 6. UX, Workflow & Professional Use | First-pass complete | [06-ux-workflow-professional-use](06-ux-workflow-professional-use/FINDINGS.md) |
+| 7. Knowledge Base & Learning | Next | Pending |
 | Ai Diagnostician Analysis | Pending | Pending |
 | Patent Creation Costs US | Pending (ancillary context) | Pending |
 
-8/12 first-pass conversations completed. 534 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: 6.
+9/12 first-pass conversations completed. 542 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: 7.

@@ -1,0 +1,13 @@
+{
+  "event_type": "capability_approved",
+  "run_id": "2026-01-18T...Z-hostX",
+  "capability_id": "FSCK_REPAIR",
+  "capability_hash": "sha256:...",
+  "operator": { "name": "Blaine", "role": "owner" },
+  "typed_phrase_hash": "sha256:...", 
+  "typed_phrase_policy_id": "approval_phrase_v1",
+  "reason": "repair",
+  "timestamp": "2026-01-18T21:05:12Z",
+  "ui_session_id": "...",
+  "client_ip_redacted": true
+}

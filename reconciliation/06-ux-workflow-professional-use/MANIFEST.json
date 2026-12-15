@@ -1,0 +1,109 @@
+{
+  "conversation": "6. UX, Workflow & Professional Use",
+  "conversation_id": "696d420f-7748-832f-adf7-3c2a36743274",
+  "source_markdown": "exported chats/6. UX, Workflow & Professional Use_696d420f-7748-832f-adf7-3c2a36743274.md",
+  "source_markdown_blob": "011518399859bb44b1d00b31cd57272b51ee8016",
+  "source_raw_json": "exported chats/6. UX, Workflow & Professional Use_696d420f-7748-832f-adf7-3c2a36743274.raw.json",
+  "source_raw_blob": "b3969c5505943ce53025258ac240029e44493f32",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "Reviewed all eight active visible messages and raw graph. Preserved user requirements, complete two-output report product specification, dashboard v1 specification and illustrative approval record. These are proposed designs, not an implemented dashboard, certified report system or validated legal evidence product.",
+  "graph": {
+    "nodes": 12,
+    "active": 11,
+    "visible": 8,
+    "matched": 8,
+    "raw_only": 0,
+    "alternate_visible": 1
+  },
+  "payload_count": 8,
+  "entries": [
+    {
+      "path": "messages/001-user.md",
+      "kind": "historical-message",
+      "source_message_id": "1b7fb024-9128-49bd-a60d-5e99d0e68a54",
+      "source_markdown_lines": [
+        16,
+        34
+      ],
+      "role": "user",
+      "characters": 234
+    },
+    {
+      "path": "messages/002-user.md",
+      "kind": "historical-message",
+      "source_message_id": "b2acb5a5-9aba-42cf-8c8b-df61c8d543a3",
+      "source_markdown_lines": [
+        38,
+        64
+      ],
+      "role": "user",
+      "characters": 460
+    },
+    {
+      "path": "messages/003-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "1f7026a6-d5df-4bcc-a259-306b50212727",
+      "source_markdown_lines": [
+        68,
+        174
+      ],
+      "role": "assistant",
+      "characters": 2539
+    },
+    {
+      "path": "messages/004-user.md",
+      "kind": "historical-message",
+      "source_message_id": "eac1cee2-b01d-4f6d-8871-dd5bb06f7bcd",
+      "source_markdown_lines": [
+        178,
+        193
+      ],
+      "role": "user",
+      "characters": 512
+    },
+    {
+      "path": "messages/005-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "9b1b32d6-76d1-48c9-872b-e081d6bda72f",
+      "source_markdown_lines": [
+        197,
+        408
+      ],
+      "role": "assistant",
+      "characters": 4491
+    },
+    {
+      "path": "messages/006-user.md",
+      "kind": "historical-message",
+      "source_message_id": "5e3900e7-cd81-4ddb-989e-c91a1ad782ce",
+      "source_markdown_lines": [
+        412,
+        448
+      ],
+      "role": "user",
+      "characters": 608
+    },
+    {
+      "path": "messages/007-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "4657c30e-b7d5-480c-8fc0-a42484581946",
+      "source_markdown_lines": [
+        452,
+        658
+      ],
+      "role": "assistant",
+      "characters": 7432
+    },
+    {
+      "path": "blocks/007-000.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4657c30e-b7d5-480c-8fc0-a42484581946",
+      "source_message_relative_lines": [
+        98,
+        112
+      ],
+      "language": "json",
+      "characters": 405
+    }
+  ]
+}

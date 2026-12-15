@@ -1,0 +1,13 @@
+(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m capabilities.registry --validate
+OK: capability_registry.json passes built-in safety validation
+(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m capabilities.registry --validate-strict
+VALIDATION FAILED (jsonschema): 'sudo' should not be valid under {'pattern': '^sudo$'}
+
+Failed validating 'not' in schema['items']['properties']['steps']['items']['allOf'][1]['then']['properties']['argv']['items']:
+    {'not': {'pattern': '^sudo$'}}
+
+On instance[4]['steps'][4]['argv'][0]:
+    'sudo'
+(1)(deck@steamdeck ai-agent)$ 
+
+ok, now that we have this part done, we need to review the important things from this chat, what has been done, what still needs to be done in this chat, and I need a copy/paste block to start a new 2b. Safety, Capabilities & Approval chat. because this one is getting too slow

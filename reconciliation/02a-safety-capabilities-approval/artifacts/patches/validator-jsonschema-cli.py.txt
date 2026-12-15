@@ -1,0 +1,44 @@
+if __name__ == "__main__":
+    import argparse
+    import json
+    import os
+    import sys
+
+    try:
+        import jsonschema
+    except ImportError:
+        print("ERROR: jsonschema is not installed. Run: python -m pip install jsonschema", file=sys.stderr)
+        sys.exit(2)
+
+    parser = argparse.ArgumentParser(prog="python -m capabilities.registry")
+    parser.add_argument("--validate", action="store_true", help="Validate capability_registry.json against capability_registry.schema.json")
+    args = parser.parse_args()
+
+    if args.validate:
+        here = os.path.dirname(__file__)
+        registry_path = os.path.join(here, "capability_registry.json")
+        schema_path = os.path.join(here, "capability_registry.schema.json")
+
+        if not os.path.exists(registry_path):
+            print(f"ERROR: Missing registry file: {registry_path}", file=sys.stderr)
+            sys.exit(2)
+        if not os.path.exists(schema_path):
+            print(f"ERROR: Missing schema file: {schema_path}", file=sys.stderr)
+            sys.exit(2)
+
+        with open(registry_path, "r", encoding="utf-8") as f:
+            registry = json.load(f)
+        with open(schema_path, "r", encoding="utf-8") as f:
+            schema = json.load(f)
+
+        try:
+            jsonschema.validate(instance=registry, schema=schema)
+        except jsonschema.ValidationError as e:
+            print("VALIDATION FAILED:", file=sys.stderr)
+            print(e.message, file=sys.stderr)
+            if e.path:
+                print("At:", " / ".join(str(p) for p in e.path), file=sys.stderr)
+            sys.exit(1)
+
+        print("OK: capability_registry.json conforms to capability_registry.schema.json")
+        sys.exit(0)

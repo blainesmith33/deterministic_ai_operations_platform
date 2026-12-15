@@ -1,0 +1,9 @@
+[RED CAPABILITY AUTHORIZATION]
+Operator: Blaine Smith
+Auth Method: Local Console
+Capability: FIRMWARE_UPDATE_EC
+Risk: Irreversible hardware modification
+Phrase Entered: "AUTHORIZE"
+Timestamp: 2026-01-18T21:17:03Z
+Evidence: EC_VERSION_PRE_1.12 (hash: …)
+Second Factor: N/A (single-operator mode)

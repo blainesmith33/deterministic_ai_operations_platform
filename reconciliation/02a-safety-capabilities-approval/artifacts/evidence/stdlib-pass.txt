@@ -1,0 +1,4 @@
+(2)(deck@steamdeck ai-agent)$ cd /home/deck/ai-computer-diagnostician/ai-agent
+PYTHONPATH=. python -m capabilities.registry --validate
+OK: capability_registry.json passes built-in safety validation
+(deck@steamdeck ai-agent)$ 

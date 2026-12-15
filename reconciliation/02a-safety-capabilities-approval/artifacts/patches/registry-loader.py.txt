@@ -1,0 +1,11 @@
+import json
+import os
+
+def load_registry() -> list[dict]:
+    here = os.path.dirname(__file__)
+    path = os.path.join(here, "capability_registry.json")
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+def all_capability_ids() -> list[str]:
+    return [c["capability_id"] for c in load_registry()]

@@ -1,0 +1,6 @@
+    approval_errors = validate_approval_files()
+    if approval_errors:
+        lines = ["VALIDATION FAILED (approval policy/contract):"]
+        for item in approval_errors:
+            lines.append(f" - {item.path}: {item.message}")
+        return 1, "\n".join(lines)

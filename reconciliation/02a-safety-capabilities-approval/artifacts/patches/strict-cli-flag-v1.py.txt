@@ -1,0 +1,2 @@
+    ap.add_argument("--validate-strict", action="store_true",
+                    help="Validate capability_registry.json using jsonschema + built-in safety checks (venv)")

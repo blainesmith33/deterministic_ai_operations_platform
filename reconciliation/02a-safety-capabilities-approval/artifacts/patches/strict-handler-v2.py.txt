@@ -1,0 +1,7 @@
+if args.validate_strict:
+    code, msg = validate_files_strict()
+    if code == 0:
+        print(msg)
+    else:
+        print(msg, file=sys.stderr)
+    return code

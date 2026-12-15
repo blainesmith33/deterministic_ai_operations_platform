@@ -1,0 +1,8 @@
+{
+  "capability_id": "FSCK_REPAIR",
+  "risk_tier": "red",
+  "approval_ritual": "explicit_phrase",
+  "authorization_phrase": "AUTHORIZE",
+  "cooldown_seconds": 10,
+  "dual_control_capable": true
+}

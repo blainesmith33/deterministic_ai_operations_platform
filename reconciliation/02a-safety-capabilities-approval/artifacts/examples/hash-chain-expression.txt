@@ -1,0 +1,1 @@
+H_n = SHA256(H_{n-1} || record_n)

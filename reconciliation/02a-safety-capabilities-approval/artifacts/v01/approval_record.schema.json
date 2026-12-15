@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Diagnostician Approval Record",
+  "description": "Forensic, non-repudiable record of human authorization for a capability execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_version",
+    "capability_id",
+    "capability_version",
+    "risk_tier",
+    "approval_class",
+    "ritual_used",
+    "operator",
+    "authorization",
+    "timestamps",
+    "evidence_binding",
+    "policy_versions",
+    "environment"
+  ],
+  "properties": {
+    "record_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+
+    "capability_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]{2,64}$"
+    },
+
+    "capability_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+
+    "risk_tier": {
+      "type": "string",
+      "enum": ["green", "yellow", "red"]
+    },
+
+    "approval_class": {
+      "type": "string",
+      "enum": ["auto", "human_confirm", "explicit_phrase", "dual_control"]
+    },
+
+    "ritual_used": {
+      "type": "string",
+      "enum": ["press_enter", "typed_selection", "typed_phrase", "dual_control_phrase"]
+    },
+
+    "operator": {
+      "type": "object",
+      "required": ["operator_id", "auth_method"],
+      "additionalProperties": false,
+      "properties": {
+        "operator_id": { "type": "string", "minLength": 1 },
+        "display_name": { "type": "string" },
+        "auth_method": {
+          "type": "string",
+          "enum": ["local_console", "ssh_key", "hardware_token", "sso", "api_token"]
+        },
+        "role": {
+          "type": "string",
+          "enum": ["technician", "admin", "supervisor", "client"]
+        }
+      }
+    },
+
+    "authorization": {
+      "type": "object",
+      "required": ["phrase_required", "phrase_entered", "phrase_hash", "acknowledged_risks"],
+      "additionalProperties": false,
+      "properties": {
+        "phrase_required": { "type": "boolean" },
+        "phrase_entered": { "type": "string" },
+        "phrase_hash": { "type": "string" },
+        "acknowledged_risks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        }
+      }
+    },
+
+    "timestamps": {
+      "type": "object",
+      "required": ["approval_utc", "approval_monotonic", "execution_start_utc"],
+      "additionalProperties": false,
+      "properties": {
+        "approval_utc": { "type": "string", "format": "date-time" },
+        "approval_monotonic": { "type": "number" },
+        "execution_start_utc": { "type": "string", "format": "date-time" },
+        "execution_end_utc": { "type": "string", "format": "date-time" }
+      }
+    },
+
+    "evidence_binding": {
+      "type": "object",
+      "required": ["evidence_ids", "evidence_hashes"],
+      "additionalProperties": false,
+      "properties": {
+        "evidence_ids": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "evidence_hashes": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+
+    "policy_versions": {
+      "type": "object",
+      "required": ["safety_constitution", "capability_registry", "approval_policy", "approval_contract"],
+      "additionalProperties": false,
+      "properties": {
+        "safety_constitution": { "type": "string" },
+        "capability_registry": { "type": "string" },
+        "approval_policy": { "type": "string" },
+        "approval_contract": { "type": "string" }
+      }
+    },
+
+    "environment": {
+      "type": "object",
+      "required": ["host_id", "os", "kernel", "remote_session"],
+      "additionalProperties": false,
+      "properties": {
+        "host_id": { "type": "string" },
+        "os": { "type": "string" },
+        "kernel": { "type": "string" },
+        "remote_session": { "type": "boolean" }
+      }
+    }
+  },
+
+  "allOf": [
+    {
+      "if": {
+        "properties": { "risk_tier": { "const": "red" } }
+      },
+      "then": {
+        "properties": {
+          "authorization": {
+            "properties": {
+              "phrase_required": { "const": true }
+            }
+          }
+        },
+        "required": ["authorization"]
+      }
+    }
+  ]
+}

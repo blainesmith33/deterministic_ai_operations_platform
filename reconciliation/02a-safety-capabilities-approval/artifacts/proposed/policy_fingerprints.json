@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "fingerprint_algorithm": "sha256",
+  "artifacts": {
+    "safety_constitution": {
+      "path": "../SAFETY_CONSTITUTION.md",
+      "hash": ""
+    },
+    "capability_registry": {
+      "path": "./capability_registry.json",
+      "hash": ""
+    },
+    "approval_policy": {
+      "path": "./approval_policy.json",
+      "hash": ""
+    },
+    "approval_contract": {
+      "path": "./approval_contract.json",
+      "hash": ""
+    },
+    "approval_record_schema": {
+      "path": "./approval_record.schema.json",
+      "hash": ""
+    }
+  }
+}

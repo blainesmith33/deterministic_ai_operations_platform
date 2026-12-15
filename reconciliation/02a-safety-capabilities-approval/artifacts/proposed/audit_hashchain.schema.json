@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Diagnostician Audit Hash Chain Record",
+  "description": "Tamper-evident append-only audit chain record for forensic defensibility.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "chain_version",
+    "algorithm",
+    "record_index",
+    "prev_hash",
+    "record_hash",
+    "timestamp_utc",
+    "event_type",
+    "payload_ref"
+  ],
+  "properties": {
+    "chain_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "algorithm": {
+      "type": "string",
+      "enum": ["sha256"]
+    },
+    "record_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "prev_hash": {
+      "type": "string",
+      "description": "Hex hash of previous record (genesis uses all-zero).",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "record_hash": {
+      "type": "string",
+      "description": "Hex hash of canonicalized (prev_hash || payload_bytes || metadata) per spec.",
+      "pattern": "^[0-9a-fA-F]{64}$"
+    },
+    "timestamp_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "PLAN_PROPOSED",
+        "APPROVAL_GRANTED",
+        "STEP_STARTED",
+        "STEP_FINISHED",
+        "VERIFICATION_PASSED",
+        "VERIFICATION_FAILED",
+        "RUN_ABORTED",
+        "RUN_COMPLETED"
+      ]
+    },
+    "payload_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "payload_hash"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 },
+        "payload_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        }
+      }
+    }
+  }
+}

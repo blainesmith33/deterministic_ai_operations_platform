@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "binding_rules": [
+    {
+      "if": {
+        "risk_tier": "green"
+      },
+      "then": {
+        "allowed_approval_classes": ["auto", "human_confirm"],
+        "required_ritual": "press_enter",
+        "operator_phrase_required": false,
+        "dual_control_allowed": false,
+        "cooldown_seconds": 0,
+        "audit_level": "standard"
+      }
+    },
+    {
+      "if": {
+        "risk_tier": "yellow"
+      },
+      "then": {
+        "allowed_approval_classes": ["human_confirm"],
+        "required_ritual": "typed_selection",
+        "operator_phrase_required": false,
+        "dual_control_allowed": false,
+        "cooldown_seconds": 0,
+        "audit_level": "elevated"
+      }
+    },
+    {
+      "if": {
+        "risk_tier": "red"
+      },
+      "then": {
+        "allowed_approval_classes": ["explicit_phrase", "dual_control"],
+        "required_ritual": "typed_phrase",
+        "required_phrase": "AUTHORIZE",
+        "operator_phrase_required": true,
+        "dual_control_allowed": true,
+        "cooldown_seconds": 5,
+        "audit_level": "forensic",
+        "non_repudiation_required": true,
+        "human_attribution_required": true,
+        "timestamp_required": true,
+        "evidence_binding_required": true,
+        "legal_disclosure_required": true
+      }
+    }
+  ]
+}

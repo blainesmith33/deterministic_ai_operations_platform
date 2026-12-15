@@ -1,0 +1,30 @@
+{
+  "capability_id": "BATTERY_CALIBRATION",
+  "preconditions": [
+    "on_ac_power == true",
+    "battery_level between 20% and 80%"
+  ],
+  "steps": [
+    {
+      "step_id": "collect_upower",
+      "cmd": "upower -d",
+      "needs_sudo": false,
+      "remote_ok": true,
+      "timeout": 10,
+      "expected_exit_codes": [0]
+    },
+    {
+      "step_id": "discharge_cycle_note",
+      "cmd": "echo 'User instructed to discharge to 5%'",
+      "needs_sudo": false,
+      "remote_ok": true
+    }
+  ],
+  "postconditions": [
+    "battery_full_charge_capacity_updated"
+  ],
+  "verification": [
+    "upower -d shows new energy-full value"
+  ],
+  "risk_disclosure": "This procedure may temporarily reduce battery lifespan during calibration cycles."
+}

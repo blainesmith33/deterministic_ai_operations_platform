@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-diagnostician.local/schemas/capability_registry.schema.json",
+  "title": "AI Diagnostician Capability Registry",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/capability" },
+
+  "$defs": {
+    "capability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "capability_id",
+        "version",
+        "risk_tier",
+        "destructive",
+        "requires_sudo",
+        "remote_safe",
+        "reversible",
+        "legal_to_propose",
+        "evidence_required",
+        "approval_class",
+        "risk_disclosure",
+        "preconditions",
+        "steps",
+        "postconditions",
+        "verification"
+      ],
+      "properties": {
+        "capability_id": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]{2,64}$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+$"
+        },
+
+        "risk_tier": {
+          "type": "string",
+          "enum": ["green", "yellow", "red"]
+        },
+        "destructive": { "type": "boolean" },
+        "requires_sudo": { "type": "boolean" },
+        "remote_safe": { "type": "boolean" },
+        "reversible": { "type": "boolean" },
+        "legal_to_propose": { "type": "boolean" },
+
+        "evidence_required": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+
+        "approval_class": {
+          "type": "string",
+          "enum": ["auto", "human_confirm", "explicit_phrase", "dual_control"]
+        },
+
+        "risk_disclosure": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1000
+        },
+
+        "preconditions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/step" }
+        },
+
+        "postconditions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+
+        "verification": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      },
+
+      "allOf": [
+        {
+          "if": { "properties": { "risk_tier": { "const": "green" } }, "required": ["risk_tier"] },
+          "then": {
+            "properties": { "approval_class": { "enum": ["auto", "human_confirm"] } }
+          }
+        },
+        {
+          "if": { "properties": { "risk_tier": { "const": "red" } }, "required": ["risk_tier"] },
+          "then": {
+            "properties": {
+              "approval_class": { "enum": ["explicit_phrase", "dual_control"] },
+              "remote_safe": { "const": false }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "requires_sudo": { "const": true } }, "required": ["requires_sudo"] },
+          "then": {
+            "properties": {
+              "steps": {
+                "contains": {
+                  "type": "object",
+                  "required": ["needs_sudo"],
+                  "properties": { "needs_sudo": { "const": true } }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "step_id",
+        "cmd",
+        "needs_sudo",
+        "remote_ok",
+        "timeout_seconds",
+        "expected_exit_codes",
+        "artifacts",
+        "evidence_outputs"
+      ],
+      "properties": {
+        "step_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{2,64}$"
+        },
+        "cmd": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "needs_sudo": { "type": "boolean" },
+        "remote_ok": { "type": "boolean" },
+        "timeout_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7200
+        },
+        "expected_exit_codes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "integer", "minimum": 0, "maximum": 255 },
+          "uniqueItems": true
+        },
+        "artifacts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "evidence_outputs": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        }
+      },
+
+      "allOf": [
+        {
+          "if": { "properties": { "needs_sudo": { "const": true } }, "required": ["needs_sudo"] },
+          "then": { "properties": { "cmd": { "pattern": "^sudo\\s" } } }
+        }
+      ]
+    }
+  }
+}

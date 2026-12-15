@@ -1,0 +1,18 @@
+{
+  "green": {
+    "approval_class": "auto",
+    "ritual": "press_enter",
+    "description": "Informational or reversible actions."
+  },
+  "yellow": {
+    "approval_class": "human_confirm",
+    "ritual": "typed_selection",
+    "description": "State-changing, low risk."
+  },
+  "red": {
+    "approval_class": "explicit_phrase",
+    "ritual": "typed_phrase",
+    "required_phrase": "AUTHORIZE",
+    "description": "Potentially destructive or irreversible actions."
+  }
+}

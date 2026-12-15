@@ -1,0 +1,692 @@
+{
+  "conversation": "2a. Safety, Capabilities & Approval",
+  "conversation_id": "696d3fb0-3ff0-8333-8992-76a8f374142a",
+  "source_commit": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "source_markdown_blob": "2beb08105b4352f411fce93f2c60397200ccc18a",
+  "source_raw_blob": "a4ccc79d580206b6e3789efde42dd9f925f43ca0",
+  "raw_nodes": 105,
+  "active_nodes": 103,
+  "alternate_nodes": 2,
+  "visible_text_messages": 87,
+  "matched_visible_text_messages": 87,
+  "raw_only": "One multimodal screenshot lead (asset not available as binary), two alternate nodes (user punctuation only and empty assistant); no separate project source payloads. Ancillary model metadata excluded.",
+  "artifact_extraction": "Exact fenced inner text or exact raw visible message text. Fenced blocks omit markdown fence delimiters, and no final newline is manufactured. Repeated identical instruction blocks and ordinary shell navigation excluded; see original sources. Do not execute archival source.",
+  "artifacts": [
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/capability-metadata.json",
+      "source_message_id": "95fdb11c-f35a-4203-b622-d6cc075a7dad",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        76,
+        87
+      ],
+      "kind": "fenced_payload",
+      "classification": "example",
+      "historical_path": "",
+      "characters": 308
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/battery-capability.json",
+      "source_message_id": "fbd01952-56c0-4020-8668-52e2cb099f39",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        182,
+        191
+      ],
+      "kind": "fenced_payload",
+      "classification": "example",
+      "historical_path": "",
+      "characters": 266
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/battery-plan.json",
+      "source_message_id": "fbd01952-56c0-4020-8668-52e2cb099f39",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        199,
+        228
+      ],
+      "kind": "fenced_payload",
+      "classification": "example",
+      "historical_path": "",
+      "characters": 742
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/red-risk-metadata.json",
+      "source_message_id": "97e87123-2992-483c-a826-d9a041f240f7",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        985,
+        992
+      ],
+      "kind": "fenced_payload",
+      "classification": "example",
+      "historical_path": "",
+      "characters": 195
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/approval-transcript.txt",
+      "source_message_id": "97e87123-2992-483c-a826-d9a041f240f7",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1010,
+        1015
+      ],
+      "kind": "fenced_payload",
+      "classification": "illustrative transcript, not observed run",
+      "historical_path": "",
+      "characters": 145
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/run-artifact-layout.txt",
+      "source_message_id": "65220961-b901-4924-8c0e-6dd1ad07f3a5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1135,
+        1143
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed structure",
+      "historical_path": "",
+      "characters": 136
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/hash-chain-expression.txt",
+      "source_message_id": "65220961-b901-4924-8c0e-6dd1ad07f3a5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1151,
+        1151
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed algorithm",
+      "historical_path": "",
+      "characters": 33
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/red-authorization-transcript.txt",
+      "source_message_id": "65220961-b901-4924-8c0e-6dd1ad07f3a5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1173,
+        1181
+      ],
+      "kind": "fenced_payload",
+      "classification": "illustrative transcript, not observed run",
+      "historical_path": "",
+      "characters": 294
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/SAFETY_CONSTITUTION.md",
+      "source_message_id": "25954f07-39fc-46ed-82e7-ace636c6a312",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1370,
+        1487
+      ],
+      "kind": "fenced_payload",
+      "classification": "full draft; user reported creation",
+      "historical_path": "ai-agent/SAFETY_CONSTITUTION.md",
+      "characters": 4522
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/examples/capability-template.json",
+      "source_message_id": "25bdc2c3-d4fa-495a-82bd-f5b3787ac178",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1566,
+        1599
+      ],
+      "kind": "fenced_payload",
+      "classification": "template",
+      "historical_path": "",
+      "characters": 636
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/capability_registry.json",
+      "source_message_id": "e6bb0734-768d-4357-a4f6-b4429b2d75f3",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1669,
+        1977
+      ],
+      "kind": "fenced_payload",
+      "classification": "full five-capability cmd-based historical draft",
+      "historical_path": "ai-agent/capabilities/capability_registry.json",
+      "characters": 9913
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/capability_registry.schema.json",
+      "source_message_id": "1d8d902f-fd97-4bb6-b003-f49af10a7757",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2082,
+        2260
+      ],
+      "kind": "fenced_payload",
+      "classification": "full cmd-based schema draft",
+      "historical_path": "ai-agent/capabilities/capability_registry.schema.json",
+      "characters": 4800
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/validator-jsonschema-cli.py.txt",
+      "source_message_id": "fc9a2a92-780a-4086-af08-83b4f91fbbec",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2457,
+        2500
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical append-only patch, not standalone runtime",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 1709
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/validator-stdlib-cli.py.txt",
+      "source_message_id": "c51542f6-7fed-484c-a107-1dd47acf85b0",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2591,
+        2715
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical append-only patch, not standalone runtime",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 5324
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/validator-minimal-json-cli.py.txt",
+      "source_message_id": "b92e78fa-e501-4be6-b1f2-51aea8e4c308",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2771,
+        2796
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical alternative patch; only parses JSON",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 769
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/registry-loader.py.txt",
+      "source_message_id": "6a60d0e0-c019-4290-b08c-8330c1fc7013",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2921,
+        2931
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical proposed loader snippet",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 326
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v02/registry.py",
+      "source_message_id": "335070b3-6002-403e-ade2-c4af39fa0c50",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2971,
+        3315
+      ],
+      "kind": "fenced_payload",
+      "classification": "assistant full cmd-based replacement; user reported replacing contents",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 11755
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/approval_policy.json",
+      "source_message_id": "77edc169-0621-4e2d-b2fe-aa03a3825c59",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3578,
+        3595
+      ],
+      "kind": "fenced_payload",
+      "classification": "initial draft, green auto class; user reported creating file",
+      "historical_path": "ai-agent/capabilities/approval_policy.json",
+      "characters": 468
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/approval_contract.json",
+      "source_message_id": "9579d83c-9f8a-4364-9b36-9582d1cfa483",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3642,
+        3672
+      ],
+      "kind": "fenced_payload",
+      "classification": "initial binding rules draft",
+      "historical_path": "ai-agent/capabilities/approval_contract.json",
+      "characters": 792
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v02/approval_policy.json",
+      "source_message_id": "5cf8cf74-7fa7-49a3-86b1-b3cc40d7e51c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3741,
+        3764
+      ],
+      "kind": "fenced_payload",
+      "classification": "full versioned draft",
+      "historical_path": "ai-agent/capabilities/approval_policy.json",
+      "characters": 851
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v02/approval_contract.json",
+      "source_message_id": "5cf8cf74-7fa7-49a3-86b1-b3cc40d7e51c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3779,
+        3828
+      ],
+      "kind": "fenced_payload",
+      "classification": "full versioned draft",
+      "historical_path": "ai-agent/capabilities/approval_contract.json",
+      "characters": 1322
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v01/approval_record.schema.json",
+      "source_message_id": "101bb7c5-99b2-45e7-8161-8d7d5d2b67aa",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3901,
+        4057
+      ],
+      "kind": "fenced_payload",
+      "classification": "full draft schema",
+      "historical_path": "ai-agent/capabilities/approval_record.schema.json",
+      "characters": 4273
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/proposed/policy_fingerprints.json",
+      "source_message_id": "51a0272c-36b7-4adf-8fb8-e84769b964b1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4145,
+        4170
+      ],
+      "kind": "fenced_payload",
+      "classification": "full proposed template with blank hashes; absent in later reported tree",
+      "historical_path": "ai-agent/capabilities/policy_fingerprints.json",
+      "characters": 558
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/proposed/audit_hashchain.schema.json",
+      "source_message_id": "51a0272c-36b7-4adf-8fb8-e84769b964b1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4188,
+        4257
+      ],
+      "kind": "fenced_payload",
+      "classification": "full proposed schema; absent in later reported tree",
+      "historical_path": "ai-agent/capabilities/audit_hashchain.schema.json",
+      "characters": 1742
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/policy-file-loaders.py.txt",
+      "source_message_id": "51a0272c-36b7-4adf-8fb8-e84769b964b1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4282,
+        4290
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 300
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/approval-cross-file-validator.py.txt",
+      "source_message_id": "51a0272c-36b7-4adf-8fb8-e84769b964b1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4296,
+        4374
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 2949
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/cross-file-validation-hook.py.txt",
+      "source_message_id": "51a0272c-36b7-4adf-8fb8-e84769b964b1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4382,
+        4387
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 269
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-cli-flag-v1.py.txt",
+      "source_message_id": "916a8dd9-3419-4941-a216-d920c792377c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5487,
+        5488
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 172
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-validator-v1.py.txt",
+      "source_message_id": "916a8dd9-3419-4941-a216-d920c792377c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5494,
+        5532
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 1269
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-handler-v1.py.txt",
+      "source_message_id": "916a8dd9-3419-4941-a216-d920c792377c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5538,
+        5544
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 191
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-cli-flag-v2.py.txt",
+      "source_message_id": "55e30feb-3804-426c-b702-312f82107431",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5657,
+        5657
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 125
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-validator-v2.py.txt",
+      "source_message_id": "55e30feb-3804-426c-b702-312f82107431",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5668,
+        5709
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch; same as later repeated instruction",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 1369
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-handler-v2.py.txt",
+      "source_message_id": "55e30feb-3804-426c-b702-312f82107431",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5727,
+        5733
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 163
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/patches/strict-cli-flag-v3.py.txt",
+      "source_message_id": "c550df2f-c89a-4c1b-aad2-1dcd40f8c00b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6029,
+        6033
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch formatting variant",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 139
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v04/registry.py",
+      "source_message_id": "4545bff4-d303-4908-8898-42337c00a590",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6466,
+        6888
+      ],
+      "kind": "fenced_payload",
+      "classification": "full strict argv-based replacement; terminal validation followed",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 13703
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/handoff/2b-continuation.md",
+      "source_message_id": "159410a4-e52d-4c58-9e65-88d990cec083",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        7074,
+        7128
+      ],
+      "kind": "fenced_payload",
+      "classification": "exact historical continuation; claims require qualification",
+      "historical_path": null,
+      "characters": 1667
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/capability-authority.md",
+      "source_message_id": "95fdb11c-f35a-4203-b622-d6cc075a7dad",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        63,
+        143
+      ],
+      "kind": "message",
+      "classification": "historical design proposals",
+      "historical_path": null,
+      "characters": 2080
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/capability-plan-contract.md",
+      "source_message_id": "fbd01952-56c0-4020-8668-52e2cb099f39",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        167,
+        306
+      ],
+      "kind": "message",
+      "classification": "historical design proposals",
+      "historical_path": null,
+      "characters": 3035
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/threat-model.md",
+      "source_message_id": "627295f9-dce0-479c-a200-437594b92ce2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        329,
+        474
+      ],
+      "kind": "message",
+      "classification": "historical threat model",
+      "historical_path": null,
+      "characters": 3958
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/risk-taxonomy.md",
+      "source_message_id": "22c361a1-ffde-4353-b0e3-a7fbae365653",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        517,
+        660
+      ],
+      "kind": "message",
+      "classification": "historical risk model",
+      "historical_path": null,
+      "characters": 3338
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/hosted-threat-model.md",
+      "source_message_id": "1c15c019-9404-4c97-9af0-831f31d4d44d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        698,
+        856
+      ],
+      "kind": "message",
+      "classification": "historical deferred design",
+      "historical_path": null,
+      "characters": 4048
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/approval-ritual.md",
+      "source_message_id": "97e87123-2992-483c-a826-d9a041f240f7",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        888,
+        1035
+      ],
+      "kind": "message",
+      "classification": "historical human factors proposal",
+      "historical_path": null,
+      "characters": 3254
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/forensic-defensibility.md",
+      "source_message_id": "65220961-b901-4924-8c0e-6dd1ad07f3a5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1066,
+        1222
+      ],
+      "kind": "message",
+      "classification": "historical audit proposal",
+      "historical_path": null,
+      "characters": 3346
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/design/safety-constitution-roadmap.md",
+      "source_message_id": "81b32fa2-5675-4bff-97c6-ac01ba33fb5a",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1230,
+        1357
+      ],
+      "kind": "message",
+      "classification": "historical roadmap",
+      "historical_path": null,
+      "characters": 3317
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v00/registry.py",
+      "source_message_id": "87251d3e-bedc-4b37-8221-85b21a253d6d",
+      "source_role": "user",
+      "source_markdown_lines": [
+        2876,
+        2897
+      ],
+      "kind": "message",
+      "classification": "user-pasted original Enum source",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 475
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/v03/registry.py",
+      "source_message_id": "d8b7b7ef-8ee0-4f7a-b074-11d9c2afb01c",
+      "source_role": "user",
+      "source_markdown_lines": [
+        6083,
+        6446
+      ],
+      "kind": "message",
+      "classification": "user-pasted actual argv-based file snapshot",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 12258
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/evidence/stdlib-pass.txt",
+      "source_message_id": "9dd2f01b-a20a-4839-af22-8d1659b08ba4",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3523,
+        3526
+      ],
+      "kind": "message",
+      "classification": "user-reported command output; no independent run",
+      "historical_path": null,
+      "characters": 225
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/evidence/historical-ai-agent-tree.txt",
+      "source_message_id": "47ebf8d2-0380-45b2-b2f6-f7d4be3854e8",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4511,
+        5167
+      ],
+      "kind": "message",
+      "classification": "user-pasted tree snapshot; source not present in canonical repo",
+      "historical_path": null,
+      "characters": 20430
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/evidence/venv-observation.txt",
+      "source_message_id": "02d95733-b72d-4e93-b277-f63f5c837d58",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5442,
+        5448
+      ],
+      "kind": "message",
+      "classification": "user terminal output",
+      "historical_path": null,
+      "characters": 359
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/evidence/jsonschema-version.txt",
+      "source_message_id": "6c66e70d-cf74-4578-95f1-4401b08c4b45",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5770,
+        5779
+      ],
+      "kind": "message",
+      "classification": "user terminal output",
+      "historical_path": null,
+      "characters": 771
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/evidence/strict-failure.txt",
+      "source_message_id": "1929a66c-30f8-43d1-bc9a-d21eac0a192e",
+      "source_role": "user",
+      "source_markdown_lines": [
+        6909,
+        6921
+      ],
+      "kind": "message",
+      "classification": "user terminal output: stdlib passed, strict failed",
+      "historical_path": null,
+      "characters": 846
+    },
+    {
+      "path": "reconciliation/02a-safety-capabilities-approval/artifacts/handoff/closing-assessment.md",
+      "source_message_id": "159410a4-e52d-4c58-9e65-88d990cec083",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6925,
+        7144
+      ],
+      "kind": "message",
+      "classification": "historical assistant assessment and backlog; not verification",
+      "historical_path": null,
+      "characters": 6042
+    }
+  ]
+}

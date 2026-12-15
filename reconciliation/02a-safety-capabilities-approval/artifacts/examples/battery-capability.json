@@ -1,0 +1,10 @@
+{
+  "capability_id": "BATTERY_CALIBRATION",
+  "risk_level": "medium",
+  "requires_sudo": false,
+  "destructive": false,
+  "remote_safe": true,
+  "evidence_required": ["battery_wear", "charge_cycles"],
+  "approval_class": "human_confirm",
+  "legal_to_propose": true
+}

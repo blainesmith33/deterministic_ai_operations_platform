@@ -1,0 +1,31 @@
+{
+  "rules": [
+    {
+      "if": { "risk_tier": "green" },
+      "then": {
+        "approval_class_must_be": ["auto", "human_confirm"],
+        "ritual_must_be": "press_enter",
+        "operator_phrase_required": false
+      }
+    },
+    {
+      "if": { "risk_tier": "yellow" },
+      "then": {
+        "approval_class_must_be": ["human_confirm"],
+        "ritual_must_be": "typed_selection",
+        "operator_phrase_required": false
+      }
+    },
+    {
+      "if": { "risk_tier": "red" },
+      "then": {
+        "approval_class_must_be": ["explicit_phrase", "dual_control"],
+        "ritual_must_be": "typed_phrase",
+        "operator_phrase_required": true,
+        "required_phrase": "AUTHORIZE",
+        "cooldown_seconds": 5,
+        "dual_control_supported": true
+      }
+    }
+  ]
+}

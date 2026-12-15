@@ -1,0 +1,9 @@
+run_id/
+  metadata.json
+  approvals.json
+  capabilities.json
+  steps.jsonl
+  evidence/
+  verification/
+  transcript.log
+  hashchain.json

@@ -1,0 +1,39 @@
+def validate_files_strict() -> Tuple[int, str]:
+    # First: jsonschema validation (structural)
+    try:
+        import jsonschema  # type: ignore
+    except Exception as e:
+        return 2, f"ERROR: jsonschema not available in this python env: {e}"
+
+    rpath = registry_path()
+    spath = schema_path()
+
+    if not os.path.exists(rpath):
+        return 2, f"ERROR: Missing registry file: {rpath}"
+    if not os.path.exists(spath):
+        return 2, f"ERROR: Missing schema file: {spath}"
+
+    try:
+        reg = _load_json(rpath)
+    except Exception as e:
+        return 1, f"ERROR: Failed to parse registry JSON: {e}"
+
+    try:
+        sch = _load_json(spath)
+    except Exception as e:
+        return 1, f"ERROR: Failed to parse schema JSON: {e}"
+
+    try:
+        jsonschema.validate(instance=reg, schema=sch)
+    except Exception as e:
+        return 1, f"VALIDATION FAILED (jsonschema): {e}"
+
+    # Second: built-in invariants (constitutional)
+    errors = validate_registry_data(reg)
+    if errors:
+        lines = ["VALIDATION FAILED (built-in invariants):"]
+        for item in errors:
+            lines.append(f" - {item.path}: {item.message}")
+        return 1, "\n".join(lines)
+
+    return 0, "OK: registry passes jsonschema + built-in safety validation"

@@ -1,0 +1,79 @@
+def validate_approval_files() -> List[ValidationErrorItem]:
+    errors: List[ValidationErrorItem] = []
+
+    def err(path: str, msg: str) -> None:
+        errors.append(ValidationErrorItem(path=path, message=msg))
+
+    # Load policy
+    ap_path = approval_policy_path()
+    ac_path = approval_contract_path()
+
+    if not os.path.exists(ap_path):
+        err("approval_policy.json", f"Missing file: {ap_path}")
+        return errors
+    if not os.path.exists(ac_path):
+        err("approval_contract.json", f"Missing file: {ac_path}")
+        return errors
+
+    try:
+        ap = _load_json(ap_path)
+    except Exception as e:
+        err("approval_policy.json", f"Failed to parse JSON: {e}")
+        return errors
+
+    try:
+        ac = _load_json(ac_path)
+    except Exception as e:
+        err("approval_contract.json", f"Failed to parse JSON: {e}")
+        return errors
+
+    # Basic structure expectations
+    tiers = ap.get("risk_tiers")
+    if not isinstance(tiers, dict):
+        err("approval_policy.json.risk_tiers", "Must be an object")
+        return errors
+
+    for tier in ["green", "yellow", "red"]:
+        if tier not in tiers:
+            err("approval_policy.json.risk_tiers", f"Missing tier: {tier}")
+
+    # Enforce red phrase exists and is non-empty
+    red = tiers.get("red", {})
+    req_phrase = red.get("required_phrase")
+    if not isinstance(req_phrase, str) or not req_phrase.strip():
+        err("approval_policy.json.risk_tiers.red.required_phrase", "Must be a non-empty string")
+
+    # Contract must match policy phrase (if present)
+    rules = ac.get("binding_rules")
+    if not isinstance(rules, list) or not rules:
+        err("approval_contract.json.binding_rules", "Must be a non-empty list")
+        return errors
+
+    # find red rule
+    red_rule = None
+    for r in rules:
+        if isinstance(r, dict) and isinstance(r.get("if"), dict) and r["if"].get("risk_tier") == "red":
+            red_rule = r
+            break
+    if red_rule is None:
+        err("approval_contract.json.binding_rules", "Must contain a rule for risk_tier=red")
+        return errors
+
+    then = red_rule.get("then", {})
+    contract_phrase = then.get("required_phrase")
+    if contract_phrase != req_phrase:
+        err("approval_contract.json.binding_rules[red].then.required_phrase",
+            f"Must match approval_policy red required_phrase ({req_phrase!r})")
+
+    # Contract invariants for red
+    allowed = then.get("allowed_approval_classes")
+    if allowed != ["explicit_phrase", "dual_control"]:
+        err("approval_contract.json.binding_rules[red].then.allowed_approval_classes",
+            "RED allowed_approval_classes must be exactly ['explicit_phrase','dual_control']")
+
+    required_ritual = then.get("required_ritual")
+    if required_ritual != "typed_phrase":
+        err("approval_contract.json.binding_rules[red].then.required_ritual",
+            "RED required_ritual must be 'typed_phrase'")
+
+    return errors

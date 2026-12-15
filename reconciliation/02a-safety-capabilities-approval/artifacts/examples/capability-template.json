@@ -1,0 +1,34 @@
+{
+  "capability_id": "",
+  "version": "1.0",
+  "risk_tier": "green|yellow|red",
+  "destructive": false,
+  "requires_sudo": false,
+  "remote_safe": true,
+  "reversible": true,
+  "legal_to_propose": true,
+
+  "evidence_required": [],
+
+  "approval_class": "auto|human_confirm|explicit_phrase|dual_control",
+
+  "risk_disclosure": "",
+
+  "preconditions": [],
+
+  "steps": [
+    {
+      "step_id": "",
+      "cmd": "",
+      "needs_sudo": false,
+      "remote_ok": true,
+      "timeout_seconds": 10,
+      "expected_exit_codes": [0],
+      "artifacts": [],
+      "evidence_outputs": []
+    }
+  ],
+
+  "postconditions": [],
+  "verification": []
+}

@@ -1,0 +1,5 @@
+ap.add_argument(
+    "--validate-strict",
+    action="store_true",
+    help="Validate registry using jsonschema + built-in checks (venv)"
+)

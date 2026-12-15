@@ -1,0 +1,12 @@
+{
+  "capability": "DISK_REPAIR_FSCK",
+  "risk_level": "high",
+  "requires_sudo": true,
+  "destructive": true,
+  "remote_safe": false,
+  "evidence_required": ["smart_status", "mount_state"],
+  "reversible": false,
+  "legal_to_propose": true,
+  "approval_class": "human_explicit",
+  "audit_class": "forensic"
+}

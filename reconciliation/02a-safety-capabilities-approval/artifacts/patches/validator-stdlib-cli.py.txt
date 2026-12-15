@@ -1,0 +1,125 @@
+if __name__ == "__main__":
+    import argparse
+    import json
+    import os
+    import re
+    import sys
+
+    parser = argparse.ArgumentParser(prog="python -m capabilities.registry")
+    parser.add_argument("--validate", action="store_true",
+                        help="Validate capability_registry.json with built-in safety checks (stdlib only)")
+    args = parser.parse_args()
+
+    if not args.validate:
+        parser.print_help()
+        sys.exit(2)
+
+    here = os.path.dirname(__file__)
+    registry_path = os.path.join(here, "capability_registry.json")
+
+    if not os.path.exists(registry_path):
+        print(f"ERROR: Missing registry file: {registry_path}", file=sys.stderr)
+        sys.exit(2)
+
+    with open(registry_path, "r", encoding="utf-8") as f:
+        reg = json.load(f)
+
+    errors = []
+
+    CAP_ID_RE = re.compile(r"^[A-Z][A-Z0-9_]{2,64}$")
+    VER_RE = re.compile(r"^[0-9]+\.[0-9]+$")
+    STEP_ID_RE = re.compile(r"^[a-z][a-z0-9_]{2,64}$")
+    ALLOWED_TIERS = {"green", "yellow", "red"}
+    ALLOWED_APPROVAL = {"auto", "human_confirm", "explicit_phrase", "dual_control"}
+
+    def err(path, msg):
+        errors.append(f"{path}: {msg}")
+
+    if not isinstance(reg, list) or len(reg) < 1:
+        err("$", "Registry must be a non-empty list")
+    else:
+        seen_ids = set()
+        for i, cap in enumerate(reg):
+            p = f"$[{i}]"
+            if not isinstance(cap, dict):
+                err(p, "Capability entry must be an object")
+                continue
+
+            # Required fields
+            required = [
+                "capability_id", "version", "risk_tier", "destructive", "requires_sudo",
+                "remote_safe", "reversible", "legal_to_propose", "evidence_required",
+                "approval_class", "risk_disclosure", "preconditions", "steps",
+                "postconditions", "verification"
+            ]
+            for k in required:
+                if k not in cap:
+                    err(f"{p}.{k}", "Missing required field")
+
+            cid = cap.get("capability_id")
+            if isinstance(cid, str):
+                if not CAP_ID_RE.match(cid):
+                    err(f"{p}.capability_id", "Must match ^[A-Z][A-Z0-9_]{2,64}$")
+                if cid in seen_ids:
+                    err(f"{p}.capability_id", "Duplicate capability_id")
+                seen_ids.add(cid)
+            else:
+                err(f"{p}.capability_id", "Must be string")
+
+            ver = cap.get("version")
+            if not isinstance(ver, str) or not VER_RE.match(ver):
+                err(f"{p}.version", "Must be 'MAJOR.MINOR' (e.g. 1.0)")
+
+            tier = cap.get("risk_tier")
+            if tier not in ALLOWED_TIERS:
+                err(f"{p}.risk_tier", "Must be one of green|yellow|red")
+
+            appr = cap.get("approval_class")
+            if appr not in ALLOWED_APPROVAL:
+                err(f"{p}.approval_class", "Invalid approval_class")
+
+            # Constitutional rule: RED => not remote safe + explicit phrase/dual control
+            if tier == "red":
+                if cap.get("remote_safe") is not False:
+                    err(f"{p}.remote_safe", "RED must have remote_safe=false")
+                if appr not in {"explicit_phrase", "dual_control"}:
+                    err(f"{p}.approval_class", "RED must be explicit_phrase or dual_control")
+
+            # Steps validation
+            steps = cap.get("steps")
+            if not isinstance(steps, list) or len(steps) < 1:
+                err(f"{p}.steps", "Must be a non-empty list")
+            else:
+                for j, st in enumerate(steps):
+                    sp = f"{p}.steps[{j}]"
+                    if not isinstance(st, dict):
+                        err(sp, "Step must be an object")
+                        continue
+                    for k in ["step_id", "cmd", "needs_sudo", "remote_ok", "timeout_seconds", "expected_exit_codes", "artifacts", "evidence_outputs"]:
+                        if k not in st:
+                            err(f"{sp}.{k}", "Missing required field")
+                    sid = st.get("step_id")
+                    if not isinstance(sid, str) or not STEP_ID_RE.match(sid):
+                        err(f"{sp}.step_id", "Must match ^[a-z][a-z0-9_]{2,64}$")
+                    cmd = st.get("cmd")
+                    if not isinstance(cmd, str) or len(cmd.strip()) == 0:
+                        err(f"{sp}.cmd", "Must be a non-empty string")
+                    if st.get("needs_sudo") is True and isinstance(cmd, str) and not cmd.lstrip().startswith("sudo "):
+                        err(f"{sp}.cmd", "needs_sudo=true requires cmd to start with 'sudo '")
+                    tmo = st.get("timeout_seconds")
+                    if not isinstance(tmo, int) or tmo < 1 or tmo > 7200:
+                        err(f"{sp}.timeout_seconds", "Must be int 1..7200")
+
+            # Verification must exist and be non-empty list
+            verif = cap.get("verification")
+            if not isinstance(verif, list) or len(verif) < 1:
+                err(f"{p}.verification", "Must be a non-empty list")
+
+    if errors:
+        print("VALIDATION FAILED:", file=sys.stderr)
+        for e in errors:
+            print(" -", e, file=sys.stderr)
+        sys.exit(1)
+
+    print("OK: capability_registry.json passes built-in safety validation")
+    sys.exit(0)

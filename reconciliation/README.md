@@ -23,8 +23,8 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | 4. Hardware & System Diagnostics | First-pass complete | [04-hardware-system-diagnostics](04-hardware-system-diagnostics/FINDINGS.md) |
 | 5. Local LLM & Reasoning | First-pass complete | [05-local-llm-reasoning](05-local-llm-reasoning/FINDINGS.md) |
 | 6. UX, Workflow & Professional Use | First-pass complete | [06-ux-workflow-professional-use](06-ux-workflow-professional-use/FINDINGS.md) |
-| 7. Knowledge Base & Learning | Next | Pending |
-| Ai Diagnostician Analysis | Pending | Pending |
+| 7. Knowledge Base & Learning | First-pass complete | [07-knowledge-base-learning](07-knowledge-base-learning/FINDINGS.md) |
+| Ai Diagnostician Analysis | Next | Pending |
 | Patent Creation Costs US | Pending (ancillary context) | Pending |
 
-9/12 first-pass conversations completed. 542 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: 7.
+10/12 first-pass conversations completed. 546 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: Ai Diagnostician Analysis.

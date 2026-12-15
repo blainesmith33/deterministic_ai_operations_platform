@@ -1,0 +1,5 @@
+AI Diagnostician – Project Index
+├── AI Diagnostician – Local LLM & Reasoning
+├── AI Diagnostician – Safety, Capabilities & Approval
+├── AI Diagnostician – Execution & Repair Engine
+└── AI Diagnostician – Knowledge Base & Learning   ← (this one)

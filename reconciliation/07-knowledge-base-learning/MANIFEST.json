@@ -1,0 +1,65 @@
+{
+  "conversation": "7. Knowledge Base & Learning",
+  "conversation_id": "696d42b6-349c-8329-aa8c-933a646e399d",
+  "source_markdown": "exported chats/7. Knowledge Base & Learning_696d42b6-349c-8329-aa8c-933a646e399d.md",
+  "source_markdown_blob": "20ecdb8a8f69fa364d711d439c727a7805e23b38",
+  "source_raw_json": "exported chats/7. Knowledge Base & Learning_696d42b6-349c-8329-aa8c-933a646e399d.raw.json",
+  "source_raw_blob": "9b4f575b9ff022f0463923ea166b95e74ab336cf",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "Reviewed all three active visible messages and paired raw graph. Preserved the proposed future knowledge base mission, retrieval/ingestion/failure learning/training/reliability scope and illustrative project tree. No vector database, corpus, model training, retrieval evaluation or executable learning pipeline was provided.",
+  "graph": {
+    "nodes": 5,
+    "active": 4,
+    "visible": 3,
+    "matched": 3,
+    "raw_only": 0,
+    "alternate_visible": 1
+  },
+  "payload_count": 4,
+  "entries": [
+    {
+      "path": "messages/000-user.md",
+      "kind": "historical-message",
+      "source_message_id": "8b36b326-8ac4-46e7-b544-a4ddd8d10fe2",
+      "source_markdown_lines": [
+        12,
+        28
+      ],
+      "role": "user",
+      "characters": 210
+    },
+    {
+      "path": "messages/001-user.md",
+      "kind": "historical-message",
+      "source_message_id": "faa551aa-ee4e-4d9b-a303-51dee2330cce",
+      "source_markdown_lines": [
+        32,
+        52
+      ],
+      "role": "user",
+      "characters": 381
+    },
+    {
+      "path": "messages/002-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "a7efbc3f-37bf-49a4-9432-98e845f44a8c",
+      "source_markdown_lines": [
+        56,
+        117
+      ],
+      "role": "assistant",
+      "characters": 1857
+    },
+    {
+      "path": "blocks/002-000.txt",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "a7efbc3f-37bf-49a4-9432-98e845f44a8c",
+      "source_message_relative_lines": [
+        44,
+        50
+      ],
+      "language": "",
+      "characters": 245
+    }
+  ]
+}

@@ -6,7 +6,7 @@ It is designed to let AI observe systems, interpret evidence, and propose action
 
 > **AI proposes. Humans authorize. Governance executes.**
 
-> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. Implementation and validation claims below refer to historical project work; source and test evidence have not yet been consolidated here.
+> **Canonical repository status (2026-12-15):** This branch contains project documentation, 12 paired historical Markdown/raw JSON exports, and incremental [historical reconciliation evidence](reconciliation/README.md). Implementation and validation claims below refer to historical project work; source and test evidence have not yet been consolidated into the active runtime. Historical artifact recovery is tracked separately from runtime verification.
 
 ## Project status
 

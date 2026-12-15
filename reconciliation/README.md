@@ -1,0 +1,30 @@
+# DAIOP historical artifact reconciliation (ChatGPT / Codex handoff)
+
+Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conversations). Preserve Markdown and raw JSON originals. The recovery register is an evidence-led reconstruction effort, not an implementation release.
+
+## Division of labor
+
+**ChatGPT — historical reconciliation:** inspect each exported conversation and raw graph; locate recoverable code, specs, schemas, tests, manifests, logs, and decisions; recover exact payloads into evidence packets where safe; classify incomplete proposals vs observed evidence; record versions, conflicts, missing artifacts and source references; commit each packet and maintain checkpoints, README and project status. Do not silently choose among contradictory versions or claim tests ran.
+
+**Codex — local engineering:** inventory actual files/backups across the local project; match artifacts by content and history; identify and redact sensitive credentials before publication, notifying the owner; preserve historical copies; recover genuine local files; integrate selected canonical code only after governance decisions; implement missing pieces separately from exact recovery; run controlled tests/static validation and write technical evidence. Do not execute real remediation/privileged actions simply to test; use mocked executors and safe fixtures first.
+
+**Joint boundary:** proven historical artifacts are evidence, not automatically the active implementation. The owner resolves material policy/identity choices. Record source references and changes; preserve all historical versions. No deletion, force-push, credential disclosure, execution approval or production-ready declaration implied.
+
+## Checkpoint
+
+| Conversation | ChatGPT recovery | Packet |
+|---|---|---|
+| 1. Project Index | First-pass complete | [01-project-index](01-project-index/FINDINGS.md) |
+| 2a. Safety, Capabilities & Approval | Next | Pending |
+| 2b. Safety, Capabilities & Approval | Pending | Pending |
+| 3a. Execution Engine & Remote Ops | Pending | Pending |
+| 3b. Execution Engine & Remote Ops | Pending | Pending |
+| 3c. Execution Engine & Remote Ops | Pending | Pending |
+| 4. Hardware & System Diagnostics | Pending | Pending |
+| 5. Local LLM & Reasoning | Pending | Pending |
+| 6. UX, Workflow & Professional Use | Pending | Pending |
+| 7. Knowledge Base & Learning | Pending | Pending |
+| Ai Diagnostician Analysis | Pending | Pending |
+| Patent Creation Costs US | Pending (ancillary context) | Pending |
+
+1/12 first-pass conversations completed. 21 standalone historical message artifacts preserved, with manifest; source/runtime validation not performed. Next: 2a.

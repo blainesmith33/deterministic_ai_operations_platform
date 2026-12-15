@@ -1,0 +1,287 @@
+{
+  "conversation": "1. AI Diagnostician – Project Index",
+  "conversation_id": "696d35a6-8f34-832c-8736-988423ecbb5c",
+  "source_commit": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "source_markdown_blob": "c6665334ffc01299d354ba7c7f8a28ea111dc9a0",
+  "source_raw_blob": "64296dbca6a2dedd21e202cc24f86daebb9cf06b",
+  "raw_nodes": 62,
+  "active_nodes": 62,
+  "visible_messages": 46,
+  "visible_messages_matching_raw": 46,
+  "artifact_extraction": "Exact source message text payload, not a claim of historical file identity; Markdown line ranges include adjacent blank lines. No original chat files modified.",
+  "artifacts": [
+    {
+      "path": "reconciliation/01-project-index/artifacts/01-original-working-architecture.md",
+      "source_message_id": "155a4363-6f51-445b-a885-339505afa7de",
+      "role": "user",
+      "markdown_lines": [
+        15,
+        82
+      ],
+      "source_exact": true,
+      "characters": 2395,
+      "classification": "user-reported architecture; source evidence, not runtime verified",
+      "next": "Historical prototype architecture; Codex to recover files and runtime."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/02-system-intent-user.md",
+      "source_message_id": "e9d67d61-242f-4000-8ce7-aaecfe4c70e0",
+      "role": "user",
+      "markdown_lines": [
+        84,
+        246
+      ],
+      "source_exact": true,
+      "characters": 2996,
+      "classification": "user-authored intent",
+      "next": "Historical system intent / charter lineage."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/03-system-intent-consolidated.md",
+      "source_message_id": "65a299fc-d9fb-4a5f-870a-4d393439b50a",
+      "role": "assistant",
+      "markdown_lines": [
+        248,
+        400
+      ],
+      "source_exact": true,
+      "characters": 3922,
+      "classification": "assistant consolidation/draft",
+      "next": "Preserve separately from user wording."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/04-historical-project-tree.txt",
+      "source_message_id": "fa86621a-70dc-473b-8a6b-ea457ddfdb0f",
+      "role": "user",
+      "markdown_lines": [
+        402,
+        704
+      ],
+      "source_exact": true,
+      "characters": 10027,
+      "classification": "user-reported partial filesystem snapshot",
+      "next": "Search for ai-agent sources, archives, logs and existing charter; do not vendor dependencies blindly."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/05-project-index-and-upgrades.md",
+      "source_message_id": "eccfde5c-216d-44e5-b89d-f4e19464630b",
+      "role": "assistant",
+      "markdown_lines": [
+        706,
+        902
+      ],
+      "source_exact": true,
+      "characters": 5548,
+      "classification": "assistant historical component map and proposed upgrades",
+      "next": "Candidate implementation gaps; not confirmed implemented."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/06-hardening-responsibility-map.md",
+      "source_message_id": "3e23a267-6f35-4c83-a4e3-4d16656b6bb3",
+      "role": "assistant",
+      "markdown_lines": [
+        924,
+        1082
+      ],
+      "source_exact": true,
+      "characters": 4516,
+      "classification": "assistant proposed design allocation",
+      "next": "Crosswalk later into S0–S10."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/07-subsystem-priority-order.md",
+      "source_message_id": "e1754cc1-ab05-48b0-996b-800502fbe0b1",
+      "role": "assistant",
+      "markdown_lines": [
+        1088,
+        1155
+      ],
+      "source_exact": true,
+      "characters": 2624,
+      "classification": "assistant proposed order",
+      "next": "Authority, actuation, evidence, reasoning, interface, index, knowledge."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/08-missing-specification-register.md",
+      "source_message_id": "37db1e4e-611b-41fb-904b-acb9f601eed1",
+      "role": "assistant",
+      "markdown_lines": [
+        1161,
+        1276
+      ],
+      "source_exact": true,
+      "characters": 4965,
+      "classification": "assistant proposed requirements",
+      "next": "Route each pending spec to its owning subsystem."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/09-user-approval-platform-decisions.md",
+      "source_message_id": "1c770b70-fb75-4e65-9557-b929db512d58",
+      "role": "user",
+      "markdown_lines": [
+        1278,
+        1286
+      ],
+      "source_exact": true,
+      "characters": 1130,
+      "classification": "explicit user decisions",
+      "next": "Binding historical requirements; compare subsequent revisions."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/10-policy-scope-interpretation.md",
+      "source_message_id": "1f5f5fc4-dd0b-422e-9b33-7e83c86cbf62",
+      "role": "assistant",
+      "markdown_lines": [
+        1288,
+        1489
+      ],
+      "source_exact": true,
+      "characters": 5369,
+      "classification": "assistant interpretation, including divergences",
+      "next": "Do not substitute for original user decisions."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/11-interface-options.md",
+      "source_message_id": "28b895a7-56b4-42a3-867c-5cd11a59552c",
+      "role": "assistant",
+      "markdown_lines": [
+        1511,
+        1583
+      ],
+      "source_exact": true,
+      "characters": 2009,
+      "classification": "assistant proposed interface options",
+      "next": "UX history, not selected implementation."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/12-project-description-early.md",
+      "source_message_id": "257fa9f3-c024-497b-a5f6-6a025b346dba",
+      "role": "assistant",
+      "markdown_lines": [
+        1589,
+        1632
+      ],
+      "source_exact": true,
+      "characters": 2436,
+      "classification": "assistant public-description draft",
+      "next": "Historical messaging only."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/13-hardening-description.md",
+      "source_message_id": "2b9df686-30bc-4c27-a56a-6798a9788d1b",
+      "role": "assistant",
+      "markdown_lines": [
+        1638,
+        1768
+      ],
+      "source_exact": true,
+      "characters": 5652,
+      "classification": "assistant architecture description",
+      "next": "Claims require code/test corroboration."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/14-mend-integration-proposal.md",
+      "source_message_id": "bdb25298-0ce2-49e4-95b0-a158d7190380",
+      "role": "assistant",
+      "markdown_lines": [
+        1774,
+        1898
+      ],
+      "source_exact": true,
+      "characters": 5750,
+      "classification": "assistant proposed Mend/SCA integration",
+      "next": "Preserve proposal; external service/data boundary and capability IDs unresolved."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/15-project-charter-draft.md",
+      "source_message_id": "a017dcb9-70c5-4d28-ab6f-4249a88f000e",
+      "role": "assistant",
+      "markdown_lines": [
+        1904,
+        2090
+      ],
+      "source_exact": true,
+      "characters": 4418,
+      "classification": "assistant consolidated charter draft",
+      "next": "Candidate for recovery as historical PROJECT_CHARTER; compare actual local charter."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/16-codename-identity.md",
+      "source_message_id": "a67be007-70f6-4165-9a8d-d455198370ed",
+      "role": "assistant",
+      "markdown_lines": [
+        2511,
+        2568
+      ],
+      "source_exact": true,
+      "characters": 1521,
+      "classification": "assistant restatement of user-selected codename",
+      "next": "Aletheia Diagnostica lineage."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/17-formal-name-options.md",
+      "source_message_id": "9945cd46-94e4-45d7-8c62-752f2a8547ac",
+      "role": "assistant",
+      "markdown_lines": [
+        2574,
+        2694
+      ],
+      "source_exact": true,
+      "characters": 3033,
+      "classification": "assistant proposals; not binding except subsequent user selection",
+      "next": "Preserve competing DAIDP/DAIRP spellings."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/18-user-name-selection.md",
+      "source_message_id": "bbb21cee-27c6-48b8-a87d-b07977622ae6",
+      "role": "user",
+      "markdown_lines": [
+        2696,
+        2703
+      ],
+      "source_exact": true,
+      "characters": 158,
+      "classification": "explicit user name selection",
+      "next": "DAIRP selection preceding current DAIOP naming."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/19-formal-identity.md",
+      "source_message_id": "a039bcf8-12bc-4b8a-8a83-ba2845734902",
+      "role": "assistant",
+      "markdown_lines": [
+        2705,
+        2714
+      ],
+      "source_exact": true,
+      "characters": 330,
+      "classification": "assistant restatement of user-selected identity",
+      "next": "DAIRP, mission statement, codename."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/20-website-description.md",
+      "source_message_id": "0fccb82d-ec2a-4527-9800-067177ca1869",
+      "role": "assistant",
+      "markdown_lines": [
+        2720,
+        2744
+      ],
+      "source_exact": true,
+      "characters": 3477,
+      "classification": "assistant website draft",
+      "next": "Historical description; factual implementation claims not verified."
+    },
+    {
+      "path": "reconciliation/01-project-index/artifacts/21-daidp-dairp-distinction.md",
+      "source_message_id": "2f9766bb-b647-499d-9d61-696f8315097b",
+      "role": "assistant",
+      "markdown_lines": [
+        2779,
+        2794
+      ],
+      "source_exact": true,
+      "characters": 618,
+      "classification": "assistant historical naming assertion",
+      "next": "Unresolved alias relationship; avoid retroactive conflation."
+    }
+  ]
+}

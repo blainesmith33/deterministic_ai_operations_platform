@@ -1,11 +1,15 @@
 # PROJECT_STATUS — deterministic_ai_operations_platform
 
-Reviewed: 2026-12-08.
+Reviewed: 2026-12-15.
 
-## Current state and next work
+## Canonical state
 
-Canonical repository README only. Historical diagnostic vertical slice and capability registry, policy/approval and partial execution/audit infrastructure described but not tracked here. Not production-ready. Next: consolidate source and evidence, finalize determinism envelope, harden execution and non-bypassable authorization, bind run artifacts and verify replay. No unsupervised execution or critical infrastructure deployment.
+The canonical repository contains README/project status documentation, 12 paired historical chat exports (24 files) and incremental historical artifact-recovery packets. Historical diagnostic vertical slice, capability registry, policy/approval and partial execution/audit infrastructure are described but canonical runnable source and test evidence remain unconsolidated. Not production-ready; no runtime validation performed in this reconciliation.
 
-## Verification scope
+## Reconciliation
 
-Static review of canonical main tree and README. No runtime tests or historical implementation verification performed. No implementation or authorization changes made. See [README.md](README.md) for design and project context.
+Baseline import: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1`. [Recovery checkpoint and division of labor](reconciliation/README.md). First conversation completed: Project Index (46 visible messages compared with raw, 21 exact historical message payloads preserved, 12 unresolved reconciliation findings). Next: 2a — Safety, Capabilities & Approval. ChatGPT handles historical evidence recovery; Codex handles local inventory, integration and executable verification. Historical artifacts and proposed contracts are not automatically active.
+
+## Next engineering work
+
+Consolidate source and evidence; finalize determinism envelope; harden execution and non-bypassable authorization; bind run artifacts; verify replay; validate across supported platforms. No unsupervised execution or critical infrastructure deployment.

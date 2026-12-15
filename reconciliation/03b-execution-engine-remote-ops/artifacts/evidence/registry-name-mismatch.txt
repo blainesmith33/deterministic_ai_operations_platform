@@ -1,0 +1,56 @@
+(deck@steamdeck ai-agent)$ python agent.py
+
+=== STEP 1: Collecting diagnostics ===
+
+Running uptime...
+Running memory...
+Running disk...
+Running cpu...
+Running top...
+Running errors...
+Running battery_upower...
+Running battery_acpi...
+Running power_supplies...
+Running battery_capacity...
+Running battery_status...
+Running battery_full_vs_design...
+Diagnostics collected into xps_diagnostics.txt
+
+=== STEP 2: Starting local model (if needed) ===
+
+
+=== STEP 3: Analyzing diagnostics ===
+
+AI is analyzing ⠋ [total 00:00]Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/analyze.py", line 302, in <module>
+    main()
+    ~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/analyze.py", line 288, in main
+    fixes = analyze_diagnostics(text)
+  File "/home/deck/ai-computer-diagnostician/ai-agent/analyze.py", line 162, in analyze_diagnostics
+    caps = _capability_values()
+  File "/home/deck/ai-computer-diagnostician/ai-agent/analyze.py", line 32, in _capability_values
+    return all_capability_ids()
+  File "/home/deck/ai-computer-diagnostician/ai-agent/capabilities/registry.py", line 82, in all_capability_ids
+    return [c.get("capability_id", "") for c in load_registry()]
+                                                ~~~~~~~~~~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/capabilities/registry.py", line 73, in load_registry
+    with open(path, "r", encoding="utf-8") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/deck/ai-computer-diagnostician/ai-agent/capabilities/capability_registry.json'
+
+Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/agent.py", line 443, in <module>
+    main()
+    ~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/agent.py", line 373, in main
+    _run_analyze_with_spinner()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/agent.py", line 332, in _run_analyze_with_spinner
+    subprocess.run([sys.executable, "analyze.py"], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/deck/ai-computer-diagnostician/ai-agent/.venv/bin/python', 'analyze.py']' returned non-zero exit status 1.
+(1)(deck@steamdeck ai-agent)$ 

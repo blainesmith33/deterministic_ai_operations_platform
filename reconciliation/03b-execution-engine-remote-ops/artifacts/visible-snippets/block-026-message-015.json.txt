@@ -1,0 +1,25 @@
+    "capability": {
+      "type": "object",
+      "required": [
+        "capability_id",
+        "description",
+        "risk_level",
+        "steps"
+      ],
+      "properties": {
+        "capability_id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9_]+$"
+        },
+        "description": { "type": "string" },
+        "risk_level": {
+          "type": "string",
+          "enum": ["green", "yellow", "red"]
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/definitions/step" }
+        }
+      }
+    },

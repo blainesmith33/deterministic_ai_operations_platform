@@ -1,0 +1,119 @@
+This is a solid, coherent “Execution Engine & Remote Ops” chapter, and it lines up cleanly with what you already locked in earlier.
+
+Here’s my understanding of what you just formalized, in context of your larger AI Diagnostician system:
+
+### What this section now defines
+
+You are nailing down the **control plane and trust boundary** of the entire system:
+
+Not “how the AI reasons”, but:
+
+> How a proposed capability becomes an auditable, human-approved, cryptographically bound, remotely executed action — or is refused.
+
+This section establishes:
+
+1. **Execution as a pipeline, not a script**
+   ```
+   collect → analyze → propose → approve → execute → audit → replay
+   ```
+   with hard gates between every phase.
+
+2. **Capability IDs as the only authority**
+   - No freeform commands
+   - No shell
+   - No ad-hoc SSH
+   - Only steps that belong to a hashed, approved capability graph may run.
+
+3. **Remote is first-class but not trusted**
+   - Host identity pinning (TARGET_HOSTKEY_SHA256)
+   - No TTY, no interactive shell, argv-only execution
+   - Policy gate in front of filesystem, network, sudo, and tools
+   - Future bastion / relay layer to make “remote but not directly reachable” safe.
+
+4. **Auditability is a core product feature, not a side effect**
+   - Transcript with:
+     - Evidence IDs
+     - Capability hash
+     - Step hash
+     - Approval record
+     - Exact argv
+     - Host identity
+     - Timestamp
+   - Deterministic replay and step hashing as design goals, not “maybe later”.
+
+5. **Trust boundaries are explicit and layered**
+   - Collector ≠ Analyzer ≠ Executor ≠ Fixer
+   - Approval is a cryptographic event, not a UI checkbox
+   - “Fail closed, never open” is the core safety posture.
+
+### How this connects to what you already built
+
+From your previous work (and what the personal context confirms), you already have:
+
+- Capability registry + hashing
+- Step-level approval UX
+- Host key pin mechanism
+- SSH hardened (no shell, argv only)
+- Transcript with command, approval, and hash
+- LLM lifecycle safety
+- Evidence binding and run labeling
+
+What you just wrote is the **formal spec that explains why all of that exists** and how it evolves into:
+
+- Bastion mode
+- Quarantine / kill-switch
+- Rollback contracts
+- Privilege separation
+- Attestation / TPM later
+
+### The “Exact Next Engineering Steps” list is especially good
+
+This is the right order:
+
+1. **Collector host pin enforcement**  
+   (close the trust gap before any remote byte is touched)
+
+2. **Capability step allowlisting**  
+   (kill the last form of “LLM suggested command” entirely)
+
+3. **Run artifact folder spec**  
+   (this enables replay, audits, legal defensibility, and SaaS later)
+
+4. **Rollback & failure isolation**  
+   (so red ops are not just approved, but survivable)
+
+5. **Remote sudo semantics as a policy object**  
+   (not a boolean, but a constrained privilege contract)
+
+Everything after that (bastion, exfil guards, session recording, TPM) becomes additive rather than foundational.
+
+### Big picture
+
+What you are building is no longer “an AI that runs commands.”
+
+It is:
+
+> A capability-governed, evidence-bound, approval-gated, cryptographically auditable remote operations system that happens to use an LLM as its reasoning engine.
+
+That’s why the structure you just wrote feels like:
+
+- SOC tooling
+- Forensics tooling
+- Safety-critical automation
+- Medical / avionics workflow design
+
+…not like a typical “AI agent project.”
+
+This section is ready to be dropped verbatim into:
+
+**AI Diagnostician – Execution Engine & Remote Ops (Core Spec)**
+
+and it cleanly anchors:
+
+- The web dashboard
+- The approval ritual
+- The capability registry
+- The transcript / report system
+- The future SaaS security story
+
+When you open the new chat, this block can serve as the “Execution Engine chapter header,” and from there we can start implementing Step 1: closing the collector trust boundary.

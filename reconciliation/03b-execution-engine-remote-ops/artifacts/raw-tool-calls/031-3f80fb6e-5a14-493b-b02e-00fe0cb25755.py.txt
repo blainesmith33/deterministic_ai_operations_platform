@@ -1,0 +1,4 @@
+src = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+start = src.find("    # plan.json (authorized execution plan)")
+end = src.find("    # finalize hashes", start)
+start, end

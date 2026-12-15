@@ -1,0 +1,1 @@
+len(trans_src), trans_src[:1200], trans_src[-1200:]

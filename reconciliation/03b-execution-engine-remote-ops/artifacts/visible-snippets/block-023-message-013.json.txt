@@ -1,0 +1,11 @@
+{
+  "proposed_actions": [
+    {
+      "capability_id": "SYSTEMD_RESTART_SERVICE",
+      "parameters": {
+        "service_name": "NetworkManager"
+      },
+      "justification_evidence_ids": ["EVID-0042", "EVID-0091"]
+    }
+  ]
+}

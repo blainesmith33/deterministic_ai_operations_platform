@@ -1,0 +1,4 @@
+from pathlib import Path, PurePosixPath
+fixes_path = Path("/mnt/data/fixes.py")
+text = fixes_path.read_text(encoding="utf-8")
+len(text), text[:4000]

@@ -1,0 +1,22 @@
+{
+  "capability_id": "BATTERY_STATUS",
+  "risk": "green",
+  "steps": [
+    {
+      "step_id": "upower_dump",
+      "argv_template": ["upower", "-d"],
+      "parameters": {},
+      "sudo_policy": "none",
+      "io_policy": "read_only",
+      "timeout_sec": 15
+    },
+    {
+      "step_id": "acpi_verbose",
+      "argv_template": ["acpi", "-V"],
+      "parameters": {},
+      "sudo_policy": "none",
+      "io_policy": "read_only",
+      "timeout_sec": 10
+    }
+  ]
+}

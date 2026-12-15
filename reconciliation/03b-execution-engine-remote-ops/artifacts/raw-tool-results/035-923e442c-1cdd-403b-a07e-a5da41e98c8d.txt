@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------
+AttributeError                            Traceback (most recent call last)
+Cell In[28], line 3
+      1 import re
+      2 m = re.search(r"\.\.\.viron", src)
+----> 3 m.start(), src[m.start()-40:m.start()+60]
+
+AttributeError: 'NoneType' object has no attribute 'start'

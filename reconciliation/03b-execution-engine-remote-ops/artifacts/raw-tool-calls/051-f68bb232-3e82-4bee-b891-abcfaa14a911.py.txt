@@ -1,0 +1,5 @@
+patched = src.replace("ct, RunArtifactError", "RunArtifactError")
+# also check any dangling "ct," patterns
+import re
+dang = [m.group(0) for m in re.finditer(r"\bct\b", patched)][:10]
+dang[:10], len(dang)

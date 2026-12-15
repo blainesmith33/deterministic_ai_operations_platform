@@ -1,0 +1,3 @@
+import re
+txt=Path("/mnt/data/fixes_replacement_v2.py").read_text(encoding="utf-8")
+"def run_fix" in txt, len(txt.splitlines())

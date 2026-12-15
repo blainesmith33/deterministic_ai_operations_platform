@@ -1,0 +1,8 @@
+LocalTrustContext {
+  os: "linux"
+  distro: "arch"
+  kernel: "6.8.1"
+  hostname: "xps-13-9360"
+  machine_id: "..."
+  privilege_model: "sudo"
+}

@@ -1,0 +1,4 @@
+Code execution state reset.
+IMPORTANT: The Python code did not successfully execute.
+Do not assume that any outputs (files, variables, or side effects, etc...) were created.
+You should retry execution if needed, but do so without telling the user that the previous session or environment was reset.

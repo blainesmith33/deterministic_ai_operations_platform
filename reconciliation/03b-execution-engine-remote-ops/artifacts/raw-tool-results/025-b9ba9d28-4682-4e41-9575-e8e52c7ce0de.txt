@@ -1,0 +1,15 @@
+import os
+import shlex
+import subprocess
+from pathlib import Path
+from typing import Iterable, Any
+
+# --- Capability import shim (prevents ImportError at import-time) ---
+# Your error shows Capability is NOT exported from capabilities.registry.
+# This shim tries common locations, and if not found, it uses raw strings.
+try:
+    from capabilities.registry import Capability  # type: ignore
+except Exception:
+    try:
+        from capabilities.types import Capability  # type: ignore
+    except Except

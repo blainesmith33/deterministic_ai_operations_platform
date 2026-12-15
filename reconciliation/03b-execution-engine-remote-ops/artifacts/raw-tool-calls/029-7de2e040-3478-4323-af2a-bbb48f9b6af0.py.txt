@@ -1,0 +1,4 @@
+import re, textwrap
+src = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+idx = src.find('artifact.write_json("plan.json"')
+idx, src[idx-200:idx+400]

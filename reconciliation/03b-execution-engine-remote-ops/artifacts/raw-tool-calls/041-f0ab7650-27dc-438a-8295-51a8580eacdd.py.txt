@@ -1,0 +1,3 @@
+lines = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8").splitlines()
+for i in range(295,325):
+    print(f"{i+1:03d}: {lines[i]}")

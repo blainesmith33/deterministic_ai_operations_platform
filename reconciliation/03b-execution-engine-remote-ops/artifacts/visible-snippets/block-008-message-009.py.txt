@@ -1,0 +1,22 @@
+def _verify_host_key(self):
+    cmd = [
+        "ssh",
+        "-o", "BatchMode=yes",
+        "-o", "StrictHostKeyChecking=yes",
+        "-o", "UserKnownHostsFile=/dev/null",
+        "-o", f"HostKeyAlgorithms=ssh-ed25519",
+        "-o", f"ConnectTimeout={self.ctx.connect_timeout}",
+        f"{self.ctx.target_user}@{self.ctx.target_host}",
+        "exit"
+    ]
+
+    proc = subprocess.run(cmd, capture_output=True, text=True)
+    fingerprint = extract_sha256_from_stderr(proc.stderr)
+
+    if fingerprint != self.ctx.target_hostkey_sha256:
+        raise RemoteIdentityError(
+            expected=self.ctx.target_hostkey_sha256,
+            got=fingerprint
+        )
+
+    self.verified_hostkey = fingerprint

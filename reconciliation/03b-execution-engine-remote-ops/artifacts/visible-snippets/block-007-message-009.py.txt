@@ -1,0 +1,16 @@
+class RemoteSession:
+    def __init__(self, ctx: RemoteTrustContext):
+        self.ctx = ctx
+        self.session_id = uuid4().hex
+        self.verified_hostkey = None
+
+    def open(self):
+        self._verify_host_key()
+        self._emit_event("session_open")
+        return self
+
+    def run(self, argv: list[str], step_context: StepSpec):
+        # policy check (already resolved)
+        # execute via ssh with forced options
+        # capture stdout/stderr
+        # return CompletedProcess-like object

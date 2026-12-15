@@ -1,0 +1,11 @@
+{
+  "metadata_hash": "...",
+  "policy_hash": "...",
+  "registry_hash": "...",
+  "plan_hash": "...",
+  "approval_chain_hash": "...",
+  "transcript_hash": "...",
+  "events_hash": "...",
+  "evidence_hash": "...",
+  "root_hash": "..."
+}

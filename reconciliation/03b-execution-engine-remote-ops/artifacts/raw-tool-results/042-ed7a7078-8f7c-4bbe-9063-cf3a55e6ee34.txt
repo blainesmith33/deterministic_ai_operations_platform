@@ -1,0 +1,35 @@
+366:         transcript.render_event({"event": "approval_record", "record": cap_record.to_dict()})
+367:         logger.emit("approval_record", cap_record.to_dict())# Persist capability-level approval (schema v1.0)
+368: approvals_out.append({
+369:     "approval_id": cap_record.get("approval_id") or f"{run_id}-cap-{cap_name}",
+370:     "scope": "capability",
+371:     "state": "GRANTED" if cap_decision.name.startswith("RUN") else ("SKIP" if cap_decision == ApprovalDecision.SKIP else "DENIED"),
+372:     "created_utc": cap_record.get("ts_utc") or _utc_now_z(),
+373:     "approver": cap_record.get("approver") or os.environ.get("USER", "unknown"),
+374:     "method": "human_confirm",
+375:     "capability_id": cap_name,
+376:     "step_id": "capability",
+377:     "step_hash": hashlib.sha256(json.dumps(planned_argvs, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest(),
+378:     "target_binding": _target_binding(target),
+379:     "policy_hash": policy_hash,
+380:     "registry_hash": registry_hash,
+381: })
+382: 
+383: 
+384:         if not step_approval:
+385:             for label, argv, needs_sudo in normalized:
+386:                 if label:
+387:                     print(f"\n>>> {label}")
+388:                     transcript.write(f"step: {label}")
+389: 
+390:                 use_sudo = cap_wants_sudo or needs_sudo
+391:                 final_argv = (["sudo"] + argv) if use_sudo else argv
+392:                 printable = (f"[{target}] " if target else "") + " ".join(final_argv)
+393: 
+394:                 allowed, reason = _policy_allows(final_argv, cap_wants_sudo, target)
+395:                 if not allowed:
+396:                     print(f">>> {printable}")
+397:                     logger.emit("error", {"command": printable, "message": f"POLICY BLOCK: {reason}"})
+398:                     transcript.render_event({"event": "blocked", "command": printable, "reason": reason})
+399:                     raise RuntimeError(f"Execution blocked by policy: {reason}")
+400: 

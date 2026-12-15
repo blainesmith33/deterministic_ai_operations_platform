@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Diagnostician Run Hash Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "created_utc",
+    "hashes",
+    "root_hash"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "created_utc": {
+      "$ref": "#/$defs/utc_ts"
+    },
+    "hashes": {
+      "type": "object",
+      "required": [
+        "metadata",
+        "policy",
+        "registry",
+        "plan",
+        "approvals",
+        "events",
+        "evidence",
+        "transcript"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "metadata": {
+          "$ref": "#/$defs/sha256"
+        },
+        "policy": {
+          "$ref": "#/$defs/sha256"
+        },
+        "registry": {
+          "$ref": "#/$defs/sha256"
+        },
+        "plan": {
+          "$ref": "#/$defs/sha256"
+        },
+        "approvals": {
+          "$ref": "#/$defs/sha256"
+        },
+        "events": {
+          "$ref": "#/$defs/sha256"
+        },
+        "evidence": {
+          "$ref": "#/$defs/sha256"
+        },
+        "transcript": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "root_hash": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Lowercase hex sha256"
+    },
+    "utc_ts": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?Z$",
+      "description": "UTC timestamp in ISO-8601 with Z"
+    },
+    "risk_tier": {
+      "type": "string",
+      "enum": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "LOCAL",
+        "SSH"
+      ]
+    },
+    "argv": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512,
+        "allOf": [
+          {
+            "not": {
+              "pattern": "[;&|<>`]"
+            }
+          },
+          {
+            "not": {
+              "pattern": "\\$\\("
+            }
+          },
+          {
+            "not": {
+              "pattern": "\\|\\|"
+            }
+          },
+          {
+            "not": {
+              "pattern": "&&"
+            }
+          }
+        ]
+      },
+      "description": "argv array; no shell tokens"
+    }
+  }
+}

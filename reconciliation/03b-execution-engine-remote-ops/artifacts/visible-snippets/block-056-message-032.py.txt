@@ -1,0 +1,3 @@
+for idx, (label, argv, needs_sudo) in enumerate(normalized, start=1):
+    default_use_sudo = cap_wants_sudo or needs_sudo
+    default_final = (["sudo"] + argv) if default_use_sudo else argv

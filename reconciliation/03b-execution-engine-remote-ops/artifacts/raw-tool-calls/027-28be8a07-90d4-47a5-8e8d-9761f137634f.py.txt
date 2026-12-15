@@ -1,0 +1,238 @@
+from pathlib import Path
+import re, textwrap, json, hashlib, datetime
+
+src = text
+
+# insert imports after existing imports block; easiest prepend new imports after current imports.
+# We'll add "import hashlib, socket" and RunArtifact.
+if "from execution.run_artifact import RunArtifact" not in src:
+    src = src.replace("import subprocess\n", "import subprocess\nimport hashlib\nimport socket\nfrom datetime import datetime, timezone\n")
+
+    src = src.replace("from execution.transcript import ExecutionTranscript\n",
+                      "from execution.transcript import ExecutionTranscript\nfrom execution.run_artifact import RunArtifact, RunArtifactError\n")
+
+# add helper functions after imports (after ExecutionTranscript import line). We'll insert after that line.
+insert_point = src.find("from execution.run_artifact import RunArtifact")
+# find end of imports section: after that import line newline newline
+end_imports = src.find("\n\n", insert_point)
+helpers = textwrap.dedent("""
+def _utc_now_z() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _step_hash(capability_id: str, step_id: str, argv: list[str], needs_sudo: bool, target: str | None) -> str:
+    # Deterministic step hash: binds capability + step id + argv + sudo flag + target label (not hostkey)
+    payload = {
+        "capability_id": capability_id,
+        "step_id": step_id,
+        "argv": argv,
+        "needs_sudo": bool(needs_sudo),
+        "target": target or "local",
+    }
+    b = json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+    return hashlib.sha256(b).hexdigest()
+
+
+def _make_step_id(idx: int, label: str | None) -> str:
+    if label:
+        s = re.sub(r"[^a-z0-9_]+", "_", label.strip().lower())
+        s = re.sub(r"_+", "_", s).strip("_")
+        if s:
+            return s[:48]
+    return f"step_{idx}"
+
+
+def _target_binding(target: str | None) -> dict:
+    # Match approvals schema target_binding (type, label, and SSH details if present)
+    if target:
+        return {
+            "type": "SSH",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+            "host": target,
+            "user": os.environ.get("TARGET_USER", "").strip() or os.environ.get("USER", "").strip() or "unknown",
+            "port": int(os.environ.get("TARGET_PORT", "22")),
+            "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() or "SHA256:UNKNOWN",
+        }
+    return {
+        "type": "LOCAL",
+        "label": os.environ.get("TARGET_LABEL", "").strip() or socket.gethostname(),
+    }
+
+
+def _load_metadata_hashes(run_dir: Path) -> tuple[str, str, str]:
+    # returns (run_id, policy_hash, registry_hash)
+    md_path = run_dir / "metadata.json"
+    if not md_path.exists():
+        # fall back to env-based identity; hashes unknown
+        run_id = os.environ.get("AIAGENT_RUN_ID", run_dir.name)
+        return run_id, "0" * 64, "0" * 64
+    md = json.loads(md_path.read_text(encoding="utf-8"))
+    run_id = md.get("run_id") or os.environ.get("AIAGENT_RUN_ID", run_dir.name)
+    policy_hash = (md.get("policy") or {}).get("sha256") or ("0" * 64)
+    registry_hash = (md.get("registry") or {}).get("sha256") or ("0" * 64)
+    return run_id, policy_hash, registry_hash
+""").lstrip("\n")
+
+# ensure we import re and json in helpers; re already used elsewhere maybe. We'll add import re/json if not present at top.
+if "import json" not in src:
+    src = src.replace("import os\n", "import os\nimport json\nimport re\n")
+else:
+    if "import re" not in src:
+        src = src.replace("import json\n", "import json\nimport re\n")
+
+src = src[:end_imports+2] + helpers + "\n" + src[end_imports+2:]
+
+# Now patch run_fixes to create RunArtifact and collect approvals/plan
+# Find start of run_fixes body after logger/transcript creation.
+# We'll insert after transcript = ExecutionTranscript()
+pattern = r"logger = RunLogger\(\)\n    transcript = ExecutionTranscript\(\)\n"
+m = re.search(pattern, src)
+if not m:
+    raise RuntimeError("run_fixes init block not found")
+insert = textwrap.dedent("""\
+    # Run artifact bundle (schemas-first)
+    run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", "data/runs")) / os.environ.get("AIAGENT_RUN_ID", "run")
+    run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", str(run_dir)))
+    artifact = RunArtifact(run_dir)
+
+    run_id, policy_hash, registry_hash = _load_metadata_hashes(run_dir)
+
+    approvals_out: list[dict] = []
+    plan_steps: list[dict] = []
+    plan_created_utc = _utc_now_z()
+""")
+src = src[:m.end()] + insert + src[m.end():]
+
+# Now inside capability loop, when cap_decision determined and cap_record built, append approval output.
+# Locate where cap_record = build_approval_record(...) and after transcript.render_event approval_record.
+# Let's find "cap_record = build_approval_record(" and insert after its log/transcript.
+cap_rec_pos = src.find("cap_record = build_approval_record(")
+if cap_rec_pos == -1:
+    raise RuntimeError("cap_record build not found")
+
+# Find the line after transcript.render_event({"event": "approval_record"...})
+cap_render = src.find('transcript.render_event({"event": "approval_record"', cap_rec_pos)
+if cap_render == -1:
+    raise RuntimeError("cap approval_record transcript render not found")
+cap_render_end = src.find("\n", cap_render)
+cap_render_end = src.find("\n", cap_render_end+1)  # after that line
+cap_insert = textwrap.dedent("""\
+        # Persist capability-level approval (schema v1.0)
+        approvals_out.append({
+            "approval_id": cap_record.get("approval_id") or f"{run_id}-cap-{cap_name}",
+            "scope": "capability",
+            "state": "GRANTED" if cap_decision.name.startswith("RUN") else ("SKIP" if cap_decision == ApprovalDecision.SKIP else "DENIED"),
+            "created_utc": cap_record.get("ts_utc") or _utc_now_z(),
+            "approver": cap_record.get("approver") or os.environ.get("USER", "unknown"),
+            "method": "human_confirm",
+            "capability_id": cap_name,
+            "step_id": "capability",
+            "step_hash": command_hash(planned_argvs),
+            "target_binding": _target_binding(target),
+            "policy_hash": policy_hash,
+            "registry_hash": registry_hash,
+        })
+""")
+src = src[:cap_render_end] + cap_insert + src[cap_render_end:]
+
+# Now for each step approval record: find where step_record built (likely build_approval_record scope="step")
+step_build = src.find('step_record = build_approval_record(')
+if step_build == -1:
+    raise RuntimeError("step_record build not found")
+# Find after transcript.render_event approval_record for step
+step_render = src.find('transcript.render_event({"event": "approval_record"', step_build)
+if step_render == -1:
+    raise RuntimeError("step approval_record render not found")
+step_render_end = src.find("\n", step_render)
+step_render_end = src.find("\n", step_render_end+1)
+step_insert = textwrap.dedent("""\
+            # Persist step-level approval (schema v1.0)
+            step_id = _make_step_id(idx, label)
+            step_hash = _step_hash(cap_name, step_id, argv, bool(needs_sudo or cap_wants_sudo), target)
+            approvals_out.append({
+                "approval_id": step_record.get("approval_id") or f"{run_id}-{cap_name}-{step_id}",
+                "scope": "step",
+                "state": "GRANTED" if step_decision.name.startswith("RUN") else ("SKIP" if step_decision == ApprovalDecision.SKIP else "DENIED"),
+                "created_utc": step_record.get("ts_utc") or _utc_now_z(),
+                "approver": step_record.get("approver") or os.environ.get("USER", "unknown"),
+                "method": "human_confirm",
+                "capability_id": cap_name,
+                "step_id": step_id,
+                "step_hash": step_hash,
+                "target_binding": _target_binding(target),
+                "policy_hash": policy_hash,
+                "registry_hash": registry_hash,
+            })
+
+            # If approved-to-run, add to authorized plan (written at end of run)
+            if step_decision.name.startswith("RUN"):
+                plan_steps.append({
+                    "step_hash": step_hash,
+                    "capability_id": cap_name,
+                    "step_id": step_id,
+                    "risk_tier": "yellow",
+                    "argv": (["sudo"] + argv) if (cap_wants_sudo or needs_sudo) else argv,
+                    "needs_sudo": bool(cap_wants_sudo or needs_sudo),
+                    "remote_ok": True,
+                    "timeout_seconds": 60,
+                    "expected_exit_codes": [0],
+                    "artifacts": [],
+                    "evidence_outputs": [],
+                })
+""")
+src = src[:step_render_end] + step_insert + src[step_render_end:]
+
+# At end of run_fixes, before function returns, write plan.json approvals.json finalize_hashes.
+# We'll append before final def run_fix. Find "def run_fix" position.
+run_fix_pos = src.find("\ndef run_fix(")
+if run_fix_pos == -1:
+    raise RuntimeError("run_fix def not found")
+
+final_block = textwrap.dedent("""\
+
+    # --- Persist run bundle artifacts (schemas-first, fail-closed) ---
+    try:
+        # approvals.json
+        artifact.write_json("approvals.json", {
+            "schema_version": "1.0",
+            "run_id": run_id,
+            "created_utc": _utc_now_z(),
+            "approvals": approvals_out,
+        })
+
+        # plan.json (authorized execution plan)
+        artifact.write_json("plan.json", {
+            "schema_version": "1.0",
+            "plan_id": run_id,
+            "created_utc": plan_created_utc,
+            "target": {
+                "type": "SSH" if target else "LOCAL",
+                "label": os.environ.get("TARGET_LABEL", "").strip() or (target or socket.gethostname()),
+                "host": target or None,
+                "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown") if target else None,
+                "port": int(os.environ.get("TARGET_PORT", "22")) if target else None,
+                "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() if target else None,
+            },
+            "steps": plan_steps,
+        })
+
+        # finalize hashes (requires metadata.json + plan.json + approvals.json + events.jsonl)
+        artifact.finalize_hashes()
+    except RunArtifactError as e:
+        # fail closed: stop and surface validation/hashing issues
+        raise RuntimeError(f"Run artifact bundle failure: {e}") from e
+""")
+
+src = src[:run_fix_pos] + final_block + src[run_fix_pos:]
+
+out_path = Path("/mnt/data/fixes_replacement.py")
+out_path.write_text(src, encoding="utf-8")
+out_path, len(src)

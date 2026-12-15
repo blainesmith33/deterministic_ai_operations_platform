@@ -1,0 +1,4 @@
+357         planned_argvs = [((["sudo"] + argv) if cap_wants_sudo else argv) for _, argv in normalized]
+364             planned_argvs=planned_argvs,
+378             "step_hash": hashlib.sha256(json.dumps(planned_argvs, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+459                 planned_argvs=[final_argv],

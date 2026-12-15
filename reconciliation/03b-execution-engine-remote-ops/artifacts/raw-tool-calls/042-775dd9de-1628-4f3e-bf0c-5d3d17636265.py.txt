@@ -1,0 +1,29 @@
+from pathlib import Path
+import re, textwrap, py_compile, traceback
+
+txt = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+# Replace unindented block
+pattern = r"\n# Run artifact bundle \(schemas-first\)\nrun_dir = .*?plan_created_utc = _utc_now_z\(\)\n"
+m = re.search(pattern, txt, flags=re.S)
+print("found", bool(m))
+replacement = "\n" + textwrap.indent(textwrap.dedent("""\
+# Run artifact bundle (schemas-first)
+run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", "data/runs")) / os.environ.get("AIAGENT_RUN_ID", "run")
+run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", str(run_dir)))
+artifact = RunArtifact(run_dir)
+
+run_id, policy_hash, registry_hash = _load_metadata_hashes(run_dir)
+
+approvals_out: list[dict] = []
+plan_steps: list[dict] = []
+plan_created_utc = _utc_now_z()
+"""), "    ") + "\n"
+if m:
+    txt = re.sub(pattern, replacement, txt, flags=re.S)
+Path("/mnt/data/fixes_replacement.py").write_text(txt, encoding="utf-8")
+
+try:
+    py_compile.compile("/mnt/data/fixes_replacement.py", doraise=True)
+    print("OK")
+except Exception:
+    print(traceback.format_exc()[:1200])

@@ -1,0 +1,1091 @@
+.
+├── ai-agent
+│   ├── agent.py
+│   ├── ai-agent-context.tar.gz
+│   ├── ai-agent-working.tar.gz
+│   ├── analysis
+│   │   └── __init__.py
+│   ├── analyze.py
+│   ├── capabilities
+│   │   ├── approval_contract.json
+│   │   ├── approval_policy.json
+│   │   ├── approval_record.schema.json
+│   │   ├── capability_registry.json
+│   │   ├── capability_registry.schema.json
+│   │   ├── __init__.py
+│   │   ├── linux.py
+│   │   ├── linux_steamos.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-312.pyc
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── linux.cpython-312.pyc
+│   │   │   ├── linux.cpython-313.pyc
+│   │   │   ├── linux_steamos.cpython-312.pyc
+│   │   │   ├── linux_steamos.cpython-313.pyc
+│   │   │   ├── registry.cpython-312.pyc
+│   │   │   ├── registry.cpython-313.pyc
+│   │   │   ├── resolver.cpython-312.pyc
+│   │   │   ├── resolver.cpython-313.pyc
+│   │   │   ├── windows.cpython-312.pyc
+│   │   │   └── windows.cpython-313.pyc
+│   │   ├── registry.py
+│   │   ├── resolver.py
+│   │   └── windows.py
+│   ├── collect_diagnostics.py
+│   ├── data
+│   │   └── runs
+│   │       ├── 20260111-183826-steamdeck.log
+│   │       ├── 20260111-183954-steamdeck.log
+│   │       ├── 20260116-001855-steamdeck.log
+│   │       ├── 20260116-002922.jsonl
+│   │       ├── 20260116-002922-steamdeck.log
+│   │       ├── 20260116-002954.jsonl
+│   │       ├── 20260116-002954-steamdeck.log
+│   │       ├── 20260116-004148.jsonl
+│   │       ├── 20260116-004148-steamdeck.log
+│   │       ├── 20260116-004641.jsonl
+│   │       ├── 20260116-004641-steamdeck.log
+│   │       ├── 20260117-204103.jsonl
+│   │       ├── 20260117-204103-steamdeck.log
+│   │       ├── 20260117-204317.jsonl
+│   │       ├── 20260117-204317-steamdeck.log
+│   │       ├── 20260117-204522.jsonl
+│   │       ├── 20260117-204522-steamdeck.log
+│   │       ├── 20260118-182907.jsonl
+│   │       ├── 20260118-182907-steamdeck.log
+│   │       ├── 20260118-183544.jsonl
+│   │       ├── 20260118-183544-steamdeck.log
+│   │       ├── 20260118-183818.jsonl
+│   │       ├── 20260118-183818-steamdeck.log
+│   │       ├── 20260118-184622.jsonl
+│   │       ├── 20260118-184622-steamdeck.log
+│   │       ├── 20260118-185146.jsonl
+│   │       └── 20260118-185146-steamdeck.log
+│   ├── diagnostics
+│   │   └── __init__.py
+│   ├── execution
+│   │   ├── approval.py
+│   │   ├── __init__.py
+│   │   ├── logger.py
+│   │   ├── policy_gate.py
+│   │   ├── __pycache__
+│   │   │   ├── approval.cpython-312.pyc
+│   │   │   ├── approval.cpython-313.pyc
+│   │   │   ├── __init__.cpython-312.pyc
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── logger.cpython-312.pyc
+│   │   │   ├── logger.cpython-313.pyc
+│   │   │   ├── safety.cpython-312.pyc
+│   │   │   ├── safety.cpython-313.pyc
+│   │   │   ├── transcript.cpython-312.pyc
+│   │   │   └── transcript.cpython-313.pyc
+│   │   ├── run_artifact.py
+│   │   ├── safety.py
+│   │   ├── schemas.py
+│   │   └── transcript.py
+│   ├── EXECUTION_REMOTE_OPS.md
+│   ├── fix_classifier.py
+│   ├── fixes.py
+│   ├── models
+│   │   └── main.log
+│   ├── PROJECT_CONTEXT.md
+│   ├── __pycache__
+│   │   ├── analyze.cpython-312.pyc
+│   │   ├── fix_classifier.cpython-311.pyc
+│   │   ├── fix_classifier.cpython-312.pyc
+│   │   ├── fix_classifier.cpython-313.pyc
+│   │   ├── fixes.cpython-311.pyc
+│   │   ├── fixes.cpython-312.pyc
+│   │   └── fixes.cpython-313.pyc
+│   ├── SAFETY_CONSTITUTION.md
+│   ├── suggested_fixes.txt
+│   ├── tools
+│   │   └── validate_capabilities.py
+│   ├── ui
+│   │   └── __init__.py
+│   ├── vendor
+│   │   └── llama.cpp
+│   │       ├── AGENTS.md
+│   │       ├── AUTHORS
+│   │       ├── benches
+│   │       │   └── dgx-spark
+│   │       ├── build
+│   │       │   ├── bin
+│   │       │   ├── CMakeCache.txt
+│   │       │   ├── CMakeFiles
+│   │       │   ├── cmake_install.cmake
+│   │       │   ├── common
+│   │       │   ├── compile_commands.json
+│   │       │   ├── CTestTestfile.cmake
+│   │       │   ├── DartConfiguration.tcl
+│   │       │   ├── examples
+│   │       │   ├── ggml
+│   │       │   ├── license.cpp
+│   │       │   ├── llama-config.cmake
+│   │       │   ├── llama.pc
+│   │       │   ├── llama-version.cmake
+│   │       │   ├── Makefile
+│   │       │   ├── pocs
+│   │       │   ├── src
+│   │       │   ├── Testing
+│   │       │   ├── tests
+│   │       │   ├── tools
+│   │       │   └── vendor
+│   │       ├── build-xcframework.sh
+│   │       ├── ci
+│   │       │   ├── README.md
+│   │       │   ├── README-MUSA.md
+│   │       │   └── run.sh
+│   │       ├── .clang-format
+│   │       ├── .clang-tidy
+│   │       ├── CLAUDE.md
+│   │       ├── cmake
+│   │       │   ├── arm64-apple-clang.cmake
+│   │       │   ├── arm64-windows-llvm.cmake
+│   │       │   ├── build-info.cmake
+│   │       │   ├── common.cmake
+│   │       │   ├── download-models.cmake
+│   │       │   ├── git-vars.cmake
+│   │       │   ├── license.cmake
+│   │       │   ├── llama-config.cmake.in
+│   │       │   ├── llama.pc.in
+│   │       │   ├── riscv64-spacemit-linux-gnu-gcc.cmake
+│   │       │   └── x64-windows-llvm.cmake
+│   │       ├── CMakeLists.txt
+│   │       ├── CMakePresets.json
+│   │       ├── CODEOWNERS
+│   │       ├── common
+│   │       │   ├── arg.cpp
+│   │       │   ├── arg.h
+│   │       │   ├── base64.hpp
+│   │       │   ├── build-info.cpp.in
+│   │       │   ├── chat.cpp
+│   │       │   ├── chat.h
+│   │       │   ├── chat-parser.cpp
+│   │       │   ├── chat-parser.h
+│   │       │   ├── chat-parser-xml-toolcall.cpp
+│   │       │   ├── chat-parser-xml-toolcall.h
+│   │       │   ├── chat-peg-parser.cpp
+│   │       │   ├── chat-peg-parser.h
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── common.cpp
+│   │       │   ├── common.h
+│   │       │   ├── console.cpp
+│   │       │   ├── console.h
+│   │       │   ├── debug.cpp
+│   │       │   ├── debug.h
+│   │       │   ├── download.cpp
+│   │       │   ├── download.h
+│   │       │   ├── http.h
+│   │       │   ├── jinja
+│   │       │   ├── json-partial.cpp
+│   │       │   ├── json-partial.h
+│   │       │   ├── json-schema-to-grammar.cpp
+│   │       │   ├── json-schema-to-grammar.h
+│   │       │   ├── llguidance.cpp
+│   │       │   ├── log.cpp
+│   │       │   ├── log.h
+│   │       │   ├── ngram-cache.cpp
+│   │       │   ├── ngram-cache.h
+│   │       │   ├── peg-parser.cpp
+│   │       │   ├── peg-parser.h
+│   │       │   ├── preset.cpp
+│   │       │   ├── preset.h
+│   │       │   ├── regex-partial.cpp
+│   │       │   ├── regex-partial.h
+│   │       │   ├── sampling.cpp
+│   │       │   ├── sampling.h
+│   │       │   ├── speculative.cpp
+│   │       │   ├── speculative.h
+│   │       │   ├── unicode.cpp
+│   │       │   └── unicode.h
+│   │       ├── CONTRIBUTING.md
+│   │       ├── convert_hf_to_gguf.py
+│   │       ├── convert_hf_to_gguf_update.py
+│   │       ├── convert_llama_ggml_to_gguf.py
+│   │       ├── convert_lora_to_gguf.py
+│   │       ├── .devops
+│   │       │   ├── cann.Dockerfile
+│   │       │   ├── cpu.Dockerfile
+│   │       │   ├── cuda.Dockerfile
+│   │       │   ├── cuda-new.Dockerfile
+│   │       │   ├── intel.Dockerfile
+│   │       │   ├── llama-cli-cann.Dockerfile
+│   │       │   ├── llama-cpp-cuda.srpm.spec
+│   │       │   ├── llama-cpp.srpm.spec
+│   │       │   ├── musa.Dockerfile
+│   │       │   ├── nix
+│   │       │   ├── rocm.Dockerfile
+│   │       │   ├── s390x.Dockerfile
+│   │       │   ├── tools.sh
+│   │       │   └── vulkan.Dockerfile
+│   │       ├── .dockerignore
+│   │       ├── docs
+│   │       │   ├── android
+│   │       │   ├── android.md
+│   │       │   ├── backend
+│   │       │   ├── build.md
+│   │       │   ├── build-riscv64-spacemit.md
+│   │       │   ├── build-s390x.md
+│   │       │   ├── development
+│   │       │   ├── docker.md
+│   │       │   ├── function-calling.md
+│   │       │   ├── install.md
+│   │       │   ├── llguidance.md
+│   │       │   ├── multimodal
+│   │       │   ├── multimodal.md
+│   │       │   ├── ops
+│   │       │   ├── ops.md
+│   │       │   └── preset.md
+│   │       ├── .ecrc
+│   │       ├── .editorconfig
+│   │       ├── examples
+│   │       │   ├── batched
+│   │       │   ├── batched.swift
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── convert_legacy_llama.py
+│   │       │   ├── convert-llama2c-to-ggml
+│   │       │   ├── debug
+│   │       │   ├── deprecation-warning
+│   │       │   ├── diffusion
+│   │       │   ├── embedding
+│   │       │   ├── eval-callback
+│   │       │   ├── gen-docs
+│   │       │   ├── gguf
+│   │       │   ├── gguf-hash
+│   │       │   ├── idle
+│   │       │   ├── json_schema_pydantic_example.py
+│   │       │   ├── json_schema_to_grammar.py
+│   │       │   ├── llama.android
+│   │       │   ├── llama.swiftui
+│   │       │   ├── llama.vim
+│   │       │   ├── lookahead
+│   │       │   ├── lookup
+│   │       │   ├── model-conversion
+│   │       │   ├── parallel
+│   │       │   ├── passkey
+│   │       │   ├── pydantic_models_to_grammar_examples.py
+│   │       │   ├── pydantic_models_to_grammar.py
+│   │       │   ├── reason-act.sh
+│   │       │   ├── regex_to_grammar.py
+│   │       │   ├── retrieval
+│   │       │   ├── save-load-state
+│   │       │   ├── server_embd.py
+│   │       │   ├── server-llama2-13B.sh
+│   │       │   ├── simple
+│   │       │   ├── simple-chat
+│   │       │   ├── simple-cmake-pkg
+│   │       │   ├── speculative
+│   │       │   ├── speculative-simple
+│   │       │   ├── sycl
+│   │       │   ├── training
+│   │       │   └── ts-type-to-grammar.sh
+│   │       ├── .flake8
+│   │       ├── flake.lock
+│   │       ├── flake.nix
+│   │       ├── .gemini
+│   │       │   └── settings.json
+│   │       ├── ggml
+│   │       │   ├── cmake
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── .gitignore
+│   │       │   ├── include
+│   │       │   └── src
+│   │       ├── gguf-py
+│   │       │   ├── examples
+│   │       │   ├── gguf
+│   │       │   ├── LICENSE
+│   │       │   ├── pyproject.toml
+│   │       │   ├── README.md
+│   │       │   └── tests
+│   │       ├── .git
+│   │       │   ├── config
+│   │       │   ├── description
+│   │       │   ├── HEAD
+│   │       │   ├── hooks
+│   │       │   ├── index
+│   │       │   ├── info
+│   │       │   ├── logs
+│   │       │   ├── objects
+│   │       │   ├── packed-refs
+│   │       │   └── refs
+│   │       ├── .github
+│   │       │   ├── actions
+│   │       │   ├── ISSUE_TEMPLATE
+│   │       │   ├── labeler.yml
+│   │       │   ├── pull_request_template.md
+│   │       │   └── workflows
+│   │       ├── .gitignore
+│   │       ├── .gitmodules
+│   │       ├── grammars
+│   │       │   ├── arithmetic.gbnf
+│   │       │   ├── c.gbnf
+│   │       │   ├── chess.gbnf
+│   │       │   ├── english.gbnf
+│   │       │   ├── japanese.gbnf
+│   │       │   ├── json_arr.gbnf
+│   │       │   ├── json.gbnf
+│   │       │   ├── list.gbnf
+│   │       │   └── README.md
+│   │       ├── include
+│   │       │   ├── llama-cpp.h
+│   │       │   └── llama.h
+│   │       ├── LICENSE
+│   │       ├── licenses
+│   │       │   └── LICENSE-jsonhpp
+│   │       ├── Makefile
+│   │       ├── media
+│   │       │   ├── llama0-banner.png
+│   │       │   ├── llama0-logo.png
+│   │       │   ├── llama1-banner.png
+│   │       │   ├── llama1-icon.png
+│   │       │   ├── llama1-icon.svg
+│   │       │   ├── llama1-icon-transparent.png
+│   │       │   ├── llama1-icon-transparent.svg
+│   │       │   ├── llama1-logo.png
+│   │       │   ├── llama1-logo.svg
+│   │       │   ├── matmul.png
+│   │       │   └── matmul.svg
+│   │       ├── models
+│   │       │   ├── .editorconfig
+│   │       │   ├── ggml-vocab-aquila.gguf
+│   │       │   ├── ggml-vocab-baichuan.gguf
+│   │       │   ├── ggml-vocab-bert-bge.gguf
+│   │       │   ├── ggml-vocab-bert-bge.gguf.inp
+│   │       │   ├── ggml-vocab-bert-bge.gguf.out
+│   │       │   ├── ggml-vocab-command-r.gguf
+│   │       │   ├── ggml-vocab-command-r.gguf.inp
+│   │       │   ├── ggml-vocab-command-r.gguf.out
+│   │       │   ├── ggml-vocab-deepseek-coder.gguf
+│   │       │   ├── ggml-vocab-deepseek-coder.gguf.inp
+│   │       │   ├── ggml-vocab-deepseek-coder.gguf.out
+│   │       │   ├── ggml-vocab-deepseek-llm.gguf
+│   │       │   ├── ggml-vocab-deepseek-llm.gguf.inp
+│   │       │   ├── ggml-vocab-deepseek-llm.gguf.out
+│   │       │   ├── ggml-vocab-falcon.gguf
+│   │       │   ├── ggml-vocab-falcon.gguf.inp
+│   │       │   ├── ggml-vocab-falcon.gguf.out
+│   │       │   ├── ggml-vocab-gpt-2.gguf
+│   │       │   ├── ggml-vocab-gpt-2.gguf.inp
+│   │       │   ├── ggml-vocab-gpt-2.gguf.out
+│   │       │   ├── ggml-vocab-gpt-neox.gguf
+│   │       │   ├── ggml-vocab-llama-bpe.gguf
+│   │       │   ├── ggml-vocab-llama-bpe.gguf.inp
+│   │       │   ├── ggml-vocab-llama-bpe.gguf.out
+│   │       │   ├── ggml-vocab-llama-spm.gguf
+│   │       │   ├── ggml-vocab-llama-spm.gguf.inp
+│   │       │   ├── ggml-vocab-llama-spm.gguf.out
+│   │       │   ├── ggml-vocab-mpt.gguf
+│   │       │   ├── ggml-vocab-mpt.gguf.inp
+│   │       │   ├── ggml-vocab-mpt.gguf.out
+│   │       │   ├── ggml-vocab-nomic-bert-moe.gguf
+│   │       │   ├── ggml-vocab-phi-3.gguf
+│   │       │   ├── ggml-vocab-phi-3.gguf.inp
+│   │       │   ├── ggml-vocab-phi-3.gguf.out
+│   │       │   ├── ggml-vocab-qwen2.gguf
+│   │       │   ├── ggml-vocab-qwen2.gguf.inp
+│   │       │   ├── ggml-vocab-qwen2.gguf.out
+│   │       │   ├── ggml-vocab-refact.gguf
+│   │       │   ├── ggml-vocab-refact.gguf.inp
+│   │       │   ├── ggml-vocab-refact.gguf.out
+│   │       │   ├── ggml-vocab-starcoder.gguf
+│   │       │   ├── ggml-vocab-starcoder.gguf.inp
+│   │       │   ├── ggml-vocab-starcoder.gguf.out
+│   │       │   └── templates
+│   │       ├── mypy.ini
+│   │       ├── pocs
+│   │       │   ├── CMakeLists.txt
+│   │       │   └── vdot
+│   │       ├── poetry.lock
+│   │       ├── .pre-commit-config.yaml
+│   │       ├── pyproject.toml
+│   │       ├── pyrightconfig.json
+│   │       ├── README.md
+│   │       ├── requirements
+│   │       │   ├── requirements-all.txt
+│   │       │   ├── requirements-compare-llama-bench.txt
+│   │       │   ├── requirements-convert_hf_to_gguf.txt
+│   │       │   ├── requirements-convert_hf_to_gguf_update.txt
+│   │       │   ├── requirements-convert_legacy_llama.txt
+│   │       │   ├── requirements-convert_llama_ggml_to_gguf.txt
+│   │       │   ├── requirements-convert_lora_to_gguf.txt
+│   │       │   ├── requirements-gguf_editor_gui.txt
+│   │       │   ├── requirements-pydantic.txt
+│   │       │   ├── requirements-server-bench.txt
+│   │       │   ├── requirements-test-tokenizer-random.txt
+│   │       │   └── requirements-tool_bench.txt
+│   │       ├── requirements.txt
+│   │       ├── scripts
+│   │       │   ├── apple
+│   │       │   ├── bench-models.sh
+│   │       │   ├── build-info.sh
+│   │       │   ├── check-requirements.sh
+│   │       │   ├── compare-commits.sh
+│   │       │   ├── compare-llama-bench.py
+│   │       │   ├── compare-logprobs.py
+│   │       │   ├── create_ops_docs.py
+│   │       │   ├── debug-test.sh
+│   │       │   ├── fetch_server_test_models.py
+│   │       │   ├── gen-authors.sh
+│   │       │   ├── gen-unicode-data.py
+│   │       │   ├── get_chat_template.py
+│   │       │   ├── get-flags.mk
+│   │       │   ├── get-hellaswag.sh
+│   │       │   ├── get-pg.sh
+│   │       │   ├── get-wikitext-103.sh
+│   │       │   ├── get-wikitext-2.sh
+│   │       │   ├── get-winogrande.sh
+│   │       │   ├── hf.sh
+│   │       │   ├── install-oneapi.bat
+│   │       │   ├── jinja
+│   │       │   ├── pr2wt.sh
+│   │       │   ├── server-bench.py
+│   │       │   ├── serve-static.js
+│   │       │   ├── snapdragon
+│   │       │   ├── sync-ggml-am.sh
+│   │       │   ├── sync-ggml.last
+│   │       │   ├── sync-ggml.sh
+│   │       │   ├── sync_vendor.py
+│   │       │   ├── tool_bench.py
+│   │       │   ├── tool_bench.sh
+│   │       │   ├── verify-checksum-models.py
+│   │       │   └── xxd.cmake
+│   │       ├── SECURITY.md
+│   │       ├── src
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── llama-adapter.cpp
+│   │       │   ├── llama-adapter.h
+│   │       │   ├── llama-arch.cpp
+│   │       │   ├── llama-arch.h
+│   │       │   ├── llama-batch.cpp
+│   │       │   ├── llama-batch.h
+│   │       │   ├── llama-chat.cpp
+│   │       │   ├── llama-chat.h
+│   │       │   ├── llama-context.cpp
+│   │       │   ├── llama-context.h
+│   │       │   ├── llama-cparams.cpp
+│   │       │   ├── llama-cparams.h
+│   │       │   ├── llama.cpp
+│   │       │   ├── llama-grammar.cpp
+│   │       │   ├── llama-grammar.h
+│   │       │   ├── llama-graph.cpp
+│   │       │   ├── llama-graph.h
+│   │       │   ├── llama-hparams.cpp
+│   │       │   ├── llama-hparams.h
+│   │       │   ├── llama-impl.cpp
+│   │       │   ├── llama-impl.h
+│   │       │   ├── llama-io.cpp
+│   │       │   ├── llama-io.h
+│   │       │   ├── llama-kv-cache.cpp
+│   │       │   ├── llama-kv-cache.h
+│   │       │   ├── llama-kv-cache-iswa.cpp
+│   │       │   ├── llama-kv-cache-iswa.h
+│   │       │   ├── llama-kv-cells.h
+│   │       │   ├── llama-memory.cpp
+│   │       │   ├── llama-memory.h
+│   │       │   ├── llama-memory-hybrid.cpp
+│   │       │   ├── llama-memory-hybrid.h
+│   │       │   ├── llama-memory-recurrent.cpp
+│   │       │   ├── llama-memory-recurrent.h
+│   │       │   ├── llama-mmap.cpp
+│   │       │   ├── llama-mmap.h
+│   │       │   ├── llama-model.cpp
+│   │       │   ├── llama-model.h
+│   │       │   ├── llama-model-loader.cpp
+│   │       │   ├── llama-model-loader.h
+│   │       │   ├── llama-model-saver.cpp
+│   │       │   ├── llama-model-saver.h
+│   │       │   ├── llama-quant.cpp
+│   │       │   ├── llama-quant.h
+│   │       │   ├── llama-sampling.cpp
+│   │       │   ├── llama-sampling.h
+│   │       │   ├── llama-vocab.cpp
+│   │       │   ├── llama-vocab.h
+│   │       │   ├── models
+│   │       │   ├── unicode.cpp
+│   │       │   ├── unicode-data.cpp
+│   │       │   ├── unicode-data.h
+│   │       │   └── unicode.h
+│   │       ├── tests
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── get-model.cpp
+│   │       │   ├── get-model.h
+│   │       │   ├── .gitignore
+│   │       │   ├── peg-parser
+│   │       │   ├── run-json-schema-to-grammar.mjs
+│   │       │   ├── test-alloc.cpp
+│   │       │   ├── test-arg-parser.cpp
+│   │       │   ├── test-autorelease.cpp
+│   │       │   ├── test-backend-ops.cpp
+│   │       │   ├── test-backend-sampler.cpp
+│   │       │   ├── test-barrier.cpp
+│   │       │   ├── test-c.c
+│   │       │   ├── test-chat.cpp
+│   │       │   ├── test-chat-parser.cpp
+│   │       │   ├── test-chat-peg-parser.cpp
+│   │       │   ├── test-chat-template.cpp
+│   │       │   ├── test-double-float.cpp
+│   │       │   ├── test-gbnf-validator.cpp
+│   │       │   ├── test-gguf.cpp
+│   │       │   ├── test-grammar-integration.cpp
+│   │       │   ├── test-grammar-llguidance.cpp
+│   │       │   ├── test-grammar-parser.cpp
+│   │       │   ├── testing.h
+│   │       │   ├── test-jinja.cpp
+│   │       │   ├── test-json-partial.cpp
+│   │       │   ├── test-json-schema-to-grammar.cpp
+│   │       │   ├── test-llama-grammar.cpp
+│   │       │   ├── test-log.cpp
+│   │       │   ├── test-lora-conversion-inference.sh
+│   │       │   ├── test-model-load-cancel.cpp
+│   │       │   ├── test-mtmd-c-api.c
+│   │       │   ├── test-opt.cpp
+│   │       │   ├── test-peg-parser.cpp
+│   │       │   ├── test-quantize-fns.cpp
+│   │       │   ├── test-quantize-perf.cpp
+│   │       │   ├── test-quantize-stats.cpp
+│   │       │   ├── test-regex-partial.cpp
+│   │       │   ├── test-rope.cpp
+│   │       │   ├── test-sampling.cpp
+│   │       │   ├── test-state-restore-fragmented.cpp
+│   │       │   ├── test-thread-safety.cpp
+│   │       │   ├── test-tokenizer-0.cpp
+│   │       │   ├── test-tokenizer-0.py
+│   │       │   ├── test-tokenizer-0.sh
+│   │       │   ├── test-tokenizer-1-bpe.cpp
+│   │       │   ├── test-tokenizer-1-spm.cpp
+│   │       │   ├── test-tokenizer-random.py
+│   │       │   └── test-tokenizers-repo.sh
+│   │       ├── tools
+│   │       │   ├── batched-bench
+│   │       │   ├── cli
+│   │       │   ├── CMakeLists.txt
+│   │       │   ├── completion
+│   │       │   ├── cvector-generator
+│   │       │   ├── export-lora
+│   │       │   ├── fit-params
+│   │       │   ├── gguf-split
+│   │       │   ├── imatrix
+│   │       │   ├── llama-bench
+│   │       │   ├── mtmd
+│   │       │   ├── perplexity
+│   │       │   ├── quantize
+│   │       │   ├── rpc
+│   │       │   ├── server
+│   │       │   ├── tokenize
+│   │       │   └── tts
+│   │       └── vendor
+│   │           ├── cpp-httplib
+│   │           ├── miniaudio
+│   │           ├── nlohmann
+│   │           ├── sheredom
+│   │           └── stb
+│   ├── .vscode
+│   │   └── settings.json
+│   ├── xps_diagnostics.condensed.txt
+│   ├── xps_diagnostics.txt
+│   └── xps_diagnostics.xps.txt
+├── ai-assistant
+│   └── venv
+│       ├── bin
+│       │   ├── activate
+│       │   ├── activate.csh
+│       │   ├── activate.fish
+│       │   ├── Activate.ps1
+│       │   ├── pip
+│       │   ├── pip3
+│       │   ├── pip3.13
+│       │   ├── python -> python3
+│       │   ├── python3 -> /usr/bin/python3
+│       │   └── python3.13 -> python3
+│       ├── .gitignore
+│       ├── include
+│       │   └── python3.13
+│       ├── lib
+│       │   └── python3.13
+│       │       └── site-packages
+│       ├── lib64 -> lib
+│       └── pyvenv.cfg
+├── ai-models
+│   └── mistral-7b-instruct-v0.2.Q4_K_M.gguf
+├── capabilities
+│   ├── __init__.py
+│   └── __pycache__
+│       └── __init__.cpython-313.pyc
+├── llama-cli.sh
+├── miniforge3
+│   ├── bin
+│   │   ├── 2to3 -> 2to3-3.12
+│   │   ├── 2to3-3.12
+│   │   ├── activate
+│   │   ├── adig
+│   │   ├── ahost
+│   │   ├── archspec
+│   │   ├── bsdcat
+│   │   ├── bsdcpio
+│   │   ├── bsdtar
+│   │   ├── bsdunzip
+│   │   ├── bunzip2
+│   │   ├── bzcat
+│   │   ├── bzcmp -> bzdiff
+│   │   ├── bzdiff
+│   │   ├── bzegrep -> bzgrep
+│   │   ├── bzfgrep -> bzgrep
+│   │   ├── bzgrep
+│   │   ├── bzip2
+│   │   ├── bzip2recover
+│   │   ├── bzless -> bzmore
+│   │   ├── bzmore
+│   │   ├── captoinfo -> tic
+│   │   ├── clear
+│   │   ├── compile_et
+│   │   ├── conda
+│   │   ├── conda2solv
+│   │   ├── conda-env
+│   │   ├── cph
+│   │   ├── c_rehash
+│   │   ├── curl-config
+│   │   ├── deactivate
+│   │   ├── distro
+│   │   ├── dumpsolv
+│   │   ├── gss-client
+│   │   ├── idle3 -> idle3.12
+│   │   ├── idle3.12
+│   │   ├── infocmp
+│   │   ├── infotocap -> tic
+│   │   ├── installcheck
+│   │   ├── jsondiff
+│   │   ├── jsonpatch
+│   │   ├── jsonpointer
+│   │   ├── k5srvutil
+│   │   ├── kadmin
+│   │   ├── kdestroy
+│   │   ├── keyctl
+│   │   ├── kinit
+│   │   ├── klist
+│   │   ├── kpasswd
+│   │   ├── krb5-config
+│   │   ├── ksu
+│   │   ├── kswitch
+│   │   ├── ktutil
+│   │   ├── kvno
+│   │   ├── lz4
+│   │   ├── lz4c -> lz4
+│   │   ├── lz4cat -> lz4
+│   │   ├── mamba
+│   │   ├── mamba-package
+│   │   ├── menuinst
+│   │   ├── mergesolv
+│   │   ├── ncurses6-config
+│   │   ├── ncursesw6-config
+│   │   ├── nghttp
+│   │   ├── nghttpd
+│   │   ├── nghttpx
+│   │   ├── normalizer
+│   │   ├── openssl
+│   │   ├── pip
+│   │   ├── pip3
+│   │   ├── pydoc -> pydoc3.12
+│   │   ├── pydoc3 -> pydoc3.12
+│   │   ├── pydoc3.12
+│   │   ├── python -> python3.12
+│   │   ├── python3 -> python3.12
+│   │   ├── python3.1 -> python3.12
+│   │   ├── python3.12
+│   │   ├── python3.12-config
+│   │   ├── python3-config -> python3.12-config
+│   │   ├── repo2solv
+│   │   ├── reset -> tset
+│   │   ├── sclient
+│   │   ├── sim_client
+│   │   ├── sqlite3_analyzer
+│   │   ├── tabs
+│   │   ├── tclsh -> tclsh8.6
+│   │   ├── tclsh8.6
+│   │   ├── testsolv
+│   │   ├── tic
+│   │   ├── toe
+│   │   ├── tput
+│   │   ├── tqdm
+│   │   ├── tset
+│   │   ├── unlz4 -> lz4
+│   │   ├── unzstd -> zstd
+│   │   ├── uuclient
+│   │   ├── wheel
+│   │   ├── wish -> wish8.6
+│   │   ├── wish8.6
+│   │   ├── x86_64-conda-linux-gnu-ld
+│   │   ├── xmlcatalog
+│   │   ├── xmllint
+│   │   ├── zstd
+│   │   ├── zstdcat -> zstd
+│   │   ├── zstdgrep
+│   │   ├── zstdless
+│   │   └── zstdmt -> zstd
+│   ├── compiler_compat
+│   │   ├── ld -> ../bin/x86_64-conda-linux-gnu-ld
+│   │   └── README
+│   ├── _conda -> /home/deck/miniforge3/micromamba
+│   ├── condabin
+│   │   ├── conda
+│   │   └── mamba -> ../bin/mamba
+│   ├── conda-meta
+│   │   ├── archspec-0.2.5-pyhd8ed1ab_0.json
+│   │   ├── boltons-25.0.0-pyhd8ed1ab_0.json
+│   │   ├── brotli-python-1.2.0-py312hdb49522_1.json
+│   │   ├── bzip2-1.0.8-hda65f42_8.json
+│   │   ├── ca-certificates-2025.11.12-hbd8a1cb_0.json
+│   │   ├── c-ares-1.34.5-hb9d3cd8_0.json
+│   │   ├── certifi-2025.11.12-pyhd8ed1ab_0.json
+│   │   ├── cffi-2.0.0-py312h460c074_1.json
+│   │   ├── charset-normalizer-3.4.4-pyhd8ed1ab_0.json
+│   │   ├── colorama-0.4.6-pyhd8ed1ab_1.json
+│   │   ├── conda-25.11.0-py312h7900ff3_0.json
+│   │   ├── conda-libmamba-solver-25.11.0-pyhd8ed1ab_0.json
+│   │   ├── conda-package-handling-2.4.0-pyh7900ff3_2.json
+│   │   ├── conda-package-streaming-0.12.0-pyhd8ed1ab_0.json
+│   │   ├── cpp-expected-1.3.1-h171cf75_0.json
+│   │   ├── distro-1.9.0-pyhd8ed1ab_1.json
+│   │   ├── fmt-12.0.0-h2b0788b_0.json
+│   │   ├── frozendict-2.4.7-py312h4c3975b_0.json
+│   │   ├── h2-4.3.0-pyhcf101f3_0.json
+│   │   ├── history
+│   │   ├── hpack-4.1.0-pyhd8ed1ab_0.json
+│   │   ├── hyperframe-6.1.0-pyhd8ed1ab_0.json
+│   │   ├── idna-3.11-pyhd8ed1ab_0.json
+│   │   ├── initial-state.explicit.txt
+│   │   ├── jsonpatch-1.33-pyhd8ed1ab_1.json
+│   │   ├── jsonpointer-3.0.0-py312h7900ff3_2.json
+│   │   ├── keyutils-1.6.3-hb9d3cd8_0.json
+│   │   ├── krb5-1.21.3-h659f571_0.json
+│   │   ├── ld_impl_linux-64-2.45-default_hbd61a6d_104.json
+│   │   ├── libarchive-3.8.2-gpl_h7be2006_100.json
+│   │   ├── libcurl-8.17.0-h4e3cde8_0.json
+│   │   ├── libedit-3.1.20250104-pl5321h7949ede_0.json
+│   │   ├── libev-4.33-hd590300_2.json
+│   │   ├── libexpat-2.7.3-hecca717_0.json
+│   │   ├── libffi-3.5.2-h9ec8514_0.json
+│   │   ├── libgcc-15.2.0-he0feb66_15.json
+│   │   ├── _libgcc_mutex-0.1-conda_forge.json
+│   │   ├── libgcc-ng-15.2.0-h69a702a_15.json
+│   │   ├── libgomp-15.2.0-he0feb66_15.json
+│   │   ├── libiconv-1.18-h3b78370_2.json
+│   │   ├── liblzma-5.8.1-hb9d3cd8_2.json
+│   │   ├── libmamba-2.4.0-hed7d790_1.json
+│   │   ├── libmambapy-2.4.0-py312h17091a9_1.json
+│   │   ├── libnghttp2-1.67.0-had1ee68_0.json
+│   │   ├── libnsl-2.0.1-hb9d3cd8_1.json
+│   │   ├── libsolv-0.7.35-h9463b59_0.json
+│   │   ├── libsqlite-3.51.1-h0c1763c_0.json
+│   │   ├── libssh2-1.11.1-hcf80075_0.json
+│   │   ├── libstdcxx-15.2.0-h934c35e_15.json
+│   │   ├── libstdcxx-ng-15.2.0-hdf11a46_15.json
+│   │   ├── libuuid-2.41.2-h5347b49_1.json
+│   │   ├── libxcrypt-4.4.36-hd590300_1.json
+│   │   ├── libxml2-16-2.15.1-hf2a90c1_0.json
+│   │   ├── libxml2-2.15.1-h031cc0b_0.json
+│   │   ├── libzlib-1.3.1-hb9d3cd8_2.json
+│   │   ├── lz4-c-1.10.0-h5888daf_1.json
+│   │   ├── lzo-2.10-h280c20c_1002.json
+│   │   ├── mamba-2.4.0-h7ae174a_1.json
+│   │   ├── menuinst-2.4.1-py312h7900ff3_0.json
+│   │   ├── msgpack-python-1.1.2-py312hd9148b4_1.json
+│   │   ├── ncurses-6.5-h2d0b736_3.json
+│   │   ├── nlohmann_json-abi-3.12.0-h0f90c79_1.json
+│   │   ├── _openmp_mutex-4.5-2_gnu.json
+│   │   ├── openssl-3.6.0-h26f9b46_0.json
+│   │   ├── packaging-25.0-pyh29332c3_1.json
+│   │   ├── pip-25.3-pyh8b19718_0.json
+│   │   ├── platformdirs-4.5.0-pyhcf101f3_0.json
+│   │   ├── pluggy-1.6.0-pyhf9edf01_1.json
+│   │   ├── pybind11-abi-11-hc364b38_1.json
+│   │   ├── pycosat-0.6.6-py312h4c3975b_3.json
+│   │   ├── pycparser-2.22-pyh29332c3_1.json
+│   │   ├── pysocks-1.7.1-pyha55dd90_7.json
+│   │   ├── python-3.12.12-hd63d673_1_cpython.json
+│   │   ├── python_abi-3.12-8_cp312.json
+│   │   ├── readline-8.2-h8c095d6_2.json
+│   │   ├── reproc-14.2.5.post0-hb9d3cd8_0.json
+│   │   ├── reproc-cpp-14.2.5.post0-h5888daf_0.json
+│   │   ├── requests-2.32.5-pyhd8ed1ab_0.json
+│   │   ├── ruamel.yaml-0.18.16-py312h4c3975b_0.json
+│   │   ├── ruamel.yaml.clib-0.2.14-py312h4c3975b_0.json
+│   │   ├── setuptools-80.9.0-pyhff2d567_0.json
+│   │   ├── simdjson-4.2.2-hb700be7_0.json
+│   │   ├── tk-8.6.13-noxft_ha0e22de_103.json
+│   │   ├── tqdm-4.67.1-pyhd8ed1ab_1.json
+│   │   ├── truststore-0.10.3-pyhe01879c_0.json
+│   │   ├── tzdata-2025b-h78e105d_0.json
+│   │   ├── urllib3-2.5.0-pyhd8ed1ab_0.json
+│   │   ├── wheel-0.45.1-pyhd8ed1ab_1.json
+│   │   ├── yaml-cpp-0.8.0-h3f2d84a_0.json
+│   │   ├── zstandard-0.25.0-py312h5253ce2_1.json
+│   │   └── zstd-1.5.7-hb78ec9c_6.json
+│   ├── .condarc
+│   ├── envs
+│   │   ├── ai
+│   │   │   ├── bin
+│   │   │   ├── compiler_compat
+│   │   │   ├── conda-meta
+│   │   │   ├── doc
+│   │   │   │   └── cmake-4.2
+│   │   │   ├── etc
+│   │   │   │   └── conda
+│   │   │   ├── include
+│   │   │   │   ├── curl
+│   │   │   │   ├── editline
+│   │   │   │   ├── gssapi
+│   │   │   │   ├── gssrpc
+│   │   │   │   ├── hwloc
+│   │   │   │   ├── kadm5
+│   │   │   │   ├── krb5
+│   │   │   │   ├── ncurses
+│   │   │   │   ├── ncursesw
+│   │   │   │   ├── nghttp2
+│   │   │   │   ├── openssl
+│   │   │   │   ├── python3.11
+│   │   │   │   ├── readline
+│   │   │   │   ├── rpcsvc
+│   │   │   │   ├── unicode
+│   │   │   │   ├── uuid
+│   │   │   │   └── uv
+│   │   │   ├── lib
+│   │   │   │   ├── bfd-plugins
+│   │   │   │   ├── cmake
+│   │   │   │   ├── gcc
+│   │   │   │   ├── icu
+│   │   │   │   ├── itcl4.2.3
+│   │   │   │   ├── krb5
+│   │   │   │   ├── perl5
+│   │   │   │   ├── pkgconfig
+│   │   │   │   ├── python3.11
+│   │   │   │   ├── sqlite3.40.0
+│   │   │   │   ├── tcl8
+│   │   │   │   ├── tcl8.6
+│   │   │   │   ├── tdbc1.1.5
+│   │   │   │   ├── tdbcmysql1.1.5
+│   │   │   │   ├── tdbcodbc1.1.5
+│   │   │   │   ├── tdbcpostgres1.1.5
+│   │   │   │   ├── thread2.8.8
+│   │   │   │   └── tk8.6
+│   │   │   ├── libexec
+│   │   │   │   ├── gcc
+│   │   │   │   └── git-core
+│   │   │   ├── man
+│   │   │   │   ├── man1
+│   │   │   │   ├── man3
+│   │   │   │   ├── man5
+│   │   │   │   └── man7
+│   │   │   ├── sbin
+│   │   │   ├── share
+│   │   │   │   ├── aclocal
+│   │   │   │   ├── bash-completion
+│   │   │   │   ├── cmake-4.2
+│   │   │   │   ├── doc
+│   │   │   │   ├── emacs
+│   │   │   │   ├── et
+│   │   │   │   ├── examples
+│   │   │   │   ├── gcc-14.3.0
+│   │   │   │   ├── git-core
+│   │   │   │   ├── git-gui
+│   │   │   │   ├── gitk
+│   │   │   │   ├── gitweb
+│   │   │   │   ├── hwloc
+│   │   │   │   ├── icu
+│   │   │   │   ├── info
+│   │   │   │   ├── keyutils
+│   │   │   │   ├── licenses
+│   │   │   │   ├── locale
+│   │   │   │   ├── man
+│   │   │   │   ├── perl5
+│   │   │   │   ├── tabset
+│   │   │   │   ├── terminfo
+│   │   │   │   ├── vim
+│   │   │   │   └── zoneinfo
+│   │   │   ├── ssl
+│   │   │   │   ├── certs
+│   │   │   │   └── misc
+│   │   │   ├── targets
+│   │   │   │   └── x86_64-linux
+│   │   │   └── x86_64-conda-linux-gnu
+│   │   │       ├── bin
+│   │   │       ├── lib
+│   │   │       └── sysroot
+│   │   └── .conda_envs_dir_test
+│   ├── etc
+│   │   ├── conda
+│   │   │   ├── activate.d
+│   │   │   └── test-files
+│   │   │       ├── h2
+│   │   │       ├── libsolv
+│   │   │       ├── pybind11-abi
+│   │   │       ├── yaml-cpp
+│   │   │       └── zstd
+│   │   ├── fish
+│   │   │   └── conf.d
+│   │   ├── profile.d
+│   │   └── request-key.conf
+│   ├── include
+│   │   ├── curl
+│   │   ├── editline
+│   │   ├── fmt
+│   │   ├── gssapi
+│   │   ├── gssrpc
+│   │   ├── kadm5
+│   │   ├── krb5
+│   │   ├── lzo
+│   │   ├── mamba
+│   │   │   ├── api
+│   │   │   ├── core
+│   │   │   ├── download
+│   │   │   ├── fs
+│   │   │   ├── solver
+│   │   │   │   └── libsolv
+│   │   │   ├── specs
+│   │   │   ├── util
+│   │   │   └── validation
+│   │   ├── ncurses
+│   │   ├── ncursesw
+│   │   ├── nghttp2
+│   │   ├── openssl
+│   │   ├── python3.12
+│   │   │   ├── cpython
+│   │   │   └── internal
+│   │   ├── readline
+│   │   ├── reproc
+│   │   ├── reproc++
+│   │   │   └── detail
+│   │   ├── rpcsvc
+│   │   ├── solv
+│   │   ├── tl
+│   │   ├── uuid
+│   │   └── yaml-cpp
+│   │       ├── contrib
+│   │       └── node
+│   │           └── detail
+│   ├── lib
+│   │   ├── cmake
+│   │   │   ├── c-ares
+│   │   │   ├── fmt
+│   │   │   ├── libmamba
+│   │   │   ├── libssh2
+│   │   │   ├── OpenSSL
+│   │   │   ├── reproc
+│   │   │   ├── reproc++
+│   │   │   ├── simdjson
+│   │   │   ├── yaml-cpp
+│   │   │   └── zstd
+│   │   ├── itcl4.2.3
+│   │   ├── krb5
+│   │   │   └── plugins
+│   │   │       ├── kdb
+│   │   │       ├── preauth
+│   │   │       └── tls
+│   │   ├── pkgconfig
+│   │   ├── python3.12
+│   │   │   ├── asyncio
+│   │   │   │   └── __pycache__
+│   │   │   ├── collections
+│   │   │   │   └── __pycache__
+│   │   │   ├── concurrent
+│   │   │   │   ├── futures
+│   │   │   │   └── __pycache__
+│   │   │   ├── config-3.12-x86_64-linux-gnu
+│   │   │   │   └── __pycache__
+│   │   │   ├── ctypes
+│   │   │   │   ├── macholib
+│   │   │   │   └── __pycache__
+│   │   │   ├── curses
+│   │   │   │   └── __pycache__
+│   │   │   ├── dbm
+│   │   │   │   └── __pycache__
+│   │   │   ├── email
+│   │   │   │   ├── mime
+│   │   │   │   └── __pycache__
+│   │   │   ├── encodings
+│   │   │   │   └── __pycache__
+│   │   │   ├── ensurepip
+│   │   │   │   ├── _bundled
+│   │   │   │   └── __pycache__
+│   │   │   ├── html
+│   │   │   │   └── __pycache__
+│   │   │   ├── http
+│   │   │   │   └── __pycache__
+│   │   │   ├── idlelib
+│   │   │   │   ├── Icons
+│   │   │   │   ├── idle_test
+│   │   │   │   └── __pycache__
+│   │   │   ├── importlib
+│   │   │   │   ├── metadata
+│   │   │   │   ├── __pycache__
+│   │   │   │   └── resources
+│   │   │   ├── json
+│   │   │   │   └── __pycache__
+│   │   │   ├── lib2to3
+│   │   │   │   ├── fixes
+│   │   │   │   ├── pgen2
+│   │   │   │   └── __pycache__
+│   │   │   ├── lib-dynload
+│   │   │   ├── logging
+│   │   │   │   └── __pycache__
+│   │   │   ├── multiprocessing
+│   │   │   │   ├── dummy
+│   │   │   │   └── __pycache__
+│   │   │   ├── __phello__
+│   │   │   │   └── __pycache__
+│   │   │   ├── __pycache__
+│   │   │   ├── pydoc_data
+│   │   │   │   └── __pycache__
+│   │   │   ├── re
+│   │   │   │   └── __pycache__
+│   │   │   ├── site-packages
+│   │   │   │   ├── archspec
+│   │   │   │   ├── archspec-0.2.5.dist-info
+│   │   │   │   ├── boltons
+│   │   │   │   ├── boltons-25.0.0.dist-info
+│   │   │   │   ├── brotli-1.2.0.dist-info
+│   │   │   │   ├── certifi
+│   │   │   │   ├── certifi-2025.11.12.dist-info
+│   │   │   │   ├── cffi
+│   │   │   │   ├── cffi-2.0.0.dist-info
+│   │   │   │   ├── charset_normalizer
+│   │   │   │   ├── charset_normalizer-3.4.4.dist-info
+│   │   │   │   ├── colorama
+│   │   │   │   ├── colorama-0.4.6.dist-info
+│   │   │   │   ├── conda
+│   │   │   │   ├── conda-25.11.0.dist-info
+│   │   │   │   ├── conda_env
+│   │   │   │   ├── conda_libmamba_solver
+│   │   │   │   ├── conda_libmamba_solver-25.11.0.dist-info
+│   │   │   │   ├── conda_package_handling
+│   │   │   │   ├── conda_package_handling-2.4.0.dist-info
+│   │   │   │   ├── conda_package_streaming
+│   │   │   │   ├── conda_package_streaming-0.12.0.dist-info
+│   │   │   │   ├── distro
+│   │   │   │   ├── distro-1.9.0.dist-info
+│   │   │   │   ├── _distutils_hack
+│   │   │   │   ├── frozendict
+│   │   │   │   ├── frozendict-2.4.7.dist-info
+│   │   │   │   ├── h2
+│   │   │   │   ├── h2-4.3.0.dist-info
+│   │   │   │   ├── hpack
+│   │   │   │   ├── hpack-4.1.0.dist-info
+│   │   │   │   ├── hyperframe
+│   │   │   │   ├── hyperframe-6.1.0.dist-info
+│   │   │   │   ├── idna
+│   │   │   │   ├── idna-3.11.dist-info
+│   │   │   │   ├── jsonpatch-1.33.dist-info
+│   │   │   │   ├── jsonpointer-3.0.0.dist-info
+│   │   │   │   ├── libmambapy
+│   │   │   │   ├── libmambapy-2.4.0.dist-info
+│   │   │   │   ├── menuinst
+│   │   │   │   ├── menuinst-2.4.1.dist-info
+│   │   │   │   ├── msgpack
+│   │   │   │   ├── msgpack-1.1.2.dist-info
+│   │   │   │   ├── packaging
+│   │   │   │   ├── packaging-25.0.dist-info
+│   │   │   │   ├── pip
+│   │   │   │   ├── pip-25.3.dist-info
+│   │   │   │   ├── pkg_resources
+│   │  
+The file is too long and its contents have been truncated.

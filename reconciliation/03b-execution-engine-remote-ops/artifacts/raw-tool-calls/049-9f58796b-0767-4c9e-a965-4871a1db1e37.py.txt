@@ -1,0 +1,52 @@
+persist = textwrap.indent(textwrap.dedent("""\
+# --- Persist run bundle artifacts (schemas-first, fail-closed) ---
+try:
+    # approvals.json
+    artifact.write_json("approvals.json", {
+        "schema_version": "1.0",
+        "run_id": run_id,
+        "created_utc": _utc_now_z(),
+        "approvals": approvals_out,
+    })
+
+    # plan.json (authorized execution plan)
+    if target:
+        target_obj = {
+            "type": "SSH",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+            "host": target,
+            "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown"),
+            "port": int(os.environ.get("TARGET_PORT", "22")),
+            "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() or "SHA256:UNKNOWN",
+        }
+    else:
+        target_obj = {
+            "type": "LOCAL",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or socket.gethostname(),
+        }
+
+    artifact.write_json("plan.json", {
+        "schema_version": "1.0",
+        "plan_id": run_id,
+        "created_utc": plan_created_utc,
+        "target": target_obj,
+        "steps": plan_steps,
+    })
+
+    # finalize hashes (requires metadata.json + plan.json + approvals.json + events.jsonl)
+    artifact.finalize_hashes()
+
+except RunArtifactError as e:
+    # Fail closed: schema / hashing violations are fatal
+    raise RuntimeError(f"Run artifact bundle failure: {e}") from e
+"""), "    ")
+
+txt = txt[:start] + persist + txt[end:]
+
+Path("/mnt/data/fixes_replacement.py").write_text(txt, encoding="utf-8")
+
+try:
+    py_compile.compile("/mnt/data/fixes_replacement.py", doraise=True)
+    print("OK")
+except Exception:
+    print(traceback.format_exc()[:1200])

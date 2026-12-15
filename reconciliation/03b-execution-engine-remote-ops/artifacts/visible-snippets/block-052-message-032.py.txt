@@ -1,0 +1,7 @@
+normalized: list[tuple[str | None, list[str], bool]] = []
+raw_commands: list[list[str]] = []
+
+for item in commands:
+    label, argv, needs_sudo = _normalize_command_item(item)
+    normalized.append((label, argv, needs_sudo))
+    raw_commands.append(argv)

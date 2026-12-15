@@ -1,0 +1,7 @@
+from pathlib import Path, PurePosixPath
+src_path = Path("/mnt/data/fixes_replacement.py")
+src = src_path.read_text(encoding="utf-8")
+# find problematic token line containing "ct, RunArtifactError"
+lines = src.splitlines()
+bad_idxs = [i for i,l in enumerate(lines) if "ct, RunArtifactError" in l]
+bad_idxs[:5], len(bad_idxs)

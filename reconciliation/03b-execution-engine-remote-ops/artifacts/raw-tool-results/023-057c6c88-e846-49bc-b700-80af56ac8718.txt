@@ -1,0 +1,73 @@
+ idx, (label, argv, needs_sudo) in enumerate(normalized, start=1):
+            if label:
+                print(f"\n>>> {label}")
+                transcript.write(f"step: {label}")
+
+            default_use_sudo = cap_wants_sudo or needs_sudo
+            default_final = (["sudo"] + argv) if default_use_sudo else argv
+            default_printable = (f"[{target}] " if target else "") + " ".join(default_final)
+
+            step_decision = prompt_step_approval(
+                capability=cap_name,
+                step_index=idx,
+                step_label=label,
+                printable_cmd=default_printable,
+                target=target,
+            )
+
+            transcript.render_event({"event": "step_decision", "decision": step_decision.name, "step_index": idx, "step_label": label, "command": default_printable})
+            logger.emit("step_decision", {"capability": cap_name, "decision": step_decision.name, "step_index": idx, "step_label": label, "command": default_printable, "target": target or "local"})
+
+            if step_decision == ApprovalDecision.SKIP:
+                continue
+
+            step_use_sudo = step_decision == ApprovalDecision.RUN_WITH_SUDO
+
+            if step_use_sudo and not allow_sudo:
+                transcript.render_event({"event": "blocked", "command": default_printable, "reason": "sudo not allowed by policy (allow_sudo=False)"})
+                logger.emit("error", {"command": default_printable, "message": "sudo requested but policy disallows allow_sudo"})
+                continue
+
+            use_sudo = step_use_sudo or needs_sudo
+            final_argv = (["sudo"] + argv) if use_sudo else argv
+            printable = (f"[{target}] " if target else "") + " ".join(final_argv)
+
+            step_record = build_approval_record(
+                scope="step",
+                capability=cap_name,
+                decision=step_decision,
+                target=target,
+                sudo=step_use_sudo,
+                planned_argvs=[final_argv],
+                step_index=idx,
+                step_label=label,
+            )
+            transcript.render_event({"event": "approval_record", "record": step_record.to_dict()})
+            logger.emit("approval_record", step_record.to_dict())
+
+            allowed, reason = _policy_allows(final_argv, step_use_sudo, target)
+            if not allowed:
+                print(f">>> {printable}")
+                logger.emit("error", {"command": printable, "message": f"POLICY BLOCK: {reason}"})
+                transcript.render_event({"event": "blocked", "command": printable, "reason": reason})
+                raise RuntimeError(f"Execution blocked by policy: {reason}")
+
+            h = command_hash(target=target, argv=final_argv, sudo=step_use_sudo)
+            exec_argv = _ssh_argv(target, final_argv) if target else final_argv
+
+            print(f">>> {printable}")
+
+            if dry_run:
+                result = "dry-run"
+            else:
+                subprocess.run(exec_argv, check=True)
+                result = "success"
+
+            logger.emit("command", {"command": printable, "hash": h, "sudo": step_use_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+            transcript.render_event({"event": "command", "command": printable, "hash": h, "sudo": step_use_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+
+
+def run_fix(capability_id: str, *, dry_run: bool = True, allow_sudo: bool = False) -> None:
+    cap = _coerce_capability(capability_id)
+    run_fixes([cap], dry_run=dry_run, allow_sudo=allow_sudo)
+

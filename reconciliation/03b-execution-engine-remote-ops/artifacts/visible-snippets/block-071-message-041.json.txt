@@ -1,0 +1,7 @@
+{
+  "evidence_id": "EVID_UPTIME",
+  "source": "stdout",
+  "step_id": "collect_uptime",
+  "hash": "...",
+  "excerpt": "..."
+}

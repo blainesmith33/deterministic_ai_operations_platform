@@ -1,0 +1,44 @@
+     etype = event.get("event", "unknown")
+
+        if etype == "capability":
+            name = str(event.get("name", ""))
+            self._write("")
+            self._write(f"[CAPABILITY {name}]")
+            self._write("-" * (12 + len(name)))
+
+        elif etype == "approval":
+            # Backwards-compatible
+            self._write(f"approval: {event.get('decision')}")
+
+        elif etype == "approval_record":
+            self._write("approval_record:")
+            rec = event.get("record") or {}
+            self._render_approval_record(rec)
+
+        elif etype == "step_decision":
+            self._write(f"step_decision: {event.get('decision')}")
+            if event.get("step_index") is not None:
+                self._write(f"  step_index: {event.get('step_index')}")
+            if event.get("step_label"):
+                self._write(f"  step_label: {event.get('step_label')}")
+            if event.get("command"):
+                self._write(f"  command: {event.get('command')}")
+
+        elif etype == "command":
+            self._write(f"COMMAND: {event.get('command')}")
+            if event.get("hash"):
+                self._write(f"  hash: {event.get('hash')}")
+            self._write(f"  sudo: {event.get('sudo')}")
+            self._write(f"  dry_run: {event.get('dry_run')}")
+            self._write(f"  result: {event.get('result')}")
+
+        elif etype == "blocked":
+            self._write(f"BLOCKED: {event.get('command')}")
+            self._write(f"  reason: {event.get('reason')}")
+
+        elif etype == "error":
+            self._write(f"ERROR: {event.get('message')}")
+
+        else:
+            self._write(f"EVENT: {etype} {event}")
+

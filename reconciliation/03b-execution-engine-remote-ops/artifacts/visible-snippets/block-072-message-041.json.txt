@@ -1,0 +1,16 @@
+{
+  "target": "...",
+  "hostkey": "...",
+  "steps": [
+    {
+      "step_hash": "...",
+      "argv": ["uname","-a"],
+      "needs_sudo": false,
+      "timeout": 10,
+      "expected_exit_codes": [0]
+    }
+  ],
+  "approval_chain_hash": "...",
+  "policy_hash": "...",
+  "registry_hash": "..."
+}

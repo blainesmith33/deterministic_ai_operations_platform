@@ -1,0 +1,6 @@
+(1)(deck@steamdeck ai-agent)$ python agent.py
+Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/agent.py", line 18, in <module>
+    from fixes import run_fix
+ImportError: cannot import name 'run_fix' from 'fixes' (/home/deck/ai-computer-diagnostician/ai-agent/fixes.py)
+(1)(deck@steamdeck ai-agent)$ 

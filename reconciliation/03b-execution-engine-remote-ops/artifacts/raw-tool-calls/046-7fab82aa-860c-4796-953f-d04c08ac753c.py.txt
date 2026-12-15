@@ -1,0 +1,3 @@
+txt = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+pos = txt.find("# --- Persist run bundle artifacts")
+pos

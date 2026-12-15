@@ -1,0 +1,85 @@
+from pathlib import Path
+import re, textwrap, py_compile, traceback, json
+
+txt = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+
+# Patch capability approval insertion block
+cap_pat = r"# Persist capability-level approval \(schema v1\.0\)[\s\S]*?approvals_out\.append\([\s\S]*?\)\n"
+m = re.search(cap_pat, txt)
+print("cap found", bool(m))
+cap_block = textwrap.indent(textwrap.dedent("""\
+# Persist capability-level approval (schema v1.0)
+_capd = cap_record.to_dict() if hasattr(cap_record, "to_dict") else dict(cap_record)
+approvals_out.append({
+    "approval_id": _capd.get("approval_id") or f"{run_id}-cap-{cap_name}",
+    "scope": "capability",
+    "state": "GRANTED" if cap_decision.name.startswith("RUN") else ("SKIP" if cap_decision == ApprovalDecision.SKIP else "DENIED"),
+    "created_utc": _capd.get("ts_utc") or _utc_now_z(),
+    "approver": _capd.get("approver") or os.environ.get("USER", "unknown"),
+    "method": "human_confirm",
+    "capability_id": cap_name,
+    "step_id": "capability",
+    "step_hash": hashlib.sha256(json.dumps(planned_argvs, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest(),
+    "target_binding": _target_binding(target),
+    "policy_hash": policy_hash,
+    "registry_hash": registry_hash,
+})
+"""), "        ") + "\n"
+if m:
+    txt = txt[:m.start()] + cap_block + txt[m.end():]
+
+# Ensure previous line ends with newline (logger.emit line)
+txt = txt.replace('logger.emit("approval_record", cap_record.to_dict())#', 'logger.emit("approval_record", cap_record.to_dict())\n        #')
+
+# Patch step approval insertion block
+step_pat = r"# Persist step-level approval \(schema v1\.0\)[\s\S]*?plan_steps\.append\([\s\S]*?\)\n"
+m2 = re.search(step_pat, txt)
+print("step found", bool(m2))
+step_block = textwrap.indent(textwrap.dedent("""\
+# Persist step-level approval (schema v1.0)
+_stepd = step_record.to_dict() if hasattr(step_record, "to_dict") else dict(step_record)
+step_id = _make_step_id(idx, label)
+step_hash = _step_hash(cap_name, step_id, argv, bool(needs_sudo or cap_wants_sudo), target)
+approvals_out.append({
+    "approval_id": _stepd.get("approval_id") or f"{run_id}-{cap_name}-{step_id}",
+    "scope": "step",
+    "state": "GRANTED" if step_decision.name.startswith("RUN") else ("SKIP" if step_decision == ApprovalDecision.SKIP else "DENIED"),
+    "created_utc": _stepd.get("ts_utc") or _utc_now_z(),
+    "approver": _stepd.get("approver") or os.environ.get("USER", "unknown"),
+    "method": "human_confirm",
+    "capability_id": cap_name,
+    "step_id": step_id,
+    "step_hash": step_hash,
+    "target_binding": _target_binding(target),
+    "policy_hash": policy_hash,
+    "registry_hash": registry_hash,
+})
+
+# If approved-to-run, add to authorized plan (written at end of run)
+if step_decision.name.startswith("RUN"):
+    plan_steps.append({
+        "step_hash": step_hash,
+        "capability_id": cap_name,
+        "step_id": step_id,
+        "risk_tier": "yellow",
+        "argv": (["sudo"] + argv) if (cap_wants_sudo or needs_sudo) else argv,
+        "needs_sudo": bool(cap_wants_sudo or needs_sudo),
+        "remote_ok": True,
+        "timeout_seconds": 60,
+        "expected_exit_codes": [0],
+        "artifacts": [],
+        "evidence_outputs": [],
+    })
+"""), "            ") + "\n"
+if m2:
+    txt = txt[:m2.start()] + step_block + txt[m2.end():]
+
+# Write back
+Path("/mnt/data/fixes_replacement.py").write_text(txt, encoding="utf-8")
+
+# Compile
+try:
+    py_compile.compile("/mnt/data/fixes_replacement.py", doraise=True)
+    print("OK")
+except Exception:
+    print(traceback.format_exc()[:1200])

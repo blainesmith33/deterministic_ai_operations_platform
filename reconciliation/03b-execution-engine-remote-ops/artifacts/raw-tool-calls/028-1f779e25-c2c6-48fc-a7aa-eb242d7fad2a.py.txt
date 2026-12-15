@@ -1,0 +1,43 @@
+from pathlib import Path
+import re
+src = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+
+# Patch capability step_hash line to avoid command_hash(planned_argvs)
+src = src.replace('"step_hash": command_hash(planned_argvs),',
+                  '"step_hash": hashlib.sha256(json.dumps(planned_argvs, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest(),')
+
+# Patch plan target creation block: find artifact.write_json("plan.json", { ... "target": { ... }, ...})
+# We'll replace that portion with code constructing target_obj.
+pattern = r'        # plan\.json \(authorized execution plan\)\n        artifact\.write_json\("plan\.json", \{\n            "schema_version": "1\.0",\n            "plan_id": run_id,\n            "created_utc": plan_created_utc,\n            "target": \{\n(?P<body>[\s\S]*?)\n            \},\n            "steps": plan_steps,\n        \}\)\n'
+m = re.search(pattern, src)
+if not m:
+    raise RuntimeError("plan block not found for patch")
+replacement = textwrap.dedent("""\
+        # plan.json (authorized execution plan)
+        if target:
+            target_obj = {
+                "type": "SSH",
+                "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+                "host": target,
+                "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown"),
+                "port": int(os.environ.get("TARGET_PORT", "22")),
+                "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() or "SHA256:UNKNOWN",
+            }
+        else:
+            target_obj = {
+                "type": "LOCAL",
+                "label": os.environ.get("TARGET_LABEL", "").strip() or socket.gethostname(),
+            }
+
+        artifact.write_json("plan.json", {
+            "schema_version": "1.0",
+            "plan_id": run_id,
+            "created_utc": plan_created_utc,
+            "target": target_obj,
+            "steps": plan_steps,
+        })
+""")
+src = re.sub(pattern, replacement, src)
+
+Path("/mnt/data/fixes_replacement.py").write_text(src, encoding="utf-8")
+len(src)

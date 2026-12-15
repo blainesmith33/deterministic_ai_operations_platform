@@ -1,0 +1,15 @@
+{
+  "run_id": "...",
+  "timestamp_utc": "...",
+  "target": {
+    "label": "xps-13-9360",
+    "hostkey_sha256": "...",
+    "os": "linux",
+    "arch": "x86_64",
+    "remote": true
+  },
+  "engine_version": "...",
+  "resolver_version": "...",
+  "policy_hash": "...",
+  "registry_hash": "..."
+}

@@ -1,0 +1,4 @@
+from pathlib import Path, PurePosixPath
+logger_src = Path("/mnt/data/logger.py").read_text()
+trans_src = Path("/mnt/data/transcript.py").read_text()
+logger_src[:400], trans_src[:400]

@@ -1,0 +1,55 @@
+501:             allowed, reason = _policy_allows(final_argv, step_use_sudo, target)
+502:             if not allowed:
+503:                 print(f">>> {printable}")
+504:                 logger.emit("error", {"command": printable, "message": f"POLICY BLOCK: {reason}"})
+505:                 transcript.render_event({"event": "blocked", "command": printable, "reason": reason})
+506:                 raise RuntimeError(f"Execution blocked by policy: {reason}")
+507: 
+508:             h = command_hash(target=target, argv=final_argv, sudo=step_use_sudo)
+509:             exec_argv = _ssh_argv(target, final_argv) if target else final_argv
+510: 
+511:             print(f">>> {printable}")
+512: 
+513:             if dry_run:
+514:                 result = "dry-run"
+515:             else:
+516:                 subprocess.run(exec_argv, check=True)
+517:                 result = "success"
+518: 
+519:             logger.emit("command", {"command": printable, "hash": h, "sudo": step_use_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+520:             transcript.render_event({"event": "command", "command": printable, "hash": h, "sudo": step_use_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+521: 
+522: 
+523: # --- Persist run bundle artifacts (schemas-first, fail-closed) ---
+524: try:
+525:     # approvals.json
+526:     artifact.write_json("approvals.json", {
+527:         "schema_version": "1.0",
+528:         "run_id": run_id,
+529:         "created_utc": _utc_now_z(),
+530:         "approvals": approvals_out,
+531:     })
+532: 
+533: # plan.json (authorized execution plan)
+534: if target:
+535:     target_obj = {
+536:         "type": "SSH",
+537:         "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+538:         "host": target,
+539:         "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown"),
+540:         "port": int(os.environ.get("TARGET_PORT", "22")),
+541:         "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() or "SHA256:UNKNOWN",
+542:     }
+543: else:
+544:     target_obj = {
+545:         "type": "LOCAL",
+546:         "label": os.environ.get("TARGET_LABEL", "").strip() or socket.gethostname(),
+547:     }
+548: 
+549: artifact.write_json("plan.json", {
+550:     "schema_version": "1.0",
+551:     "plan_id": run_id,
+552:     "created_utc": plan_created_utc,
+553:     "target": target_obj,
+554:     "steps": plan_steps,
+555: })

@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Diagnostician Event Line (JSONL)",
+  "type": "object",
+  "required": [
+    "ts_utc",
+    "event",
+    "run_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "ts_utc": {
+      "$ref": "#/$defs/utc_ts"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128
+    },
+    "event": {
+      "type": "string",
+      "enum": [
+        "RUN_START",
+        "RUN_END",
+        "SESSION_OPEN",
+        "SESSION_CLOSE",
+        "CAPABILITY_START",
+        "CAPABILITY_END",
+        "APPROVAL_RECORDED",
+        "STEP_START",
+        "STEP_END",
+        "STDOUT_CHUNK",
+        "STDERR_CHUNK",
+        "POLICY_DENY",
+        "REMOTE_IDENTITY_VERIFIED",
+        "ERROR"
+      ]
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "capability_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_]+$"
+    },
+    "step_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "step_hash": {
+      "$ref": "#/$defs/sha256"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "Lowercase hex sha256"
+    },
+    "utc_ts": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?Z$",
+      "description": "UTC timestamp in ISO-8601 with Z"
+    },
+    "risk_tier": {
+      "type": "string",
+      "enum": [
+        "green",
+        "yellow",
+        "red"
+      ]
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "LOCAL",
+        "SSH"
+      ]
+    },
+    "argv": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 512,
+        "allOf": [
+          {
+            "not": {
+              "pattern": "[;&|<>`]"
+            }
+          },
+          {
+            "not": {
+              "pattern": "\\$\\("
+            }
+          },
+          {
+            "not": {
+              "pattern": "\\|\\|"
+            }
+          },
+          {
+            "not": {
+              "pattern": "&&"
+            }
+          }
+        ]
+      },
+      "description": "argv array; no shell tokens"
+    }
+  }
+}

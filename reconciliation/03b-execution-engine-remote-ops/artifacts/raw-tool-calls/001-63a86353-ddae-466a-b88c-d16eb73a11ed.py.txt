@@ -1,0 +1,156 @@
+import json, re, shlex, os, copy, textwrap, pathlib
+
+in_reg = "/mnt/data/capability_registry.json"
+in_schema = "/mnt/data/capability_registry.schema.json"
+
+with open(in_reg, "r", encoding="utf-8") as f:
+    reg = json.load(f)
+
+# Helper transforms for known shell-ish patterns
+def cmd_to_argv_strict(cmd: str):
+    # Forbid obvious shells
+    if re.search(r"\b(sh|bash|zsh)\b\s+-lc\b", cmd):
+        return None, "uses shell -lc"
+    if "&&" in cmd or "||" in cmd or ";" in cmd or ">/dev/null" in cmd or "2>&1" in cmd or "|" in cmd or "<" in cmd or ">" in cmd:
+        return None, "contains shell operators/redirection"
+    # naive split (commands are simple)
+    return shlex.split(cmd), None
+
+def rewrite_step(step: dict):
+    cmd = step.get("cmd","")
+    # Special rewrites
+    if cmd.startswith("command -v "):
+        # command is shell builtin; replace with which
+        # pattern: command -v X >/dev/null && echo OK
+        m = re.match(r"command\s+-v\s+([A-Za-z0-9_.@+-/]+).*", cmd)
+        if m:
+            prog = m.group(1)
+            new = copy.deepcopy(step)
+            new.pop("cmd", None)
+            new["argv"] = ["which", prog]
+            # For evidence: keep same; stdout will contain path; ok
+            return [new], None
+    if cmd.startswith("sh -lc '! findmnt"):
+        # Replace with findmnt directly expecting exit code 1 for not mounted
+        # cmd example: sh -lc '! findmnt -rn -S {{blockdev}} >/dev/null 2>&1 && echo NOT_MOUNTED_OK'
+        new = copy.deepcopy(step)
+        new.pop("cmd", None)
+        new["argv"] = ["findmnt", "-rn", "-S", "{{blockdev}}"]
+        new["expected_exit_codes"] = [1]  # not mounted => findmnt returns 1
+        # artifacts: keep
+        return [new], None
+    if cmd == "sh -lc 'free -h; echo; lscpu'":
+        # Split into two steps
+        base = {k:v for k,v in step.items() if k not in ("cmd", "step_id", "evidence_outputs")}
+        s1 = copy.deepcopy(step)
+        s1["step_id"] = "collect_free"
+        s1.pop("cmd", None)
+        s1["argv"] = ["free", "-h"]
+        s1["evidence_outputs"] = ["EVID_FREE_H"]
+        s1["artifacts"] = ["stdout", "exit_code"]
+        s2 = copy.deepcopy(step)
+        s2["step_id"] = "collect_lscpu"
+        s2.pop("cmd", None)
+        s2["argv"] = ["lscpu"]
+        s2["evidence_outputs"] = ["EVID_LSCPU"]
+        s2["artifacts"] = ["stdout", "exit_code"]
+        return [s1, s2], "split shell compound into two steps; updated evidence ids"
+    # General case
+    argv, err = cmd_to_argv_strict(cmd)
+    if argv is not None:
+        new = copy.deepcopy(step)
+        new.pop("cmd", None)
+        new["argv"] = argv
+        return [new], None
+    return None, err
+
+migration_notes = []
+new_reg = []
+for cap in reg:
+    cap_new = copy.deepcopy(cap)
+    steps_new = []
+    for st in cap.get("steps", []):
+        rewritten, note = rewrite_step(st)
+        if rewritten is None:
+            raise RuntimeError(f"Cannot migrate step {cap.get('capability_id')}/{st.get('step_id')}: {note}. cmd={st.get('cmd')}")
+        steps_new.extend(rewritten)
+        if note:
+            migration_notes.append({"capability_id": cap.get("capability_id"), "step_id": st.get("step_id"), "note": note})
+    cap_new["steps"] = steps_new
+    # Update verification strings if they referenced old evidence id
+    if cap_new.get("capability_id") == "SYSTEM_INFO_COLLECT":
+        ver = cap_new.get("verification", [])
+        ver2 = []
+        for v in ver:
+            v2 = v.replace("EVID_FREE_LSCPU", "EVID_FREE_H and EVID_LSCPU")
+            ver2.append(v2)
+        cap_new["verification"] = ver2
+    new_reg.append(cap_new)
+
+out_reg = "/mnt/data/capability_registry.v2.json"
+with open(out_reg, "w", encoding="utf-8") as f:
+    json.dump(new_reg, f, indent=2, sort_keys=False)
+
+# Build strict schema v2: replace step.cmd with step.argv, require argv, forbid cmd
+schema = json.load(open(in_schema, "r", encoding="utf-8"))
+schema_v2 = copy.deepcopy(schema)
+
+# In defs.step: required remove cmd add argv; properties remove cmd add argv
+step_def = schema_v2["$defs"]["step"]
+req = [x for x in step_def["required"] if x != "cmd"]
+req.insert(1, "argv")
+step_def["required"] = req
+props = step_def["properties"]
+props.pop("cmd", None)
+props["argv"] = {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 64,
+    "items": {"type": "string", "minLength": 1, "maxLength": 512},
+    "description": "argv array (no shell). Placeholders like {{param}} allowed only as full arg items."
+}
+# Remove old allOf sudo cmd pattern; replace with argv[0] == "sudo" ? Actually you use needs_sudo boolean.
+# Keep needs_sudo and DO NOT require sudo in argv; execution layer should apply sudo separately.
+step_def["allOf"] = [
+    {
+        "not": {"required": ["cmd"]},
+        "description": "Strict mode: cmd field forbidden"
+    },
+    {
+        "if": {"properties": {"needs_sudo": {"const": True}}, "required": ["needs_sudo"]},
+        "then": {
+            "properties": {
+                "argv": {
+                    "items": {"not": {"pattern": "^sudo$"}},
+                    "description": "Do not include 'sudo' in argv; use needs_sudo=true for privilege elevation."
+                }
+            }
+        }
+    }
+]
+
+# Add a conservative pattern rule: forbid shell-ish tokens in any argv item
+# JSON Schema 2020-12 can't easily apply contains with pattern; use allOf with items pattern negative via not+pattern
+step_def.setdefault("properties", props)
+# Add global constraint: each argv item must not contain shell tokens
+props["argv"]["items"] = {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 512,
+    "allOf": [
+        {"not": {"pattern": r"[;&|<>`]" }},
+        {"not": {"pattern": r"\$\(" }},
+        {"not": {"pattern": r"\|\|" }},
+        {"not": {"pattern": r"&&" }},
+    ]
+}
+
+out_schema = "/mnt/data/capability_registry.schema.v2.json"
+with open(out_schema, "w", encoding="utf-8") as f:
+    json.dump(schema_v2, f, indent=2, sort_keys=False)
+
+notes_path = "/mnt/data/migration_notes.json"
+with open(notes_path, "w", encoding="utf-8") as f:
+    json.dump(migration_notes, f, indent=2)
+
+(out_reg, out_schema, notes_path, len(new_reg), len(migration_notes))

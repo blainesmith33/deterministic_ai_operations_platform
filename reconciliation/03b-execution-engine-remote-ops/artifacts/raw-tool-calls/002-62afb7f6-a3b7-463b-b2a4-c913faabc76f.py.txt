@@ -1,0 +1,66 @@
+from pathlib import Path
+import re
+
+src = Path("/mnt/data/fixes.py").read_text()
+
+# Replace _normalize_command_item with strict argv-only version
+pattern = re.compile(r"def _normalize_command_item\(.*?\n\n", re.S)
+replacement = """def _normalize_command_item(item: Any) -> tuple[str | None, list[str], bool]:
+    def _clean_label(x: Any) -> str | None:
+        if isinstance(x, str) and x.strip():
+            return x.strip()
+        return None
+
+    if not isinstance(item, dict):
+        raise ValueError(f"Invalid command item type (must be dict with argv): {type(item).__name__}")
+
+    label = _clean_label(item.get("label"))
+    argv = item.get("argv")
+    needs_sudo = bool(item.get("needs_sudo", False))
+
+    if not isinstance(argv, list) or not all(isinstance(s, str) and s.strip() for s in argv):
+        raise ValueError(f"Invalid argv (must be list[str]): {item!r}")
+
+    return label, [s.strip() for s in argv], needs_sudo
+
+
+"""
+src = pattern.sub(replacement, src)
+
+# Replace normalization loop to include needs_sudo
+src = src.replace(
+    "normalized: list[tuple[str | None, list[str]]] = []\n        raw_commands: list[str] = []\n        for item in commands:\n            label, argv = _normalize_command_item(item)\n            normalized.append((label, argv))\n            raw_commands.append(\" \".join(argv))\n",
+    "normalized: list[tuple[str | None, list[str], bool]] = []\n        raw_commands: list[list[str]] = []\n        for item in commands:\n            label, argv, needs_sudo = _normalize_command_item(item)\n            normalized.append((label, argv, needs_sudo))\n            raw_commands.append(argv)\n"
+)
+
+# Replace sudo application logic (capability-level loop)
+src = src.replace(
+    "for label, argv in normalized:",
+    "for label, argv, needs_sudo in normalized:"
+)
+
+src = src.replace(
+    "final_argv = ([\"sudo\"] + argv) if cap_wants_sudo else argv",
+    "use_sudo = cap_wants_sudo or needs_sudo\n                final_argv = ([\"sudo\"] + argv) if use_sudo else argv"
+)
+
+# Replace step-level loop
+src = src.replace(
+    "for idx, (label, argv) in enumerate(normalized, start=1):",
+    "for idx, (label, argv, needs_sudo) in enumerate(normalized, start=1):"
+)
+
+src = src.replace(
+    "default_final = ([\"sudo\"] + argv) if cap_wants_sudo else argv",
+    "default_use_sudo = cap_wants_sudo or needs_sudo\n            default_final = ([\"sudo\"] + argv) if default_use_sudo else argv"
+)
+
+src = src.replace(
+    "final_argv = ([\"sudo\"] + argv) if step_use_sudo else argv",
+    "use_sudo = step_use_sudo or needs_sudo\n            final_argv = ([\"sudo\"] + argv) if use_sudo else argv"
+)
+
+out = Path("/mnt/data/fixes_strict_argv.py")
+out.write_text(src)
+
+out.name

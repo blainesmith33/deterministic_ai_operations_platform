@@ -1,0 +1,1 @@
+final_argv = (["sudo"] + argv) if (cap_wants_sudo or needs_sudo) else argv

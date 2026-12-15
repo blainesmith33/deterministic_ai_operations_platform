@@ -1,0 +1,23 @@
+ion:
+        try:
+            from capabilities.capability import Capability  # type: ignore
+        except Exception:
+            Capability = None  # type: ignore
+
+from capabilities.resolver import resolve_capabilities
+from execution.safety import safety_check
+from execution.approval import (
+    prompt_approval,
+    prompt_step_approval,
+    ApprovalDecision,
+    build_approval_record,
+    command_hash,
+)
+from execution.logger import RunLogger
+from execution.transcript import ExecutionTranscript
+
+
+def _coerce_capability(capability_id: str):
+    """
+    Try to convert string capability_id into whatever Capability type your project uses.
+    If Capability can't be imported or constructed, f

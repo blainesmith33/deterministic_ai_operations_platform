@@ -1,0 +1,30 @@
+        result: str | None = None,
+    ) -> None:
+        self._write(f"COMMAND: {command}")
+        self._write(f"  sudo: {sudo}")
+        self._write(f"  dry_run: {dry_run}")
+        if result is not None:
+            self._write(f"  result: {result}")
+
+    def _render_approval_record(self, record: Dict[str, Any]) -> None:
+        self._write(f"approval_id: {record.get('approval_id')}")
+        self._write(f"approval_ts_utc: {record.get('ts_utc')}")
+        self._write(f"approval_scope: {record.get('scope')}")
+        self._write(f"approval_target: {record.get('target') or 'local'}")
+        self._write(f"approval_capability: {record.get('capability')}")
+        if record.get("step_index") is not None:
+            self._write(f"approval_step_index: {record.get('step_index')}")
+        if record.get("step_label"):
+            self._write(f"approval_step_label: {record.get('step_label')}")
+        self._write(f"approval_decision: {record.get('decision')}")
+        self._write(f"approval_sudo: {record.get('sudo')}")
+
+        cmds = record.get("commands") or []
+        self._write(f"approval_commands_count: {len(cmds)}")
+        for i, c in enumerate(cmds, start=1):
+            self._write(f"  [{i}] hash: {c.get('hash')}")
+            argv = c.get("argv") or []
+            self._write(f"      argv: {' '.join(argv)}")
+
+    def render_event(self, event: Dict[str, Any]) -> None:
+   

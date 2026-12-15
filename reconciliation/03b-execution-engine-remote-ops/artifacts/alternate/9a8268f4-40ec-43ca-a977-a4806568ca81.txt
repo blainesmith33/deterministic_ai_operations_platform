@@ -1,0 +1,72 @@
+Yep — there it is:
+
+- `_post_json(..., timeout_s: int = 60)` default
+- your chat call is explicitly `timeout_s=90`
+- and on Deck CPU, 90s can absolutely be too short for a ~900-token prompt + generation
+
+So we’ll make the chat timeout **configurable** and bump the default to something safe (I recommend **240s** on the Deck).
+
+## Quick patch (2-minute edit, no replacement needed)
+
+Open `analyze.py` and make these changes.
+
+### 1) Add env-configured timeout near the top (after imports is fine)
+
+```python
+LLM_TIMEOUT_S = int(os.environ.get("AI_AGENT_LLM_TIMEOUT", "240"))
+```
+
+*(You already import `os` in analyze.py; if not, add it.)*
+
+### 2) Change the chat completion call from `timeout_s=90` to `timeout_s=LLM_TIMEOUT_S`
+
+Find the block around line ~196–206 and change:
+
+```python
+timeout_s=90,
+```
+
+to:
+
+```python
+timeout_s=LLM_TIMEOUT_S,
+```
+
+That’s it.
+
+---
+
+## Even faster: do it with `sed` (no editor)
+
+From `ai-agent/`:
+
+### Insert the env var after the first `import os` line
+```bash
+sed -i '/^import os$/a\
+LLM_TIMEOUT_S = int(os.environ.get("AI_AGENT_LLM_TIMEOUT", "240"))\
+' analyze.py
+```
+
+### Replace the hard-coded timeout
+```bash
+sed -i 's/timeout_s=90,/timeout_s=LLM_TIMEOUT_S,/' analyze.py
+```
+
+Now run with a bigger timeout if you want:
+
+```bash
+export AI_AGENT_LLM_TIMEOUT=300
+python agent.py
+```
+
+---
+
+## Why this fixes it
+Your llama-server log shows it **did** accept and complete a `/v1/chat/completions` request (HTTP 200), but your Python client times out if generation takes longer than the client timeout. Increasing the timeout makes `analyze.py` wait long enough for the response.
+
+---
+
+If you want, paste lines ~180–220 of `analyze.py` and I’ll give you an even nicer version that also:
+- retries once on timeout
+- prints “still generating…” heartbeat
+- keeps `/v1/models` readiness check fast (2s) while allowing chat to be slow

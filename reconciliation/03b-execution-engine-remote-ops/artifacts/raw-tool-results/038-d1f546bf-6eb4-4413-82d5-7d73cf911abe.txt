@@ -1,0 +1,25 @@
+026: from capabilities.resolver import resolve_capabilities
+027: from execution.safety import safety_check
+028: from execution.approval import (
+029:     prompt_approval,
+030:     prompt_step_approval,
+031:     ApprovalDecision,
+032:     build_approval_record,
+033:     command_hash,
+034: )
+035: from execution.logger import RunLogger
+036: from execution.transcript import ExecutionTranscript
+037: from execution.run_artifact import RunArtifadef _utc_now_z() -> str:
+038:     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+039: 
+040: 
+041: def _sha256_file(path: Path) -> str:
+042:     h = hashlib.sha256()
+043:     with path.open("rb") as f:
+044:         for chunk in iter(lambda: f.read(1024 * 1024), b""):
+045:             h.update(chunk)
+046:     return h.hexdigest()
+047: 
+048: 
+049: def _step_hash(capability_id: str, step_id: str, argv: list[str], needs_sudo: bool, target: str | None) -> str:
+050:     # Deterministic step hash: binds capability + step id + argv + sudo flag + target label (not hostkey)

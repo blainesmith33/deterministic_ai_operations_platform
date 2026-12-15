@@ -1,0 +1,43 @@
+# Patch registry.py to strict argv-only validation and write a drop-in file
+
+from pathlib import Path
+import re
+
+src = Path("/mnt/data/registry.py").read_text()
+
+# 1) Change required_step_fields: replace 'cmd' with 'argv'
+src = src.replace(
+    '"cmd",',
+    '"argv",',
+)
+
+# 2) Replace cmd validation block with argv validation and forbid cmd
+pattern = re.compile(r"\n\s+cmd = st.get\(\"cmd\"\).*?err\(f\"\{sp\}\.cmd\", \"needs_sudo=true requires cmd to start with 'sudo '\"\)\n", re.S)
+
+replacement = """
+                if "cmd" in st:
+                    err(f"{sp}.cmd", "Forbidden in strict mode; use argv (array) only")
+
+                argv = st.get("argv")
+                if not isinstance(argv, list) or not argv or not all(isinstance(a, str) and a.strip() for a in argv):
+                    err(f"{sp}.argv", "Must be a non-empty list of strings")
+
+                needs_sudo = st.get("needs_sudo")
+                if not isinstance(needs_sudo, bool):
+                    err(f"{sp}.needs_sudo", "Must be boolean")
+"""
+
+src, n = pattern.subn(replacement, src)
+if n != 1:
+    raise RuntimeError("Failed to replace cmd validation block")
+
+# 3) Remove sudo prefix rule (now handled structurally)
+src = src.replace(
+    "elif needs_sudo is True and isinstance(cmd, str) and not cmd.lstrip().startswith(\"sudo \"):",
+    "# sudo prefix is not allowed in argv; handled structurally via needs_sudo\n                #"
+)
+
+out = Path("/mnt/data/registry_strict_argv.py")
+out.write_text(src)
+
+out.name

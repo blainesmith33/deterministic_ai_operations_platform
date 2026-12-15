@@ -1,0 +1,1 @@
+AI_AGENT_LLM_TIMEOUT = int(os.environ.get("AI_AGENT_LLM_TIMEOUT", "240"))

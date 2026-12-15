@@ -1,0 +1,5 @@
+target_label: "local-host"
+target_label: "xps-13-9360"
+target_label: "prod-db-01"
+target_label: "android-pixel-8"
+target_label: "windows-gaming-rig"

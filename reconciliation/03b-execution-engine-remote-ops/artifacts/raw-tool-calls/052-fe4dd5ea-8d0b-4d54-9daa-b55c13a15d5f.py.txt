@@ -1,0 +1,3 @@
+out = Path("/mnt/data/fixes_replacement_v2.py")
+out.write_text(patched, encoding="utf-8")
+str(out)

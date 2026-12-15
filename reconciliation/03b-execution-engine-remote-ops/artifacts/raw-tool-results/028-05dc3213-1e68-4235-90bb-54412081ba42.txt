@@ -1,0 +1,14 @@
+---------------------------------------------------------------------------
+RuntimeError                              Traceback (most recent call last)
+Cell In[21], line 14
+     12 m = re.search(pattern, src)
+     13 if not m:
+---> 14     raise RuntimeError("plan block not found for patch")
+     15 replacement = textwrap.dedent("""\
+     16         # plan.json (authorized execution plan)
+     17         if target:
+   (...)     38         })
+     39 """)
+     40 src = re.sub(pattern, replacement, src)
+
+RuntimeError: plan block not found for patch

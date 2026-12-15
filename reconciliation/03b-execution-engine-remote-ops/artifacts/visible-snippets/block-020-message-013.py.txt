@@ -1,0 +1,11 @@
+StepSpec(
+  capability_id="SYSTEMD_RESTART_SERVICE",
+  step_id="restart_service",
+  argv=["systemctl", "restart", "NetworkManager"],
+  sudo_policy=...,
+  io_policy=...,
+  timeout_sec=30,
+  risk="red",
+  target_binding=...,
+  policy_hash=...
+)

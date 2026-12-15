@@ -1,0 +1,19 @@
+s.json", {
+        "schema_version": "1.0",
+        "run_id": run_id,
+        "created_utc": _utc_now_z(),
+        "approvals": approvals_out,
+    })
+
+    # plan.json (authorized execution plan)
+    artifact.write_json("plan.json", {
+        "schema_version": "1.0",
+        "plan_id": run_id,
+        "created_utc": plan_created_utc,
+        "target": {
+            "type": "SSH" if target else "LOCAL",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or (target or socket.gethostname()),
+            "host": target or None,
+            "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown") if target else None,
+            "port": int(os.environ.get("TARGET_PORT", "22")) if target else None,
+            "hostkey_sha256": os.environ

@@ -1,0 +1,12 @@
+from pathlib import Path
+txt = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+txt = txt.replace("from execution.run_artifact import RunArtifadef _utc_now_z() -> str:",
+                  "from execution.run_artifact import RunArtifact, RunArtifactError\n\n\ndef _utc_now_z() -> str:")
+Path("/mnt/data/fixes_replacement.py").write_text(txt, encoding="utf-8")
+
+import py_compile, traceback
+try:
+    py_compile.compile("/mnt/data/fixes_replacement.py", doraise=True)
+    print("OK")
+except Exception:
+    print(traceback.format_exc()[:1000])

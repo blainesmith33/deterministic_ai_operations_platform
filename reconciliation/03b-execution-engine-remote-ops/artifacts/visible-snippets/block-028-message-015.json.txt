@@ -1,0 +1,18 @@
+    "parameter": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["string", "integer", "boolean"]
+        },
+        "regex": { "type": "string" },
+        "allowlist": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "min": { "type": "number" },
+        "max": { "type": "number" }
+      },
+      "additionalProperties": false
+    },

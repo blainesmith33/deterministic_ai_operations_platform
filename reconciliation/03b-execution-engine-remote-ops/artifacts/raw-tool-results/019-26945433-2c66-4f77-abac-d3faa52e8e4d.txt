@@ -1,0 +1,60 @@
+import os
+import shlex
+import subprocess
+from pathlib import Path
+from typing import Iterable, Any
+
+# --- Capability import shim (prevents ImportError at import-time) ---
+# Your error shows Capability is NOT exported from capabilities.registry.
+# This shim tries common locations, and if not found, it uses raw strings.
+try:
+    from capabilities.registry import Capability  # type: ignore
+except Exception:
+    try:
+        from capabilities.types import Capability  # type: ignore
+    except Exception:
+        try:
+            from capabilities.capability import Capability  # type: ignore
+        except Exception:
+            Capability = None  # type: ignore
+
+from capabilities.resolver import resolve_capabilities
+from execution.safety import safety_check
+from execution.approval import (
+    prompt_approval,
+    prompt_step_approval,
+    ApprovalDecision,
+    build_approval_record,
+    command_hash,
+)
+from execution.logger import RunLogger
+from execution.transcript import ExecutionTranscript
+
+
+def _coerce_capability(capability_id: str):
+    """
+    Try to convert string capability_id into whatever Capability type your project uses.
+    If Capability can't be imported or constructed, fall back to the raw string.
+    """
+    if Capability is None:
+        return capability_id
+    try:
+        # If Capability is an Enum
+        return Capability(capability_id)
+    except Exception:
+        # If it's already a valid id string for resolver
+        return capability_id
+
+
+def _policy_allows(argv: list[str], use_sudo: bool, target: str | None) -> tuple[bool, str]:
+    banned_tools = {"tar", "rsync", "scp", "sftp", "dd", "nc", "netcat", "base64", "curl", "wget"}
+    banned_paths = {"/home", "/root", "/etc/shadow"}
+    banned_substrings = {".ssh/", "id_rsa", "id_ed25519", "authorized_keys", "known_hosts"}
+
+    if not argv:
+        return False, "Empty argv"
+
+    prog = argv[0].split("/")[-1]
+
+    if prog in {"bash", "sh", "zsh", "fish", "dash", "ksh"}:
+        return False, f"Bl

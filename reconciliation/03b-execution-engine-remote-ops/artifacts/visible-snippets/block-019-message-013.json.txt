@@ -1,0 +1,20 @@
+{
+  "capability_id": "SYSTEMD_RESTART_SERVICE",
+  "risk": "red",
+  "steps": [
+    {
+      "step_id": "restart_service",
+      "argv_template": ["systemctl", "restart", "{service_name}"],
+      "parameters": {
+        "service_name": {
+          "type": "string",
+          "regex": "^[a-zA-Z0-9_.@-]+$",
+          "allowlist": ["NetworkManager", "docker", "sshd"]
+        }
+      },
+      "sudo_policy": "sudo-with-approval",
+      "io_policy": "no-exfil",
+      "timeout_sec": 30
+    }
+  ]
+}

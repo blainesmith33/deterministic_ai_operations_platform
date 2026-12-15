@@ -1,0 +1,2685 @@
+{
+  "conversation_id": "696fbdd7-6bb8-8325-9062-fca2eb0dcb77",
+  "source_commit": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "source_markdown_blob": "a691b11fe05b9b93bf5651c8baf1703cfa19c9ef",
+  "source_raw_blob": "7bd11d719fd495df2073de5e4fdc21efd8b83f4a",
+  "raw_nodes": 356,
+  "active_nodes": 348,
+  "active_visible_messages": 127,
+  "matched_visible_messages": 127,
+  "alternate_nodes": 8,
+  "attachments": [
+    {
+      "source_message_id": "b9c03153-db97-4e56-9fde-2725dd595dc9",
+      "name": "project_tree.txt",
+      "reported_size": 152648,
+      "mime_type": "text/plain"
+    },
+    {
+      "source_message_id": "6e62ac75-c222-4333-9107-fdbc8db0aac2",
+      "name": "capability_registry.json",
+      "reported_size": 9914,
+      "mime_type": "application/json"
+    },
+    {
+      "source_message_id": "6e62ac75-c222-4333-9107-fdbc8db0aac2",
+      "name": "capability_registry.schema.json",
+      "reported_size": 4801,
+      "mime_type": "application/json"
+    },
+    {
+      "source_message_id": "015a7240-5547-4a83-b27e-674a4b087f82",
+      "name": "resolver.py",
+      "reported_size": 5246,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "015a7240-5547-4a83-b27e-674a4b087f82",
+      "name": "policy_gate.py",
+      "reported_size": 11347,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "a7701404-1348-44bd-b810-69578de06e7e",
+      "name": "fixes.py",
+      "reported_size": 14383,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "723daa5a-6a57-40a0-b114-9de8807c538f",
+      "name": "registry.py",
+      "reported_size": 12229,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "82cf7e70-a139-44b5-b8b5-8107cfa6fe70",
+      "name": "logger.py",
+      "reported_size": 668,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "82cf7e70-a139-44b5-b8b5-8107cfa6fe70",
+      "name": "transcript.py",
+      "reported_size": 4280,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "afdb8e93-e4b3-43ef-a108-db7fb8aa2f7c",
+      "name": "fixes.py",
+      "reported_size": 15087,
+      "mime_type": "text/x-python"
+    },
+    {
+      "source_message_id": "ec3ec74d-f62d-4e22-acad-6be063ce17ff",
+      "name": "545d89a8-554d-4705-835f-3de9102d5de4.png",
+      "reported_size": 59198,
+      "mime_type": "image/png"
+    }
+  ],
+  "tool_calls": 61,
+  "python_tool_results": 60,
+  "extraction": "Raw tool calls and execution outputs retained exactly, file_search body separated from wrapper, generated literal outputs reconstructed without executing historical code, repeated full schema literals deduplicated by path/hash. Placeholder ZIP contents preserved too, but not promoted. Incomplete attachment leads retained. No internal reasoning metadata copied.",
+  "artifacts": [
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-001-message-001.py.txt",
+      "source_message_id": "757d62d2-e570-4503-892f-e08fa6f0e63d",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 135,
+      "utf8_bytes": 135,
+      "historical_path": null,
+      "source_markdown_lines": [
+        235,
+        242
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-006-message-009.py.txt",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 255,
+      "utf8_bytes": 255,
+      "historical_path": null,
+      "source_markdown_lines": [
+        858,
+        867
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-007-message-009.py.txt",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 508,
+      "utf8_bytes": 508,
+      "historical_path": null,
+      "source_markdown_lines": [
+        873,
+        888
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-008-message-009.py.txt",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 705,
+      "utf8_bytes": 705,
+      "historical_path": null,
+      "source_markdown_lines": [
+        896,
+        917
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-010-message-009.py.txt",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 453,
+      "utf8_bytes": 453,
+      "historical_path": null,
+      "source_markdown_lines": [
+        936,
+        954
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-012-message-009.json.txt",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 274,
+      "utf8_bytes": 274,
+      "historical_path": null,
+      "source_markdown_lines": [
+        994,
+        1004
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-013-message-011.json.txt",
+      "source_message_id": "5eb78a54-b9ab-4102-b952-b5738ea8f63a",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 148,
+      "utf8_bytes": 148,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1116,
+        1120
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-015-message-011.json.txt",
+      "source_message_id": "5eb78a54-b9ab-4102-b952-b5738ea8f63a",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 142,
+      "utf8_bytes": 142,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1150,
+        1157
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-016-message-011.json.txt",
+      "source_message_id": "5eb78a54-b9ab-4102-b952-b5738ea8f63a",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 157,
+      "utf8_bytes": 157,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1163,
+        1169
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-018-message-013.json.txt",
+      "source_message_id": "5dbcd4a1-0aeb-4b09-bd5b-437a39969cb9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 464,
+      "utf8_bytes": 464,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1271,
+        1292
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-019-message-013.json.txt",
+      "source_message_id": "5dbcd4a1-0aeb-4b09-bd5b-437a39969cb9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 492,
+      "utf8_bytes": 492,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1298,
+        1317
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-020-message-013.py.txt",
+      "source_message_id": "5dbcd4a1-0aeb-4b09-bd5b-437a39969cb9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 242,
+      "utf8_bytes": 242,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1345,
+        1355
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-023-message-013.json.txt",
+      "source_message_id": "5dbcd4a1-0aeb-4b09-bd5b-437a39969cb9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 228,
+      "utf8_bytes": 228,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1429,
+        1439
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-025-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 442,
+      "utf8_bytes": 442,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1532,
+        1548
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-026-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 583,
+      "utf8_bytes": 583,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1556,
+        1580
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-027-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 919,
+      "utf8_bytes": 919,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1588,
+        1626
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-028-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 465,
+      "utf8_bytes": 465,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1634,
+        1651
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-029-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 457,
+      "utf8_bytes": 457,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1659,
+        1678
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-030-message-015.json.txt",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 690,
+      "utf8_bytes": 690,
+      "historical_path": null,
+      "source_markdown_lines": [
+        1686,
+        1707
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-049-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 1166,
+      "utf8_bytes": 1166,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2595,
+        2622
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-050-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 704,
+      "utf8_bytes": 704,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2636,
+        2652
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-051-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 227,
+      "utf8_bytes": 227,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2664,
+        2669
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-052-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 254,
+      "utf8_bytes": 254,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2675,
+        2681
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-054-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 74,
+      "utf8_bytes": 74,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2699,
+        2699
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-055-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 143,
+      "utf8_bytes": 143,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2707,
+        2709
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-056-message-032.py.txt",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 189,
+      "utf8_bytes": 189,
+      "historical_path": null,
+      "source_markdown_lines": [
+        2715,
+        2717
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-068-message-041.json.txt",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 289,
+      "utf8_bytes": 289,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3085,
+        3099
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-069-message-041.json.txt",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 173,
+      "utf8_bytes": 173,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3118,
+        3126
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-071-message-041.json.txt",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 124,
+      "utf8_bytes": 124,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3150,
+        3156
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-072-message-041.json.txt",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 290,
+      "utf8_bytes": 290,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3166,
+        3181
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-073-message-041.json.txt",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 232,
+      "utf8_bytes": 232,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3188,
+        3198
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-083-message-053.py.txt",
+      "source_message_id": "0a6740dc-b7ec-4d69-ac88-dcf5dc728f21",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 75,
+      "utf8_bytes": 75,
+      "historical_path": null,
+      "source_markdown_lines": [
+        3735,
+        3735
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/execution/run_artifact-replacement.py",
+      "source_message_id": "40811194-87ef-40b6-b22b-77b2c62c9680",
+      "classification": "full assistant run artifact replacement",
+      "kind": "fenced_payload",
+      "characters": 10342,
+      "utf8_bytes": 10344,
+      "historical_path": "ai-agent/execution/run_artifact.py",
+      "source_markdown_lines": [
+        3846,
+        4115
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/visible-snippets/block-185-message-104.py.txt",
+      "source_message_id": "19eb3440-c055-4da5-9336-cf526aa8ad97",
+      "classification": "historical design/patch/example, not active source",
+      "kind": "fenced_payload",
+      "characters": 73,
+      "utf8_bytes": 73,
+      "historical_path": null,
+      "source_markdown_lines": [
+        6702,
+        6702
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/3b-opening.md",
+      "source_message_id": "7a0e9d23-8bb4-4fe1-8f71-e45307ca2633",
+      "classification": "user-provided continuity",
+      "kind": "message",
+      "characters": 2671,
+      "utf8_bytes": 2677,
+      "source_markdown_lines": [
+        12,
+        130
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/remote-trust-spec-v1.md",
+      "source_message_id": "8d70feb9-bf2a-4eae-aa5b-e2d70e0fe299",
+      "classification": "full historical spec",
+      "kind": "message",
+      "characters": 11159,
+      "utf8_bytes": 11233,
+      "source_markdown_lines": [
+        391,
+        789
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/remote-gate-implementation.md",
+      "source_message_id": "68e93fdc-793f-42c8-a90a-fa513453ab52",
+      "classification": "proposed implementation",
+      "kind": "message",
+      "characters": 6584,
+      "utf8_bytes": 6614,
+      "source_markdown_lines": [
+        797,
+        1090
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/capability-step-allowlist.md",
+      "source_message_id": "5dbcd4a1-0aeb-4b09-bd5b-437a39969cb9",
+      "classification": "proposed sealed allowlist",
+      "kind": "message",
+      "characters": 5705,
+      "utf8_bytes": 5735,
+      "source_markdown_lines": [
+        1228,
+        1508
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/registry-schema-v2-proposal.md",
+      "source_message_id": "0805d264-93d4-4686-b211-7c02c17603b5",
+      "classification": "proposed alternative registry structure",
+      "kind": "message",
+      "characters": 5404,
+      "utf8_bytes": 5408,
+      "source_markdown_lines": [
+        1516,
+        1781
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/registry-review.md",
+      "source_message_id": "e40cbcae-b467-4ea5-9c72-60012d6b2ae6",
+      "classification": "assistant review of uploaded registry (not recovered full input here)",
+      "kind": "message",
+      "characters": 6033,
+      "utf8_bytes": 6231,
+      "source_markdown_lines": [
+        2147,
+        2278
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/migrate-strict-argv.md",
+      "source_message_id": "752d51e2-7187-454a-bf2d-6ce4d93411b5",
+      "classification": "historical migration analysis",
+      "kind": "message",
+      "characters": 5089,
+      "utf8_bytes": 5149,
+      "source_markdown_lines": [
+        2282,
+        2470
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/registry-v2-download-description.md",
+      "source_message_id": "eedd4c45-f752-424e-a6d2-926bd06067d3",
+      "classification": "historical downloadable files description",
+      "kind": "message",
+      "characters": 3063,
+      "utf8_bytes": 3129,
+      "source_markdown_lines": [
+        2478,
+        2567
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/strict-argv-patches.md",
+      "source_message_id": "0acf69fb-7eb2-4e61-b621-20dc4fe80ab9",
+      "classification": "historical implementation instructions",
+      "kind": "message",
+      "characters": 5719,
+      "utf8_bytes": 5725,
+      "source_markdown_lines": [
+        2571,
+        2780
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/fixes-strict-download.md",
+      "source_message_id": "d5aed0cd-02f4-4cc6-8641-d4e87df16780",
+      "classification": "historical downloadable file description",
+      "kind": "message",
+      "characters": 1933,
+      "utf8_bytes": 1949,
+      "source_markdown_lines": [
+        2788,
+        2863
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/run-artifact-directory-spec.md",
+      "source_message_id": "94def162-8f11-481f-b9d7-eca235589862",
+      "classification": "historical run directory contract proposal",
+      "kind": "message",
+      "characters": 5049,
+      "utf8_bytes": 5065,
+      "source_markdown_lines": [
+        3023,
+        3286
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/design/schema-strategy-comparison.md",
+      "source_message_id": "60470bc7-72ea-4dbe-a06c-955f08b781fa",
+      "classification": "historical options",
+      "kind": "message",
+      "characters": 2994,
+      "utf8_bytes": 3040,
+      "source_markdown_lines": [
+        3294,
+        3353
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/full-schema-downloads.md",
+      "source_message_id": "d95447c3-ab2a-4e77-925c-9713bed9e943",
+      "classification": "original full schema pack links",
+      "kind": "message",
+      "characters": 1651,
+      "utf8_bytes": 1665,
+      "source_markdown_lines": [
+        3539,
+        3577
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/placeholder-zip-description.md",
+      "source_message_id": "7bb1a913-9a82-480c-8822-1cb8d10a2b70",
+      "classification": "historical ZIP claim; contradicted by raw generator",
+      "kind": "message",
+      "characters": 863,
+      "utf8_bytes": 871,
+      "source_markdown_lines": [
+        3622,
+        3652
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/execution/run_artifact-user-original.py",
+      "source_message_id": "e007b02b-28d6-405f-8e2b-522b73e729e3",
+      "classification": "user-pasted original source",
+      "kind": "message",
+      "characters": 917,
+      "utf8_bytes": 917,
+      "source_markdown_lines": [
+        3772,
+        3804
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/run-artifact-call-site-search.txt",
+      "source_message_id": "6233eba6-b40b-4c89-aab5-b12ebd322664",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 9093,
+      "utf8_bytes": 9093,
+      "source_markdown_lines": [
+        4193,
+        4273
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/agent/agent-user-paste.txt",
+      "source_message_id": "542e6ab0-caf5-4a57-9967-17b47c10a04f",
+      "classification": "user-pasted source including filename marker",
+      "kind": "message",
+      "characters": 9170,
+      "utf8_bytes": 9190,
+      "source_markdown_lines": [
+        4549,
+        4855
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/pydantic-import-error.txt",
+      "source_message_id": "a2f47424-3c8c-4514-8378-dd2618c16c6d",
+      "classification": "terminal error",
+      "kind": "message",
+      "characters": 742,
+      "utf8_bytes": 742,
+      "source_markdown_lines": [
+        5305,
+        5316
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/immutable-system-install-fail.txt",
+      "source_message_id": "0b58083e-baf4-4ed1-ab07-e61e7e921cfe",
+      "classification": "terminal error",
+      "kind": "message",
+      "characters": 227,
+      "utf8_bytes": 227,
+      "source_markdown_lines": [
+        5428,
+        5432
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/venv-install-and-typo.txt",
+      "source_message_id": "3370fc4d-e4e1-4f83-96c3-e86154a9f9d2",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 3397,
+      "utf8_bytes": 3557,
+      "source_markdown_lines": [
+        5507,
+        5563
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/import-typo.txt",
+      "source_message_id": "0d21f02f-6020-469c-abfc-2512fad43c3b",
+      "classification": "terminal error",
+      "kind": "message",
+      "characters": 542,
+      "utf8_bytes": 542,
+      "source_markdown_lines": [
+        5609,
+        5616
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/registry-name-mismatch.txt",
+      "source_message_id": "068d22cc-337c-4c44-95c6-fc7443b04a71",
+      "classification": "terminal error",
+      "kind": "message",
+      "characters": 2509,
+      "utf8_bytes": 2511,
+      "source_markdown_lines": [
+        5659,
+        5714
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/registry-filenames.txt",
+      "source_message_id": "40a20b01-4e8c-4f88-ae44-72ad3144b015",
+      "classification": "terminal path listing",
+      "kind": "message",
+      "characters": 276,
+      "utf8_bytes": 276,
+      "source_markdown_lines": [
+        5775,
+        5778
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/model-timeout.txt",
+      "source_message_id": "2f531b48-a62f-477b-b21a-0598705013f0",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 684,
+      "utf8_bytes": 686,
+      "source_markdown_lines": [
+        5937,
+        5969
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/model-endpoint-refused.txt",
+      "source_message_id": "b0a3eb38-65f2-4f8e-9780-b08d32e5e6e5",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 410,
+      "utf8_bytes": 410,
+      "source_markdown_lines": [
+        6132,
+        6138
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/llama-server-log.txt",
+      "source_message_id": "c4aac0e9-702e-455b-b95a-6d8b1bb15b33",
+      "classification": "user terminal log",
+      "kind": "message",
+      "characters": 19587,
+      "utf8_bytes": 19587,
+      "source_markdown_lines": [
+        6277,
+        6604
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/analyze-timeout-locations.txt",
+      "source_message_id": "b8b8a333-670b-4373-a182-fd4cf235691c",
+      "classification": "terminal grep",
+      "kind": "message",
+      "characters": 421,
+      "utf8_bytes": 421,
+      "source_markdown_lines": [
+        6678,
+        6684
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/timeout-env-unwired.txt",
+      "source_message_id": "4a690113-f644-4f80-8eed-056b60dbd5f3",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 1405,
+      "utf8_bytes": 1409,
+      "source_markdown_lines": [
+        6783,
+        6849
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/model-output-transcript-api-error.txt",
+      "source_message_id": "a1742d26-b8c5-4629-b6dc-61ed0a35c0e9",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 1993,
+      "utf8_bytes": 1995,
+      "source_markdown_lines": [
+        6921,
+        6984
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/model-output-argv-type-error.txt",
+      "source_message_id": "96d7ed96-14ff-4b15-b460-cf12061bcbba",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 2273,
+      "utf8_bytes": 2275,
+      "source_markdown_lines": [
+        7013,
+        7080
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/model-output-tuple-unpacking-error.txt",
+      "source_message_id": "b91e45bd-9159-4f24-9ded-22a768dd1e0f",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 2069,
+      "utf8_bytes": 2071,
+      "source_markdown_lines": [
+        7135,
+        7203
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/run-fix-import-error.txt",
+      "source_message_id": "b4cb3d6a-cb82-4cd5-93c6-ac21099c5a75",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 339,
+      "utf8_bytes": 339,
+      "source_markdown_lines": [
+        7254,
+        7259
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/pydantic-and-import-error.txt",
+      "source_message_id": "39afd682-529b-400f-963a-20e2635e86ae",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 733,
+      "utf8_bytes": 733,
+      "source_markdown_lines": [
+        7293,
+        7304
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/import-typo-in-venv.txt",
+      "source_message_id": "5db56702-d375-4dd9-9cb5-f6d0a57f62d1",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 618,
+      "utf8_bytes": 618,
+      "source_markdown_lines": [
+        7399,
+        7408
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/corrected-import.txt",
+      "source_message_id": "6ddffdb1-25fd-46d9-a13a-0667f49885b3",
+      "classification": "terminal grep",
+      "kind": "message",
+      "characters": 176,
+      "utf8_bytes": 176,
+      "source_markdown_lines": [
+        7442,
+        7444
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/llama-startup-fail.txt",
+      "source_message_id": "f7081137-46ea-4f7d-befa-1c595e4cf6e1",
+      "classification": "terminal output",
+      "kind": "message",
+      "characters": 1188,
+      "utf8_bytes": 1188,
+      "source_markdown_lines": [
+        7472,
+        7509
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/evidence/os-reimage-context.md",
+      "source_message_id": "23bbe879-5f11-484f-ab4c-6ae35e9a1fd6",
+      "classification": "user-reported context",
+      "kind": "message",
+      "characters": 199,
+      "utf8_bytes": 199,
+      "source_markdown_lines": [
+        7576,
+        7576
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/handoff/3c-continuation.md",
+      "source_message_id": "61e542d4-cd91-4526-92c7-35ea89c8e1b1",
+      "classification": "historical handoff, claims qualified in findings",
+      "kind": "message",
+      "characters": 3744,
+      "utf8_bytes": 3762,
+      "source_markdown_lines": [
+        7682,
+        7807
+      ],
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/project_tree-partial.txt",
+      "source_message_id": "8c1af56c-998e-4a23-88e0-b13c0288da86",
+      "classification": "raw file_search payload; partial/truncated or byte-size discrepancy",
+      "kind": "raw_file_search_body",
+      "characters": 35576,
+      "utf8_bytes": 53828,
+      "source_exact": true,
+      "reported_upload_bytes": 152648,
+      "size_matches": false
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/resolver.py",
+      "source_message_id": "6e1b1a81-11cd-47f2-85f0-b37c35c843a1",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 5246,
+      "utf8_bytes": 5246,
+      "source_exact": true,
+      "reported_upload_bytes": 5246,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/policy_gate.py",
+      "source_message_id": "153ec523-6a06-4d21-b833-41d6c7dbd847",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 11347,
+      "utf8_bytes": 11347,
+      "source_exact": true,
+      "reported_upload_bytes": 11347,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/fixes-first-upload.py",
+      "source_message_id": "90483d7f-dcc6-457e-9203-17ba569b8a16",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 14383,
+      "utf8_bytes": 14383,
+      "source_exact": true,
+      "reported_upload_bytes": 14383,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/registry.py",
+      "source_message_id": "fa57e6f8-54cc-4d2a-9d53-944a981096a4",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 12229,
+      "utf8_bytes": 12229,
+      "source_exact": true,
+      "reported_upload_bytes": 12229,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/logger.py",
+      "source_message_id": "0b5d9961-8b02-4a1a-b5b1-597ac2dc0b53",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 668,
+      "utf8_bytes": 668,
+      "source_exact": true,
+      "reported_upload_bytes": 668,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/transcript.py",
+      "source_message_id": "a2d50a13-8923-4f24-a4e1-d0c6c4df3e38",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 4278,
+      "utf8_bytes": 4280,
+      "source_exact": true,
+      "reported_upload_bytes": 4280,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-uploads/fixes-second-upload.py",
+      "source_message_id": "e3374cd0-781f-4805-828b-f39a53b55804",
+      "classification": "raw file_search body matches reported byte size (not independent upload hash verification)",
+      "kind": "raw_file_search_body",
+      "characters": 15087,
+      "utf8_bytes": 15087,
+      "source_exact": true,
+      "reported_upload_bytes": 15087,
+      "size_matches": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/001-63a86353-ddae-466a-b88c-d16eb73a11ed.py.txt",
+      "source_message_id": "63a86353-ddae-466a-b88c-d16eb73a11ed",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 6157,
+      "utf8_bytes": 6157,
+      "source_exact": true,
+      "paired_output_id": "83ceb52d-7b18-43a7-831d-da4757601d76"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/001-83ceb52d-7b18-43a7-831d-da4757601d76.txt",
+      "source_message_id": "83ceb52d-7b18-43a7-831d-da4757601d76",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 133,
+      "utf8_bytes": 133,
+      "source_exact": true,
+      "paired_call_id": "63a86353-ddae-466a-b88c-d16eb73a11ed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/002-62afb7f6-a3b7-463b-b2a4-c913faabc76f.py.txt",
+      "source_message_id": "62afb7f6-a3b7-463b-b2a4-c913faabc76f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 2773,
+      "utf8_bytes": 2773,
+      "source_exact": true,
+      "paired_output_id": "5f61af75-30f3-43a8-8ab7-3ff12cb4f1ac"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/002-5f61af75-30f3-43a8-8ab7-3ff12cb4f1ac.txt",
+      "source_message_id": "5f61af75-30f3-43a8-8ab7-3ff12cb4f1ac",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 22,
+      "utf8_bytes": 22,
+      "source_exact": true,
+      "paired_call_id": "62afb7f6-a3b7-463b-b2a4-c913faabc76f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/003-d087edab-dc0b-4cad-be17-5af7d59dceea.py.txt",
+      "source_message_id": "d087edab-dc0b-4cad-be17-5af7d59dceea",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 2731,
+      "utf8_bytes": 2731,
+      "source_exact": true,
+      "paired_output_id": "71c9db91-4738-4fdc-9902-4543796b9cbf"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/003-71c9db91-4738-4fdc-9902-4543796b9cbf.txt",
+      "source_message_id": "71c9db91-4738-4fdc-9902-4543796b9cbf",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 25,
+      "utf8_bytes": 25,
+      "source_exact": true,
+      "paired_call_id": "d087edab-dc0b-4cad-be17-5af7d59dceea"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/004-1b5c2689-bf1c-4923-bf3e-80fc24a4f265.py.txt",
+      "source_message_id": "1b5c2689-bf1c-4923-bf3e-80fc24a4f265",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1545,
+      "utf8_bytes": 1545,
+      "source_exact": true,
+      "paired_output_id": "05d0313f-0b6d-4cd7-9998-eb4c40c0d370"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/004-05d0313f-0b6d-4cd7-9998-eb4c40c0d370.txt",
+      "source_message_id": "05d0313f-0b6d-4cd7-9998-eb4c40c0d370",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 25,
+      "utf8_bytes": 25,
+      "source_exact": true,
+      "paired_call_id": "1b5c2689-bf1c-4923-bf3e-80fc24a4f265"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/005-c189213b-1242-4704-90df-18b519780722.py.txt",
+      "source_message_id": "c189213b-1242-4704-90df-18b519780722",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 15707,
+      "utf8_bytes": 15707,
+      "source_exact": true,
+      "paired_output_id": "50ec4964-07fd-4825-b363-c17fda0b935b"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/005-50ec4964-07fd-4825-b363-c17fda0b935b.txt",
+      "source_message_id": "50ec4964-07fd-4825-b363-c17fda0b935b",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 298,
+      "utf8_bytes": 298,
+      "source_exact": true,
+      "paired_call_id": "c189213b-1242-4704-90df-18b519780722"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/006-e8d6ee8a-9908-4f8a-a48d-409de92b0427.py.txt",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 15634,
+      "utf8_bytes": 15638,
+      "source_exact": true,
+      "paired_output_id": "e581c078-a7ce-4c23-9166-3817e83f0b26"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/006-e581c078-a7ce-4c23-9166-3817e83f0b26.txt",
+      "source_message_id": "e581c078-a7ce-4c23-9166-3817e83f0b26",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 32,
+      "utf8_bytes": 32,
+      "source_exact": true,
+      "paired_call_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/007-a478c28f-b150-48a4-a0e2-c83a0c7787c7.py.txt",
+      "source_message_id": "a478c28f-b150-48a4-a0e2-c83a0c7787c7",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 390,
+      "utf8_bytes": 390,
+      "source_exact": true,
+      "paired_output_id": "787db662-b336-46fd-a881-35f4983dcfcc"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/007-787db662-b336-46fd-a881-35f4983dcfcc.txt",
+      "source_message_id": "787db662-b336-46fd-a881-35f4983dcfcc",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 298,
+      "utf8_bytes": 298,
+      "source_exact": true,
+      "paired_call_id": "a478c28f-b150-48a4-a0e2-c83a0c7787c7"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/008-09db4e64-00e0-444f-b2fe-9a541bee61c9.py.txt",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1245,
+      "utf8_bytes": 1245,
+      "source_exact": true,
+      "paired_output_id": "34aeb039-7f0e-4baa-a48a-7f7f49f17225"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/008-34aeb039-7f0e-4baa-a48a-7f7f49f17225.txt",
+      "source_message_id": "34aeb039-7f0e-4baa-a48a-7f7f49f17225",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 50,
+      "utf8_bytes": 50,
+      "source_exact": true,
+      "paired_call_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/009-e5898a2a-b002-4fc5-bb4d-3f3fdff1fd59.py.txt",
+      "source_message_id": "e5898a2a-b002-4fc5-bb4d-3f3fdff1fd59",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 183,
+      "utf8_bytes": 183,
+      "source_exact": true,
+      "paired_output_id": "50df3943-89a3-45c5-8901-7bcc6b72bc23"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/009-50df3943-89a3-45c5-8901-7bcc6b72bc23.txt",
+      "source_message_id": "50df3943-89a3-45c5-8901-7bcc6b72bc23",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 835,
+      "utf8_bytes": 835,
+      "source_exact": true,
+      "paired_call_id": "e5898a2a-b002-4fc5-bb4d-3f3fdff1fd59"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/010-03b42e25-1112-436b-9c81-290b120d1f4b.py.txt",
+      "source_message_id": "03b42e25-1112-436b-9c81-290b120d1f4b",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 18,
+      "utf8_bytes": 18,
+      "source_exact": true,
+      "paired_output_id": "9b22d46a-c3bd-4618-a35b-d06dd2428188"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/010-9b22d46a-c3bd-4618-a35b-d06dd2428188.txt",
+      "source_message_id": "9b22d46a-c3bd-4618-a35b-d06dd2428188",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 669,
+      "utf8_bytes": 669,
+      "source_exact": true,
+      "paired_call_id": "03b42e25-1112-436b-9c81-290b120d1f4b"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/011-8dacfbee-b519-4195-92e7-56962c24b984.py.txt",
+      "source_message_id": "8dacfbee-b519-4195-92e7-56962c24b984",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 17,
+      "utf8_bytes": 17,
+      "source_exact": true,
+      "paired_output_id": "d45c982b-4d7c-4c5d-b387-5bf9a149a4de"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/011-d45c982b-4d7c-4c5d-b387-5bf9a149a4de.txt",
+      "source_message_id": "d45c982b-4d7c-4c5d-b387-5bf9a149a4de",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 4279,
+      "utf8_bytes": 4281,
+      "source_exact": true,
+      "paired_call_id": "8dacfbee-b519-4195-92e7-56962c24b984"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/012-59d5e6a1-07f2-41b1-b151-0d6f8e9733af.py.txt",
+      "source_message_id": "59d5e6a1-07f2-41b1-b151-0d6f8e9733af",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 52,
+      "utf8_bytes": 52,
+      "source_exact": true,
+      "paired_output_id": "0f6622ec-029f-4dd9-a531-271006168789"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/012-0f6622ec-029f-4dd9-a531-271006168789.txt",
+      "source_message_id": "0f6622ec-029f-4dd9-a531-271006168789",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 2509,
+      "utf8_bytes": 2511,
+      "source_exact": true,
+      "paired_call_id": "59d5e6a1-07f2-41b1-b151-0d6f8e9733af"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/013-fbf78dbf-1456-480d-be1f-d6e2e7647e0f.py.txt",
+      "source_message_id": "fbf78dbf-1456-480d-be1f-d6e2e7647e0f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 28,
+      "utf8_bytes": 28,
+      "source_exact": true,
+      "paired_output_id": "6f7d766d-7014-4f80-a041-bdd01013e72b"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/013-6f7d766d-7014-4f80-a041-bdd01013e72b.txt",
+      "source_message_id": "6f7d766d-7014-4f80-a041-bdd01013e72b",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1401,
+      "utf8_bytes": 1401,
+      "source_exact": true,
+      "paired_call_id": "fbf78dbf-1456-480d-be1f-d6e2e7647e0f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/014-d1821646-2bc7-464a-8b9a-b7c7fa9666b3.py.txt",
+      "source_message_id": "d1821646-2bc7-464a-8b9a-b7c7fa9666b3",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 28,
+      "utf8_bytes": 28,
+      "source_exact": true,
+      "paired_output_id": "d4317a78-29a7-4025-965c-74fae09c69c3"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/014-d4317a78-29a7-4025-965c-74fae09c69c3.txt",
+      "source_message_id": "d4317a78-29a7-4025-965c-74fae09c69c3",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1679,
+      "utf8_bytes": 1679,
+      "source_exact": true,
+      "paired_call_id": "d1821646-2bc7-464a-8b9a-b7c7fa9666b3"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/015-a74e28ce-80db-4237-a87c-84b97bac98b8.py.txt",
+      "source_message_id": "a74e28ce-80db-4237-a87c-84b97bac98b8",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 10686,
+      "utf8_bytes": 10688,
+      "source_exact": true,
+      "paired_output_id": "4ebc4f29-1940-4e89-a3f8-2dc78c9eea2f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/015-4ebc4f29-1940-4e89-a3f8-2dc78c9eea2f.txt",
+      "source_message_id": "4ebc4f29-1940-4e89-a3f8-2dc78c9eea2f",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 154,
+      "utf8_bytes": 154,
+      "source_exact": true,
+      "paired_call_id": "a74e28ce-80db-4237-a87c-84b97bac98b8"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/016-5ca5c6d1-2d1b-48a4-aa33-721bbe75b2a3.py.txt",
+      "source_message_id": "5ca5c6d1-2d1b-48a4-aa33-721bbe75b2a3",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 9109,
+      "utf8_bytes": 9111,
+      "source_exact": true,
+      "paired_output_id": "7297183e-e45f-4114-a25d-fb8778e26785"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/016-7297183e-e45f-4114-a25d-fb8778e26785.txt",
+      "source_message_id": "7297183e-e45f-4114-a25d-fb8778e26785",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 54,
+      "utf8_bytes": 54,
+      "source_exact": true,
+      "paired_call_id": "5ca5c6d1-2d1b-48a4-aa33-721bbe75b2a3"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/017-eb5e0ebb-b1ca-408f-a2f6-f40a783794bb.py.txt",
+      "source_message_id": "eb5e0ebb-b1ca-408f-a2f6-f40a783794bb",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 14416,
+      "utf8_bytes": 14436,
+      "source_exact": true,
+      "paired_output_id": "5e2e33b4-dcb8-4366-aa4b-036d4746b2b0"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/017-5e2e33b4-dcb8-4366-aa4b-036d4746b2b0.txt",
+      "source_message_id": "5e2e33b4-dcb8-4366-aa4b-036d4746b2b0",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 32,
+      "utf8_bytes": 32,
+      "source_exact": true,
+      "paired_call_id": "eb5e0ebb-b1ca-408f-a2f6-f40a783794bb"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/018-3ce4bcb7-71fa-45b4-9316-e1d63d982789.py.txt",
+      "source_message_id": "3ce4bcb7-71fa-45b4-9316-e1d63d982789",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 149,
+      "utf8_bytes": 149,
+      "source_exact": true,
+      "paired_output_id": "dedccedf-a0ed-4792-8f01-22cc0e13904c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/018-dedccedf-a0ed-4792-8f01-22cc0e13904c.txt",
+      "source_message_id": "dedccedf-a0ed-4792-8f01-22cc0e13904c",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 4130,
+      "utf8_bytes": 4130,
+      "source_exact": true,
+      "paired_call_id": "3ce4bcb7-71fa-45b4-9316-e1d63d982789"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/019-834a59ec-9d84-4f42-9af5-72892419db26.py.txt",
+      "source_message_id": "834a59ec-9d84-4f42-9af5-72892419db26",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 19,
+      "utf8_bytes": 19,
+      "source_exact": true,
+      "paired_output_id": "26945433-2c66-4f77-abac-d3faa52e8e4d"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/019-26945433-2c66-4f77-abac-d3faa52e8e4d.txt",
+      "source_message_id": "26945433-2c66-4f77-abac-d3faa52e8e4d",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 2001,
+      "utf8_bytes": 2001,
+      "source_exact": true,
+      "paired_call_id": "834a59ec-9d84-4f42-9af5-72892419db26"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/020-c2d7fcb0-8009-44e0-bb5a-54231c53e6c7.py.txt",
+      "source_message_id": "c2d7fcb0-8009-44e0-bb5a-54231c53e6c7",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 71,
+      "utf8_bytes": 71,
+      "source_exact": true,
+      "paired_output_id": "2c3b9246-f5fb-491c-ab62-d44cae8f9bdb"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/020-2c3b9246-f5fb-491c-ab62-d44cae8f9bdb.txt",
+      "source_message_id": "2c3b9246-f5fb-491c-ab62-d44cae8f9bdb",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 4,
+      "utf8_bytes": 4,
+      "source_exact": true,
+      "paired_call_id": "c2d7fcb0-8009-44e0-bb5a-54231c53e6c7"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/021-8128a46f-5bb7-4010-8c58-01a198b2de47.py.txt",
+      "source_message_id": "8128a46f-5bb7-4010-8c58-01a198b2de47",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 23,
+      "utf8_bytes": 23,
+      "source_exact": true,
+      "paired_output_id": "4be3c45a-2585-4d04-8ae0-d510e1c58a67"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/021-4be3c45a-2585-4d04-8ae0-d510e1c58a67.txt",
+      "source_message_id": "4be3c45a-2585-4d04-8ae0-d510e1c58a67",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1801,
+      "utf8_bytes": 1801,
+      "source_exact": true,
+      "paired_call_id": "8128a46f-5bb7-4010-8c58-01a198b2de47"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/022-fd44c1eb-00ea-4d2f-9e76-5985ffcedf84.py.txt",
+      "source_message_id": "fd44c1eb-00ea-4d2f-9e76-5985ffcedf84",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 24,
+      "utf8_bytes": 24,
+      "source_exact": true,
+      "paired_output_id": "0791b93c-b602-4f81-87b2-54790e08b97f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/022-0791b93c-b602-4f81-87b2-54790e08b97f.txt",
+      "source_message_id": "0791b93c-b602-4f81-87b2-54790e08b97f",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 2501,
+      "utf8_bytes": 2501,
+      "source_exact": true,
+      "paired_call_id": "fd44c1eb-00ea-4d2f-9e76-5985ffcedf84"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/023-ad1119ae-b20b-4285-b71c-c9a6f85e87ad.py.txt",
+      "source_message_id": "ad1119ae-b20b-4285-b71c-c9a6f85e87ad",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 25,
+      "utf8_bytes": 25,
+      "source_exact": true,
+      "paired_output_id": "057c6c88-e846-49bc-b700-80af56ac8718"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/023-057c6c88-e846-49bc-b700-80af56ac8718.txt",
+      "source_message_id": "057c6c88-e846-49bc-b700-80af56ac8718",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 3588,
+      "utf8_bytes": 3588,
+      "source_exact": true,
+      "paired_call_id": "ad1119ae-b20b-4285-b71c-c9a6f85e87ad"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/024-50216d6e-b528-48a3-bd36-904965df50b5.py.txt",
+      "source_message_id": "50216d6e-b528-48a3-bd36-904965df50b5",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 228,
+      "utf8_bytes": 228,
+      "source_exact": true,
+      "paired_output_id": "1d972c7c-8137-41e1-b829-a03d683e8e02"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/024-1d972c7c-8137-41e1-b829-a03d683e8e02.txt",
+      "source_message_id": "1d972c7c-8137-41e1-b829-a03d683e8e02",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 115,
+      "utf8_bytes": 115,
+      "source_exact": true,
+      "paired_call_id": "50216d6e-b528-48a3-bd36-904965df50b5"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/025-0051176d-528d-4983-b270-ca390dc89a1d.py.txt",
+      "source_message_id": "0051176d-528d-4983-b270-ca390dc89a1d",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 18,
+      "utf8_bytes": 18,
+      "source_exact": true,
+      "paired_output_id": "b9ba9d28-4682-4e41-9575-e8e52c7ce0de"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/025-b9ba9d28-4682-4e41-9575-e8e52c7ce0de.txt",
+      "source_message_id": "b9ba9d28-4682-4e41-9575-e8e52c7ce0de",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 501,
+      "utf8_bytes": 501,
+      "source_exact": true,
+      "paired_call_id": "0051176d-528d-4983-b270-ca390dc89a1d"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/026-a95ab655-0df4-4d17-a98e-1f210b72038c.py.txt",
+      "source_message_id": "a95ab655-0df4-4d17-a98e-1f210b72038c",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 22,
+      "utf8_bytes": 22,
+      "source_exact": true,
+      "paired_output_id": "1fb008b8-0e67-481d-b187-437610037813"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/026-1fb008b8-0e67-481d-b187-437610037813.txt",
+      "source_message_id": "1fb008b8-0e67-481d-b187-437610037813",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 701,
+      "utf8_bytes": 701,
+      "source_exact": true,
+      "paired_call_id": "a95ab655-0df4-4d17-a98e-1f210b72038c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/027-28be8a07-90d4-47a5-8e8d-9761f137634f.py.txt",
+      "source_message_id": "28be8a07-90d4-47a5-8e8d-9761f137634f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 10910,
+      "utf8_bytes": 10910,
+      "source_exact": true,
+      "paired_output_id": "38c28487-c624-4d66-8d70-47fb56020162"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/027-38c28487-c624-4d66-8d70-47fb56020162.txt",
+      "source_message_id": "38c28487-c624-4d66-8d70-47fb56020162",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 52,
+      "utf8_bytes": 52,
+      "source_exact": true,
+      "paired_call_id": "28be8a07-90d4-47a5-8e8d-9761f137634f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/028-1f779e25-c2c6-48fc-a7aa-eb242d7fad2a.py.txt",
+      "source_message_id": "1f779e25-c2c6-48fc-a7aa-eb242d7fad2a",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 2136,
+      "utf8_bytes": 2136,
+      "source_exact": true,
+      "paired_output_id": "05dc3213-1e68-4235-90bb-54412081ba42"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/028-05dc3213-1e68-4235-90bb-54412081ba42.txt",
+      "source_message_id": "05dc3213-1e68-4235-90bb-54412081ba42",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 552,
+      "utf8_bytes": 552,
+      "source_exact": true,
+      "paired_call_id": "1f779e25-c2c6-48fc-a7aa-eb242d7fad2a"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/029-7de2e040-3478-4323-af2a-bbb48f9b6af0.py.txt",
+      "source_message_id": "7de2e040-3478-4323-af2a-bbb48f9b6af0",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 169,
+      "utf8_bytes": 169,
+      "source_exact": true,
+      "paired_output_id": "b9153f8e-afc0-4c6c-9a8d-7b601286427c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/029-b9153f8e-afc0-4c6c-9a8d-7b601286427c.txt",
+      "source_message_id": "b9153f8e-afc0-4c6c-9a8d-7b601286427c",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 628,
+      "utf8_bytes": 628,
+      "source_exact": true,
+      "paired_call_id": "7de2e040-3478-4323-af2a-bbb48f9b6af0"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/030-abda2570-2c9f-4813-af08-7dd9a440bdbc.py.txt",
+      "source_message_id": "abda2570-2c9f-4813-af08-7dd9a440bdbc",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 24,
+      "utf8_bytes": 24,
+      "source_exact": true,
+      "paired_output_id": "7ea1472f-48e4-456f-8ab8-b8c2b1ede34e"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/030-7ea1472f-48e4-456f-8ab8-b8c2b1ede34e.txt",
+      "source_message_id": "7ea1472f-48e4-456f-8ab8-b8c2b1ede34e",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 801,
+      "utf8_bytes": 801,
+      "source_exact": true,
+      "paired_call_id": "abda2570-2c9f-4813-af08-7dd9a440bdbc"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/031-3f80fb6e-5a14-493b-b02e-00fe0cb25755.py.txt",
+      "source_message_id": "3f80fb6e-5a14-493b-b02e-00fe0cb25755",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 195,
+      "utf8_bytes": 195,
+      "source_exact": true,
+      "paired_output_id": "510070c7-9541-4909-8e54-56ca5afb68fa"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/031-510070c7-9541-4909-8e54-56ca5afb68fa.txt",
+      "source_message_id": "510070c7-9541-4909-8e54-56ca5afb68fa",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 14,
+      "utf8_bytes": 14,
+      "source_exact": true,
+      "paired_call_id": "3f80fb6e-5a14-493b-b02e-00fe0cb25755"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/032-747bbd92-6734-47d1-b939-56b1b6724548.py.txt",
+      "source_message_id": "747bbd92-6734-47d1-b939-56b1b6724548",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 46,
+      "utf8_bytes": 46,
+      "source_exact": true,
+      "paired_output_id": "69ff6791-d4de-4afe-8e28-20d99b021e59"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/032-69ff6791-d4de-4afe-8e28-20d99b021e59.txt",
+      "source_message_id": "69ff6791-d4de-4afe-8e28-20d99b021e59",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 761,
+      "utf8_bytes": 761,
+      "source_exact": true,
+      "paired_call_id": "747bbd92-6734-47d1-b939-56b1b6724548"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/033-e3f279cf-572e-4981-976b-2b01887c002f.py.txt",
+      "source_message_id": "e3f279cf-572e-4981-976b-2b01887c002f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 157,
+      "utf8_bytes": 157,
+      "source_exact": true,
+      "paired_output_id": "5d51ea45-5cce-4451-9501-d66f5a4226af"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/033-5d51ea45-5cce-4451-9501-d66f5a4226af.txt",
+      "source_message_id": "5d51ea45-5cce-4451-9501-d66f5a4226af",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 11,
+      "utf8_bytes": 11,
+      "source_exact": true,
+      "paired_call_id": "e3f279cf-572e-4981-976b-2b01887c002f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/034-ec01bae0-6dc4-477f-82b7-1fa3c8ba1968.py.txt",
+      "source_message_id": "ec01bae0-6dc4-477f-82b7-1fa3c8ba1968",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 22,
+      "utf8_bytes": 22,
+      "source_exact": true,
+      "paired_output_id": "f9fbeaca-b5c1-4ece-aac2-0bb6565b856c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/034-f9fbeaca-b5c1-4ece-aac2-0bb6565b856c.txt",
+      "source_message_id": "f9fbeaca-b5c1-4ece-aac2-0bb6565b856c",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 106,
+      "utf8_bytes": 106,
+      "source_exact": true,
+      "paired_call_id": "ec01bae0-6dc4-477f-82b7-1fa3c8ba1968"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/035-ad8c1cdd-c106-4885-86f0-59434de3d5ff.py.txt",
+      "source_message_id": "ad8c1cdd-c106-4885-86f0-59434de3d5ff",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 87,
+      "utf8_bytes": 87,
+      "source_exact": true,
+      "paired_output_id": "923e442c-1cdd-403b-a07e-a5da41e98c8d"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/035-923e442c-1cdd-403b-a07e-a5da41e98c8d.txt",
+      "source_message_id": "923e442c-1cdd-403b-a07e-a5da41e98c8d",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 343,
+      "utf8_bytes": 343,
+      "source_exact": true,
+      "paired_call_id": "ad8c1cdd-c106-4885-86f0-59434de3d5ff"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/036-b64a1e0c-57ff-4dcf-9f11-fca5d4114983.py.txt",
+      "source_message_id": "b64a1e0c-57ff-4dcf-9f11-fca5d4114983",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1574,
+      "utf8_bytes": 1574,
+      "source_exact": true,
+      "paired_output_id": "ac6d4235-5f25-4f04-896b-127efbe6e44a"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/036-ac6d4235-5f25-4f04-896b-127efbe6e44a.txt",
+      "source_message_id": "ac6d4235-5f25-4f04-896b-127efbe6e44a",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 5,
+      "utf8_bytes": 5,
+      "source_exact": true,
+      "paired_call_id": "b64a1e0c-57ff-4dcf-9f11-fca5d4114983"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/037-27779ce8-d360-4d85-aa13-02f52871efac.py.txt",
+      "source_message_id": "27779ce8-d360-4d85-aa13-02f52871efac",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 185,
+      "utf8_bytes": 185,
+      "source_exact": true,
+      "paired_output_id": null
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/038-6f6ce0e1-2848-4d2f-b415-02a1088b7896.py.txt",
+      "source_message_id": "6f6ce0e1-2848-4d2f-b415-02a1088b7896",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 173,
+      "utf8_bytes": 173,
+      "source_exact": true,
+      "paired_output_id": "7426550a-b8ab-45de-9051-68f35fda3e49"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/037-7426550a-b8ab-45de-9051-68f35fda3e49.txt",
+      "source_message_id": "7426550a-b8ab-45de-9051-68f35fda3e49",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1157,
+      "utf8_bytes": 1157,
+      "source_exact": true,
+      "paired_call_id": "6f6ce0e1-2848-4d2f-b415-02a1088b7896"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/039-f291369b-c28d-43da-9be1-c6483271addb.py.txt",
+      "source_message_id": "f291369b-c28d-43da-9be1-c6483271addb",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 143,
+      "utf8_bytes": 143,
+      "source_exact": true,
+      "paired_output_id": "d1f546bf-6eb4-4413-82d5-7d73cf911abe"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/038-d1f546bf-6eb4-4413-82d5-7d73cf911abe.txt",
+      "source_message_id": "d1f546bf-6eb4-4413-82d5-7d73cf911abe",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1030,
+      "utf8_bytes": 1030,
+      "source_exact": true,
+      "paired_call_id": "f291369b-c28d-43da-9be1-c6483271addb"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/040-7e100a69-27c9-4afb-b233-7101537f3734.py.txt",
+      "source_message_id": "7e100a69-27c9-4afb-b233-7101537f3734",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 558,
+      "utf8_bytes": 558,
+      "source_exact": true,
+      "paired_output_id": "121020ed-040c-48b8-8fff-77d6b41e72b6"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/039-121020ed-040c-48b8-8fff-77d6b41e72b6.txt",
+      "source_message_id": "121020ed-040c-48b8-8fff-77d6b41e72b6",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 948,
+      "utf8_bytes": 948,
+      "source_exact": true,
+      "paired_call_id": "7e100a69-27c9-4afb-b233-7101537f3734"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/041-f0ab7650-27dc-438a-8295-51a8580eacdd.py.txt",
+      "source_message_id": "f0ab7650-27dc-438a-8295-51a8580eacdd",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 149,
+      "utf8_bytes": 149,
+      "source_exact": true,
+      "paired_output_id": "b1ef32d2-9f20-4923-85c9-3f958f26f0ec"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/040-b1ef32d2-9f20-4923-85c9-3f958f26f0ec.txt",
+      "source_message_id": "b1ef32d2-9f20-4923-85c9-3f958f26f0ec",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1254,
+      "utf8_bytes": 1254,
+      "source_exact": true,
+      "paired_call_id": "f0ab7650-27dc-438a-8295-51a8580eacdd"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/042-775dd9de-1628-4f3e-bf0c-5d3d17636265.py.txt",
+      "source_message_id": "775dd9de-1628-4f3e-bf0c-5d3d17636265",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1104,
+      "utf8_bytes": 1104,
+      "source_exact": true,
+      "paired_output_id": "ba3293bf-318d-4391-800b-d7c59d2772a6"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/041-ba3293bf-318d-4391-800b-d7c59d2772a6.txt",
+      "source_message_id": "ba3293bf-318d-4391-800b-d7c59d2772a6",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 930,
+      "utf8_bytes": 930,
+      "source_exact": true,
+      "paired_call_id": "775dd9de-1628-4f3e-bf0c-5d3d17636265"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/043-e5956153-a2dc-485e-9954-2362dcfc6e67.py.txt",
+      "source_message_id": "e5956153-a2dc-485e-9954-2362dcfc6e67",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 149,
+      "utf8_bytes": 149,
+      "source_exact": true,
+      "paired_output_id": "ed7a7078-8f7c-4bbe-9063-cf3a55e6ee34"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/042-ed7a7078-8f7c-4bbe-9063-cf3a55e6ee34.txt",
+      "source_message_id": "ed7a7078-8f7c-4bbe-9063-cf3a55e6ee34",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 2018,
+      "utf8_bytes": 2018,
+      "source_exact": true,
+      "paired_call_id": "e5956153-a2dc-485e-9954-2362dcfc6e67"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/044-b9fbd9bf-3e0d-48cd-98c6-3d38e161a371.py.txt",
+      "source_message_id": "b9fbd9bf-3e0d-48cd-98c6-3d38e161a371",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 3610,
+      "utf8_bytes": 3610,
+      "source_exact": true,
+      "paired_output_id": "646c401a-2a29-49ce-a82d-ce2d2b54508c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/043-646c401a-2a29-49ce-a82d-ce2d2b54508c.txt",
+      "source_message_id": "646c401a-2a29-49ce-a82d-ce2d2b54508c",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1007,
+      "utf8_bytes": 1007,
+      "source_exact": true,
+      "paired_call_id": "b9fbd9bf-3e0d-48cd-98c6-3d38e161a371"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/045-f6970b8b-18d1-4539-ba1a-176373063f3f.py.txt",
+      "source_message_id": "f6970b8b-18d1-4539-ba1a-176373063f3f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 149,
+      "utf8_bytes": 149,
+      "source_exact": true,
+      "paired_output_id": "1a133b8d-fd5d-4323-b4ac-73028216e1e4"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/044-1a133b8d-fd5d-4323-b4ac-73028216e1e4.txt",
+      "source_message_id": "1a133b8d-fd5d-4323-b4ac-73028216e1e4",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 2476,
+      "utf8_bytes": 2476,
+      "source_exact": true,
+      "paired_call_id": "f6970b8b-18d1-4539-ba1a-176373063f3f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/046-7fab82aa-860c-4796-953f-d04c08ac753c.py.txt",
+      "source_message_id": "7fab82aa-860c-4796-953f-d04c08ac753c",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 130,
+      "utf8_bytes": 130,
+      "source_exact": true,
+      "paired_output_id": "f401bbe1-e2d5-4f45-8caf-e2c02d52194b"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/045-f401bbe1-e2d5-4f45-8caf-e2c02d52194b.txt",
+      "source_message_id": "f401bbe1-e2d5-4f45-8caf-e2c02d52194b",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 5,
+      "utf8_bytes": 5,
+      "source_exact": true,
+      "paired_call_id": "7fab82aa-860c-4796-953f-d04c08ac753c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/047-a71fc94c-8a7b-4a5c-9124-ea25afb57da8.py.txt",
+      "source_message_id": "a71fc94c-8a7b-4a5c-9124-ea25afb57da8",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 28,
+      "utf8_bytes": 28,
+      "source_exact": true,
+      "paired_output_id": "2215c90d-b6a3-42c3-a1d6-4a348c3c0201"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/046-2215c90d-b6a3-42c3-a1d6-4a348c3c0201.txt",
+      "source_message_id": "2215c90d-b6a3-42c3-a1d6-4a348c3c0201",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 801,
+      "utf8_bytes": 801,
+      "source_exact": true,
+      "paired_call_id": "a71fc94c-8a7b-4a5c-9124-ea25afb57da8"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/048-54a35ecc-84ba-44ac-9f88-7e336de91fef.py.txt",
+      "source_message_id": "54a35ecc-84ba-44ac-9f88-7e336de91fef",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 249,
+      "utf8_bytes": 249,
+      "source_exact": true,
+      "paired_output_id": "19bb7ebf-c7d1-4180-b2e2-053c9f82f145"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/047-19bb7ebf-c7d1-4180-b2e2-053c9f82f145.txt",
+      "source_message_id": "19bb7ebf-c7d1-4180-b2e2-053c9f82f145",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 14,
+      "utf8_bytes": 14,
+      "source_exact": true,
+      "paired_call_id": "54a35ecc-84ba-44ac-9f88-7e336de91fef"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/049-9f58796b-0767-4c9e-a965-4871a1db1e37.py.txt",
+      "source_message_id": "9f58796b-0767-4c9e-a965-4871a1db1e37",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1755,
+      "utf8_bytes": 1755,
+      "source_exact": true,
+      "paired_output_id": "b3de0798-33f9-4ec5-b72d-132dde2c1466"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/048-b3de0798-33f9-4ec5-b72d-132dde2c1466.txt",
+      "source_message_id": "b3de0798-33f9-4ec5-b72d-132dde2c1466",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 3,
+      "utf8_bytes": 3,
+      "source_exact": true,
+      "paired_call_id": "9f58796b-0767-4c9e-a965-4871a1db1e37"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/050-96f3c0ad-dd90-4f88-a380-338d9c3bf035.py.txt",
+      "source_message_id": "96f3c0ad-dd90-4f88-a380-338d9c3bf035",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 324,
+      "utf8_bytes": 324,
+      "source_exact": true,
+      "paired_output_id": "a69f6932-4ff5-4285-a19b-a723ee3a2536"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/049-a69f6932-4ff5-4285-a19b-a723ee3a2536.txt",
+      "source_message_id": "a69f6932-4ff5-4285-a19b-a723ee3a2536",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 14,
+      "utf8_bytes": 14,
+      "source_exact": true,
+      "paired_call_id": "96f3c0ad-dd90-4f88-a380-338d9c3bf035"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/051-f68bb232-3e82-4bee-b891-abcfaa14a911.py.txt",
+      "source_message_id": "f68bb232-3e82-4bee-b891-abcfaa14a911",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 204,
+      "utf8_bytes": 204,
+      "source_exact": true,
+      "paired_output_id": "b7788fc9-f063-45fa-8cf9-9f89b906e8d6"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/050-b7788fc9-f063-45fa-8cf9-9f89b906e8d6.txt",
+      "source_message_id": "b7788fc9-f063-45fa-8cf9-9f89b906e8d6",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 7,
+      "utf8_bytes": 7,
+      "source_exact": true,
+      "paired_call_id": "f68bb232-3e82-4bee-b891-abcfaa14a911"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/052-fe4dd5ea-8d0b-4d54-9daa-b55c13a15d5f.py.txt",
+      "source_message_id": "fe4dd5ea-8d0b-4d54-9daa-b55c13a15d5f",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 99,
+      "utf8_bytes": 99,
+      "source_exact": true,
+      "paired_output_id": "e506a4cc-f6ed-4a3b-9e41-edec9e97c91c"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/051-e506a4cc-f6ed-4a3b-9e41-edec9e97c91c.txt",
+      "source_message_id": "e506a4cc-f6ed-4a3b-9e41-edec9e97c91c",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 35,
+      "utf8_bytes": 35,
+      "source_exact": true,
+      "paired_call_id": "fe4dd5ea-8d0b-4d54-9daa-b55c13a15d5f"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/053-c1305517-1aac-40a3-b8f5-d035b7c110e8.py.txt",
+      "source_message_id": "c1305517-1aac-40a3-b8f5-d035b7c110e8",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 5544,
+      "utf8_bytes": 5546,
+      "source_exact": true,
+      "paired_output_id": "20883a83-7f73-4806-9200-ab5a1e7bac01"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/052-20883a83-7f73-4806-9200-ab5a1e7bac01.txt",
+      "source_message_id": "20883a83-7f73-4806-9200-ab5a1e7bac01",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 298,
+      "utf8_bytes": 298,
+      "source_exact": true,
+      "paired_call_id": "c1305517-1aac-40a3-b8f5-d035b7c110e8"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/054-ab3ddfc1-ffe9-4905-aa7e-88f66422d632.py.txt",
+      "source_message_id": "ab3ddfc1-ffe9-4905-aa7e-88f66422d632",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 5527,
+      "utf8_bytes": 5529,
+      "source_exact": true,
+      "paired_output_id": "e2ba9470-502a-4b90-9491-5e6987514387"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/053-e2ba9470-502a-4b90-9491-5e6987514387.txt",
+      "source_message_id": "e2ba9470-502a-4b90-9491-5e6987514387",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 40,
+      "utf8_bytes": 40,
+      "source_exact": true,
+      "paired_call_id": "ab3ddfc1-ffe9-4905-aa7e-88f66422d632"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/055-bf5df782-f7c5-44e5-bc7f-726aff60b9e2.py.txt",
+      "source_message_id": "bf5df782-f7c5-44e5-bc7f-726aff60b9e2",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 1322,
+      "utf8_bytes": 1322,
+      "source_exact": true,
+      "paired_output_id": "98a7eb91-3d6a-4e39-a812-3c17f65b9c9a"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/054-98a7eb91-3d6a-4e39-a812-3c17f65b9c9a.txt",
+      "source_message_id": "98a7eb91-3d6a-4e39-a812-3c17f65b9c9a",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 33,
+      "utf8_bytes": 33,
+      "source_exact": true,
+      "paired_call_id": "bf5df782-f7c5-44e5-bc7f-726aff60b9e2"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/056-09fe3688-2c20-423c-937d-60da1a6d62c1.py.txt",
+      "source_message_id": "09fe3688-2c20-423c-937d-60da1a6d62c1",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 2260,
+      "utf8_bytes": 2260,
+      "source_exact": true,
+      "paired_output_id": "d40cae63-ac9c-49fd-9065-d581b2a1a0bc"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/055-d40cae63-ac9c-49fd-9065-d581b2a1a0bc.txt",
+      "source_message_id": "d40cae63-ac9c-49fd-9065-d581b2a1a0bc",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 40,
+      "utf8_bytes": 40,
+      "source_exact": true,
+      "paired_call_id": "09fe3688-2c20-423c-937d-60da1a6d62c1"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/057-3723c92b-c29e-4d1c-a02b-eda7d62afbbc.py.txt",
+      "source_message_id": "3723c92b-c29e-4d1c-a02b-eda7d62afbbc",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 98,
+      "utf8_bytes": 98,
+      "source_exact": true,
+      "paired_output_id": "9d1a5a48-7944-4678-9c19-9732533b7601"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/056-9d1a5a48-7944-4678-9c19-9732533b7601.txt",
+      "source_message_id": "9d1a5a48-7944-4678-9c19-9732533b7601",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 13,
+      "utf8_bytes": 13,
+      "source_exact": true,
+      "paired_call_id": "3723c92b-c29e-4d1c-a02b-eda7d62afbbc"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/058-1aee6656-22d1-42a1-a575-6cf191376f5a.py.txt",
+      "source_message_id": "1aee6656-22d1-42a1-a575-6cf191376f5a",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 128,
+      "utf8_bytes": 128,
+      "source_exact": true,
+      "paired_output_id": "5b0c153c-c8e0-41ea-a5bc-1c398e06ff05"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/057-5b0c153c-c8e0-41ea-a5bc-1c398e06ff05.txt",
+      "source_message_id": "5b0c153c-c8e0-41ea-a5bc-1c398e06ff05",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 11,
+      "utf8_bytes": 11,
+      "source_exact": true,
+      "paired_call_id": "1aee6656-22d1-42a1-a575-6cf191376f5a"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/059-8d68bd03-1fdf-4fd4-8818-7f050a7859aa.py.txt",
+      "source_message_id": "8d68bd03-1fdf-4fd4-8818-7f050a7859aa",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 128,
+      "utf8_bytes": 128,
+      "source_exact": true,
+      "paired_output_id": "de594e52-ed78-40aa-87e5-b0c3eae213cc"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/058-de594e52-ed78-40aa-87e5-b0c3eae213cc.txt",
+      "source_message_id": "de594e52-ed78-40aa-87e5-b0c3eae213cc",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 342,
+      "utf8_bytes": 342,
+      "source_exact": true,
+      "paired_call_id": "8d68bd03-1fdf-4fd4-8818-7f050a7859aa"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/060-41774a01-3361-4767-8a2d-468fd0e0f2ff.py.txt",
+      "source_message_id": "41774a01-3361-4767-8a2d-468fd0e0f2ff",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 952,
+      "utf8_bytes": 952,
+      "source_exact": true,
+      "paired_output_id": "6d6dc9ed-1501-4dec-afd5-bf8fc47d78ae"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/059-6d6dc9ed-1501-4dec-afd5-bf8fc47d78ae.txt",
+      "source_message_id": "6d6dc9ed-1501-4dec-afd5-bf8fc47d78ae",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 1109,
+      "utf8_bytes": 1109,
+      "source_exact": true,
+      "paired_call_id": "41774a01-3361-4767-8a2d-468fd0e0f2ff"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-calls/061-354b16c0-49a8-4c06-80ab-4140bb4175e2.py.txt",
+      "source_message_id": "354b16c0-49a8-4c06-80ab-4140bb4175e2",
+      "classification": "exact historical Python tool call; preserve for offline reconstruction only, never execute blindly",
+      "kind": "raw_tool_call",
+      "characters": 843,
+      "utf8_bytes": 843,
+      "source_exact": true,
+      "paired_output_id": "4f581b0b-d068-4adb-93e7-fccc9a8a069d"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/raw-tool-results/060-4f581b0b-d068-4adb-93e7-fccc9a8a069d.txt",
+      "source_message_id": "4f581b0b-d068-4adb-93e7-fccc9a8a069d",
+      "classification": "exact historical tool execution result; not a current runtime test",
+      "kind": "raw_tool_result",
+      "characters": 5,
+      "utf8_bytes": 5,
+      "source_exact": true,
+      "paired_call_id": "354b16c0-49a8-4c06-80ab-4140bb4175e2"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/run_metadata.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 4412,
+      "utf8_bytes": 4412,
+      "derived_sha256": "57627068a9681bbf8c55bc23a5fd87c64899fa1a28a9de0232ed36a6d18438a6",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/plan.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 4470,
+      "utf8_bytes": 4470,
+      "derived_sha256": "443ebff6073bbece63d77294aca19ce2d66159fcb2e767562112902485595e07",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/approvals.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 4475,
+      "utf8_bytes": 4475,
+      "derived_sha256": "6187892bcd54def74c7604335e7822fa0718a3239e0595b10c80fe3238649dea",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/evidence_line.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 2469,
+      "utf8_bytes": 2469,
+      "derived_sha256": "736fe1b2b9991a395025993a6d766bffeac5bf8ca0bbc9e5e089d49148d223c0",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/events_line.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 2362,
+      "utf8_bytes": 2362,
+      "derived_sha256": "5ee7bca7becb8f81b92b508dff724da2c5886050c85e91e7080c10d6e2e852d5",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/replay.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 3523,
+      "utf8_bytes": 3523,
+      "derived_sha256": "a47b31a9338ffc4455d207fc7c9aab877cdb71c6ad7ea8999997058e97c9c9e6",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/hashes.schema.json",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "schema-literal",
+      "characters": 2573,
+      "utf8_bytes": 2573,
+      "derived_sha256": "ed9f2327c78c46e2ec74528111c098b665009938e93fb55ad5ed31bee9af5774",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed",
+      "additional_sources": [
+        {
+          "id": "c189213b-1242-4704-90df-18b519780722",
+          "classification": "same schema literal also present in first generator attempt; tool execution reset"
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/first-generator-failed/README_RUN_ARTIFACT_SCHEMAS.md",
+      "source_message_id": "c189213b-1242-4704-90df-18b519780722",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "readme-literal",
+      "characters": 797,
+      "utf8_bytes": 797,
+      "derived_sha256": "55b4ab2283c3dfcebe5b7006d1f0e25b2e558b6fca6eab7499552e18626c5b69",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/full-generator-success/README_RUN_ARTIFACT_SCHEMAS.md",
+      "source_message_id": "e8d6ee8a-9908-4f8a-a48d-409de92b0427",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "readme-literal",
+      "characters": 696,
+      "utf8_bytes": 700,
+      "derived_sha256": "9719173708b683d2e5ac4327a8706ef7a59500d7af2d880c1a816ecfef997ae1",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/run_metadata.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/plan.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/approvals.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/events_line.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/evidence_line.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/replay.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/hashes.schema.json",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 44,
+      "utf8_bytes": 44,
+      "derived_sha256": "ed956a7c8ff943fcc141205b974ff78e51ea5a26729064945dc7c2622848b3ac",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/zip-placeholder-defect/README_RUN_ARTIFACT_SCHEMAS.md",
+      "source_message_id": "09db4e64-00e0-444f-b2fe-9a541bee61c9",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "zip-placeholder-literal",
+      "characters": 26,
+      "utf8_bytes": 26,
+      "derived_sha256": "4d52c21e4f7a0edf0066a8adb6728915f6aab96a7e68f36f7851cfc5871605af",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/source-literals/logger_replacement.py",
+      "source_message_id": "5ca5c6d1-2d1b-48a4-aa33-721bbe75b2a3",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 3486,
+      "utf8_bytes": 3486,
+      "derived_sha256": "c593c15d35f438ccf2b4276b102eaa30f03fe125a1804f08635f0fdf658e2f88",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/source-literals/transcript_replacement.py",
+      "source_message_id": "5ca5c6d1-2d1b-48a4-aa33-721bbe75b2a3",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 4994,
+      "utf8_bytes": 4996,
+      "derived_sha256": "a8ac4702af04ae1bf9239ede38a72f2f83dc207d6e16738decd0d952433cc2e9",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/source-literals/agent_replacement.py",
+      "source_message_id": "eb5e0ebb-b1ca-408f-a2f6-f40a783794bb",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 14168,
+      "utf8_bytes": 14188,
+      "derived_sha256": "81a8b5193730f09a0e0fa9100642d951d9205a8765459569df5f35be299c2c35",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/reset-transcript-v2-attempt/transcript_replacement_v2.py",
+      "source_message_id": "c1305517-1aac-40a3-b8f5-d035b7c110e8",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 5327,
+      "utf8_bytes": 5329,
+      "derived_sha256": "244c377678349361956915ed32db696109d053c7b54598a4a5f7d792c161e992",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/transcript-v2-success/transcript_replacement_v2.py",
+      "source_message_id": "ab3ddfc1-ffe9-4905-aa7e-88f66422d632",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 5177,
+      "utf8_bytes": 5179,
+      "derived_sha256": "40815785b06aba90354584b78d84035bfc286c8e7d0806368841a751b52e2dc3",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/source-literals/safety_replacement.py",
+      "source_message_id": "bf5df782-f7c5-44e5-bc7f-726aff60b9e2",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 1127,
+      "utf8_bytes": 1127,
+      "derived_sha256": "94a845eab8cdda19617754e91f207527f19890d40b98af748e8cd6e2cbb6b148",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/generated/source-literals/patch_fixes_planned_argvs.py",
+      "source_message_id": "09fe3688-2c20-423c-937d-60da1a6d62c1",
+      "classification": "statically reconstructed from literal generator values; historical output bytes derived by known formatting, actual original download binary not independently verified",
+      "kind": "source-literal",
+      "characters": 2034,
+      "utf8_bytes": 2034,
+      "derived_sha256": "272aeb74524500067b283acc2bef313e291e42a38421d316fa68bf6b9fab904f",
+      "source_exact": false,
+      "derivation": "AST literal extraction and json.dumps/textwrap.dedent only; historical code not executed"
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/alternate/58c7307c-f44c-4cf1-9782-a08d2d3041b3.txt",
+      "source_message_id": "58c7307c-f44c-4cf1-9782-a08d2d3041b3",
+      "classification": "visible alternate branch payload",
+      "kind": "raw_alternate",
+      "characters": 2580,
+      "utf8_bytes": 2586,
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/alternate/9a8268f4-40ec-43ca-a977-a4806568ca81.txt",
+      "source_message_id": "9a8268f4-40ec-43ca-a977-a4806568ca81",
+      "classification": "visible alternate branch payload",
+      "kind": "raw_alternate",
+      "characters": 1864,
+      "utf8_bytes": 1882,
+      "source_exact": true
+    },
+    {
+      "path": "reconciliation/03b-execution-engine-remote-ops/artifacts/alternate/bb6eacde-d77d-468b-beaa-7b9f926b2c8b.txt",
+      "source_message_id": "bb6eacde-d77d-468b-beaa-7b9f926b2c8b",
+      "classification": "visible alternate branch payload",
+      "kind": "raw_alternate",
+      "characters": 3908,
+      "utf8_bytes": 3976,
+      "source_exact": true
+    }
+  ]
+}

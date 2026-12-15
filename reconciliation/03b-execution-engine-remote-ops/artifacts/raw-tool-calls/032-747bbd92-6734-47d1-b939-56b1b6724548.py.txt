@@ -1,0 +1,2 @@
+plan_block = src[start:end]
+print(plan_block)

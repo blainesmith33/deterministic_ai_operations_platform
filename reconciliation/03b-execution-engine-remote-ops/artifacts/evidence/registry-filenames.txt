@@ -1,0 +1,4 @@
+(1)(deck@steamdeck ai-agent)$ ls -la capabilities/capability_registry*.json
+-rw-r--r-- 1 deck deck  7292 Jan 20 11:25 capabilities/capability_registry.schema.v2.json
+-rw-r--r-- 1 deck deck 12581 Jan 20 11:25 capabilities/capability_registry.v2.json
+(deck@steamdeck ai-agent)$ 

@@ -1,0 +1,1 @@
+I actually think I know what this is, I ended up moving my entire folder off of my steam deck, re-imaged my steam deck, and moved the folder back to the steam deck. so I may need to fix the local ai.

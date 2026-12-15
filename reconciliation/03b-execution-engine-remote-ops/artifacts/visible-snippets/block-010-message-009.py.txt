@@ -1,0 +1,19 @@
+from execution.remote_session import RemoteTrustContext, RemoteSession
+
+ctx = RemoteTrustContext(
+    target_host=host,
+    target_port=22,
+    target_user=user,
+    target_hostkey_sha256=TARGET_HOSTKEY_SHA256,
+    ssh_flags_profile="hardened-v1",
+    connect_timeout=10,
+    policy_hash=policy.hash,
+    target_label=target_label
+)
+
+session = RemoteSession(ctx).open()
+
+result = session.run(
+    ["upower", "-d"],
+    step_context=collector_step_spec
+)

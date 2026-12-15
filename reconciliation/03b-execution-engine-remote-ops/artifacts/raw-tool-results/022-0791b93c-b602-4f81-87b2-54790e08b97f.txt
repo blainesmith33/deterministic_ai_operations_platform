@@ -1,0 +1,53 @@
+      cap_wants_sudo = cap_decision == ApprovalDecision.RUN_WITH_SUDO
+
+        if cap_wants_sudo and not allow_sudo:
+            transcript.write("status: blocked (sudo not allowed)")
+            logger.emit("error", {"capability": cap_name, "message": "sudo requested but policy disallows allow_sudo"})
+            continue
+
+        planned_argvs = [((["sudo"] + argv) if cap_wants_sudo else argv) for _, argv in normalized]
+        cap_record = build_approval_record(
+            scope="capability",
+            capability=cap_name,
+            decision=cap_decision,
+            target=target,
+            sudo=cap_wants_sudo,
+            planned_argvs=planned_argvs,
+        )
+        transcript.render_event({"event": "approval_record", "record": cap_record.to_dict()})
+        logger.emit("approval_record", cap_record.to_dict())
+
+        if not step_approval:
+            for label, argv, needs_sudo in normalized:
+                if label:
+                    print(f"\n>>> {label}")
+                    transcript.write(f"step: {label}")
+
+                use_sudo = cap_wants_sudo or needs_sudo
+                final_argv = (["sudo"] + argv) if use_sudo else argv
+                printable = (f"[{target}] " if target else "") + " ".join(final_argv)
+
+                allowed, reason = _policy_allows(final_argv, cap_wants_sudo, target)
+                if not allowed:
+                    print(f">>> {printable}")
+                    logger.emit("error", {"command": printable, "message": f"POLICY BLOCK: {reason}"})
+                    transcript.render_event({"event": "blocked", "command": printable, "reason": reason})
+                    raise RuntimeError(f"Execution blocked by policy: {reason}")
+
+                h = command_hash(target=target, argv=final_argv, sudo=cap_wants_sudo)
+                exec_argv = _ssh_argv(target, final_argv) if target else final_argv
+
+                print(f">>> {printable}")
+
+                if dry_run:
+                    result = "dry-run"
+                else:
+                    subprocess.run(exec_argv, check=True)
+                    result = "success"
+
+                logger.emit("command", {"command": printable, "hash": h, "sudo": cap_wants_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+                transcript.render_event({"event": "command", "command": printable, "hash": h, "sudo": cap_wants_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+
+            continue
+
+        for

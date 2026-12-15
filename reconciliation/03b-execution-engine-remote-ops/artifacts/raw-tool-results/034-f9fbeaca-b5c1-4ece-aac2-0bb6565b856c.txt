@@ -1,0 +1,5 @@
+ey fingerprint "
+            "(format like 'SHA256:...')."
+        )
+
+    known_hosts = _get_known_hosts_

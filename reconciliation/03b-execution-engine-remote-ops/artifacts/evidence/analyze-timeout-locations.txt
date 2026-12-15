@@ -1,0 +1,7 @@
+(deck@steamdeck ai-agent)$ rg -n "chat/completions|urlopen|timeout_s|LLM ERROR" analyze.py
+104:def _post_json(url: str, payload: dict[str, Any], timeout_s: int = 60) -> dict[str, Any]:
+113:        with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+196:            f"{LLAMA_SERVER_URL}/v1/chat/completions",
+206:            timeout_s=90,
+266:        print(f"\nLLM ERROR (raw): {e}\n")
+(deck@steamdeck ai-agent)$ 

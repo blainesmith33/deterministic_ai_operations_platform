@@ -1,0 +1,4 @@
+import re, textwrap
+for name in ["build_approval_record","prompt_step_approval","ApprovalDecision","RunLogger","ExecutionTranscript"]:
+    m=re.search(rf"def {name}|class {name}", text)
+    print(name, m.start() if m else None)

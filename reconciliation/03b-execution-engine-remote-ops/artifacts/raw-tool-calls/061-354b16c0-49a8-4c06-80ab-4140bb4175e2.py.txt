@@ -1,0 +1,18 @@
+block = [
+f"{indent}planned_argvs = []",
+f"{indent}for item in normalized:",
+f"{indent}    # normalized may be (step, argv) OR (step, label, argv) OR more fields.",
+f"{indent}    # In all supported tuple/list forms, argv is the *last* element.",
+f"{indent}    if isinstance(item, dict):",
+f"{indent}        argv = item.get('argv')",
+f"{indent}    else:",
+f"{indent}        argv = item[-1]",
+f"{indent}    if not isinstance(argv, list):",
+f"{indent}        raise TypeError(f\"normalized item does not contain argv list: {{item!r}}\")",
+f"{indent}    planned_argvs.append((['sudo'] + argv) if cap_wants_sudo else argv)",
+]
+new_lines=lines.copy()
+new_lines[idx:idx+1]=block
+new_txt="\n".join(new_lines)+ "\n"
+Path("/mnt/data/fixes_replacement_v3.py").write_text(new_txt, encoding="utf-8")
+Path("/mnt/data/fixes_replacement_v3.py").stat().st_size

@@ -1,0 +1,44 @@
+from pathlib import Path
+import re, textwrap
+
+src = Path("/mnt/data/fixes_replacement.py").read_text(encoding="utf-8")
+
+# Patch capability hash if not already
+src = src.replace('"step_hash": command_hash(planned_argvs),',
+                  '"step_hash": hashlib.sha256(json.dumps(planned_argvs, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest(),')
+
+start = src.find("    # plan.json (authorized execution plan)")
+end = src.find("    # finalize hashes", start)
+assert start!=-1 and end!=-1
+
+new_plan_block = textwrap.dedent("""\
+    # plan.json (authorized execution plan)
+    if target:
+        target_obj = {
+            "type": "SSH",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+            "host": target,
+            "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown"),
+            "port": int(os.environ.get("TARGET_PORT", "22")),
+            "hostkey_sha256": os.environ.get("TARGET_HOSTKEY_SHA256", "").strip() or "SHA256:UNKNOWN",
+        }
+    else:
+        target_obj = {
+            "type": "LOCAL",
+            "label": os.environ.get("TARGET_LABEL", "").strip() or socket.gethostname(),
+        }
+
+    artifact.write_json("plan.json", {
+        "schema_version": "1.0",
+        "plan_id": run_id,
+        "created_utc": plan_created_utc,
+        "target": target_obj,
+        "steps": plan_steps,
+    })
+
+""")
+
+src = src[:start] + new_plan_block + src[end:]
+
+Path("/mnt/data/fixes_replacement.py").write_text(src, encoding="utf-8")
+len(src)

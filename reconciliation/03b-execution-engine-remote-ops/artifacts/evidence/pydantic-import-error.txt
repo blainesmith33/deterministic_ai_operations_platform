@@ -1,0 +1,12 @@
+(126)(deck@steamdeck ai-agent)$ python agent.py
+Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/agent.py", line 18, in <module>
+    from fixes import run_fix
+  File "/home/deck/ai-computer-diagnostician/ai-agent/fixes.py", line 37, in <module>
+    from execution.run_artifact import RunArtifact, RunArtifactError
+  File "/home/deck/ai-computer-diagnostician/ai-agent/execution/run_artifact.py", line 10, in <module>
+    from .schemas import ExecutionEvent
+  File "/home/deck/ai-computer-diagnostician/ai-agent/execution/schemas.py", line 6, in <module>
+    from pydantic import BaseModel, Field, ConfigDict, conint, constr
+ModuleNotFoundError: No module named 'pydantic'
+(1)(deck@steamdeck ai-agent)$ 

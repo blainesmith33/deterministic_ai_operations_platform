@@ -1,0 +1,12 @@
+# Recreate and provide a zip of the schema pack for easy download
+
+import zipfile, pathlib, json, textwrap
+
+base = pathlib.Path("/mnt/data/run_artifact_schemas")
+zip_path = pathlib.Path("/mnt/data/run_artifact_schemas_v1.zip")
+
+with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+    for p in base.rglob("*"):
+        z.write(p, arcname=p.relative_to(base))
+
+zip_path

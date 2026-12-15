@@ -1,0 +1,1 @@
+'registry_strict_argv.py'

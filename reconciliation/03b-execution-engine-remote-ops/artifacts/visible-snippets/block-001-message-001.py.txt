@@ -1,0 +1,8 @@
+class RemoteSession:
+    target_id
+    hostkey_fp
+    transport
+    policy
+    privilege_context
+    approval_context
+    audit_context

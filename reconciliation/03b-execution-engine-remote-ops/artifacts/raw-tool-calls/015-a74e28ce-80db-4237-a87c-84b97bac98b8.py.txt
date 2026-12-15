@@ -1,0 +1,279 @@
+from pathlib import Path
+import textwrap
+
+logger_code = textwrap.dedent(r"""
+    # execution/logger.py
+    from __future__ import annotations
+
+    import json
+    import os
+    import re
+    import secrets
+    from datetime import datetime, timezone
+    from pathlib import Path
+    from typing import Any, Dict, Optional
+
+
+    RUNS_DIR = Path("data/runs")
+
+    _ENV_RUN_ID = "AIAGENT_RUN_ID"
+    _ENV_RUN_DIR = "AIAGENT_RUN_DIR"
+
+
+    def _utc_stamp() -> str:
+        return datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
+
+
+    def _sanitize_label(s: str) -> str:
+        s = (s or "").strip().lower()
+        s = re.sub(r"[^a-z0-9]+", "-", s)
+        s = re.sub(r"-{2,}", "-", s).strip("-")
+        return s or "target"
+
+
+    def _guess_target_label() -> str:
+        # Prefer explicit label, then TARGET host/ip, else local hostname
+        return (
+            os.environ.get("TARGET_LABEL")
+            or os.environ.get("TARGET")
+            or os.uname().nodename
+        )
+
+
+    def _ensure_run_identity() -> tuple[str, Path]:
+        """
+        Ensure a stable run_id + run_dir for this process.
+        Uses env vars so ExecutionTranscript and others can join the same run.
+        """
+        run_id = os.environ.get(_ENV_RUN_ID)
+        run_dir = os.environ.get(_ENV_RUN_DIR)
+
+        if run_id and run_dir:
+            return run_id, Path(run_dir)
+
+        ts = _utc_stamp()
+        target = _sanitize_label(_guess_target_label())
+        short = secrets.token_hex(4)  # 8 chars
+        run_id = f"{ts}-{target}-{short}"
+
+        RUNS_DIR.mkdir(parents=True, exist_ok=True)
+        rd = RUNS_DIR / run_id
+        rd.mkdir(parents=True, exist_ok=True)
+
+        os.environ[_ENV_RUN_ID] = run_id
+        os.environ[_ENV_RUN_DIR] = str(rd)
+        return run_id, rd
+
+
+    class RunLogger:
+        """
+        Schema-aware JSONL event logger.
+
+        Writes:
+          data/runs/<RUN_ID>/events.jsonl
+
+        Contract:
+          - one JSON object per line
+          - UTC timestamps
+          - stable run_id shared via env vars
+        """
+
+        def __init__(self, *, schemas_dir: Optional[Path] = None) -> None:
+            self.run_id, self.run_dir = _ensure_run_identity()
+            self.path = self.run_dir / "events.jsonl"
+            self._schemas_dir = schemas_dir
+
+            # Lazy-load validator (fail-closed if schemas exist and jsonschema installed)
+            self._event_validator = None
+            if self._schemas_dir is None:
+                self._schemas_dir = (Path(__file__).resolve().parent.parent / "schemas" / "run_artifacts").resolve()
+
+            # Only enforce if schema file exists (recommended path)
+            schema_path = self._schemas_dir / "events_line.schema.json"
+            if schema_path.exists():
+                try:
+                    import jsonschema
+                    schema = json.loads(schema_path.read_text(encoding="utf-8"))
+                    self._event_validator = jsonschema.Draft202012Validator(schema)
+                except Exception as e:
+                    raise RuntimeError(f"Failed to initialize events schema validator: {e}")
+
+            # Emit run start event
+            self.emit("RUN_START", {"run_id": self.run_id})
+
+        def emit(self, event_type: str, payload: Dict[str, Any]) -> None:
+            # Minimal canonical event envelope
+            record: Dict[str, Any] = {
+                "ts_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "event": event_type,
+                "run_id": self.run_id,
+            }
+            if payload:
+                # avoid clobbering reserved keys
+                for k, v in payload.items():
+                    if k in ("ts_utc", "event", "run_id"):
+                        record[f"data_{k}"] = v
+                    else:
+                        record[k] = v
+
+            if self._event_validator is not None:
+                errors = sorted(self._event_validator.iter_errors(record), key=lambda e: list(e.path))
+                if errors:
+                    # fail closed; show first error
+                    e = errors[0]
+                    loc = "$" + ("." + ".".join(str(p) for p in e.path) if e.path else "")
+                    raise RuntimeError(f"Event schema validation failed at {loc}: {e.message} (event={event_type})")
+
+            with self.path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(record, separators=(",", ":"), ensure_ascii=False))
+                f.write("\n")
+
+        def close(self) -> None:
+            self.emit("RUN_END", {"run_id": self.run_id})
+""").lstrip()
+
+transcript_code = textwrap.dedent(r"""
+    # execution/transcript.py
+    from __future__ import annotations
+
+    from datetime import datetime, timezone
+    from pathlib import Path
+    import os
+    import socket
+    from typing import Any, Dict
+
+
+    _ENV_RUN_ID = "AIAGENT_RUN_ID"
+    _ENV_RUN_DIR = "AIAGENT_RUN_DIR"
+
+
+    class ExecutionTranscript:
+        """
+        Human-readable transcript writer.
+
+        Writes:
+          data/runs/<RUN_ID>/transcript.log
+
+        It uses env vars set by RunLogger (or sets its own if none exist).
+        """
+
+        def __init__(self, base_dir: Path | str = "data/runs"):
+            run_dir = os.environ.get(_ENV_RUN_DIR)
+            run_id = os.environ.get(_ENV_RUN_ID)
+
+            if run_dir and run_id:
+                self.run_id = run_id
+                self.path = Path(run_dir) / "transcript.log"
+            else:
+                # Fallback: create a timestamped legacy-ish folder
+                timestamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
+                hostname = socket.gethostname()
+                self.run_id = f"{timestamp}-{hostname}"
+                self.path = Path(base_dir) / self.run_id / "transcript.log"
+                self.path.parent.mkdir(parents=True, exist_ok=True)
+                os.environ[_ENV_RUN_ID] = self.run_id
+                os.environ[_ENV_RUN_DIR] = str(self.path.parent)
+
+            self.path.parent.mkdir(parents=True, exist_ok=True)
+            self._write_header()
+
+        def _write(self, line: str) -> None:
+            with self.path.open("a", encoding="utf-8") as f:
+                f.write(line.rstrip("\n") + "\n")
+
+        def _write_header(self) -> None:
+            self._write("=" * 72)
+            self._write("AI Diagnostic & Repair Agent — Execution Transcript")
+            self._write(f"run_id: {self.run_id}")
+            self._write(f"UTC Start Time: {datetime.now(timezone.utc).isoformat().replace('+00:00','Z')}")
+            target = os.environ.get("TARGET") or "local"
+            self._write(f"target: {target}")
+            hostkey = os.environ.get("TARGET_HOSTKEY_SHA256")
+            if hostkey:
+                self._write(f"target_hostkey_sha256: {hostkey}")
+            self._write("=" * 72)
+            self._write("")
+
+        def render_command(
+            self,
+            command: str,
+            *,
+            sudo: bool,
+            dry_run: bool,
+            result: str | None = None,
+        ) -> None:
+            self._write(f"COMMAND: {command}")
+            self._write(f"  sudo: {sudo}")
+            self._write(f"  dry_run: {dry_run}")
+            if result is not None:
+                self._write(f"  result: {result}")
+
+        def _render_approval_record(self, record: Dict[str, Any]) -> None:
+            self._write(f"approval_id: {record.get('approval_id')}")
+            self._write(f"approval_ts_utc: {record.get('ts_utc')}")
+            self._write(f"approval_scope: {record.get('scope')}")
+            self._write(f"approval_target: {record.get('target') or 'local'}")
+            self._write(f"approval_capability: {record.get('capability')}")
+            if record.get("step_index") is not None:
+                self._write(f"approval_step_index: {record.get('step_index')}")
+            if record.get("step_label"):
+                self._write(f"approval_step_label: {record.get('step_label')}")
+            self._write(f"approval_decision: {record.get('decision')}")
+            self._write(f"approval_sudo: {record.get('sudo')}")
+
+            cmds = record.get("commands") or []
+            self._write(f"approval_commands_count: {len(cmds)}")
+            for i, c in enumerate(cmds, start=1):
+                self._write(f"  [{i}] hash: {c.get('hash')}")
+                argv = c.get("argv") or []
+                self._write(f"      argv: {' '.join(argv)}")
+
+        def render_event(self, event: Dict[str, Any]) -> None:
+            etype = event.get("event", "unknown")
+
+            if etype == "capability":
+                name = str(event.get("name", ""))
+                self._write("")
+                self._write(f"[CAPABILITY {name}]")
+                self._write("-" * (12 + len(name)))
+
+            elif etype == "approval":
+                # Backwards-compatible
+                self._write(f"approval: {event.get('decision')}")
+
+            elif etype == "approval_record":
+                self._write("approval_record:")
+                rec = event.get("record") or {}
+                self._render_approval_record(rec)
+
+            elif etype == "step":
+                step = event.get("step")
+                if step is not None:
+                    self._write(f"step: {step}")
+
+            elif etype == "command":
+                command = event.get("command", "")
+                self._write(f"COMMAND: {command}")
+                if event.get("argv"):
+                    self._write(f"  argv: {' '.join(event.get('argv') or [])}")
+                if event.get("hash"):
+                    self._write(f"  hash: {event.get('hash')}")
+                self._write(f"  sudo: {event.get('sudo')}")
+                self._write(f"  dry_run: {event.get('dry_run')}")
+                self._write(f"  result: {event.get('result')}")
+
+            elif etype == "blocked":
+                self._write(f"BLOCKED: {event.get('command')}")
+                self._write(f"  reason: {event.get('reason')}")
+
+            elif etype == "error":
+                self._write(f"ERROR: {event.get('message')}")
+
+            else:
+                self._write(f"EVENT: {etype} {event}")
+""").lstrip()
+
+Path("/mnt/data/logger_runid_dir.py").write_text(logger_code, encoding="utf-8")
+Path("/mnt/data/transcript_runid_dir.py").write_text(transcript_code, encoding="utf-8")
+
+("logger_runid_dir.py", "transcript_runid_dir.py")

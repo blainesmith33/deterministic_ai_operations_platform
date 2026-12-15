@@ -1,0 +1,35 @@
+# Recreate the schema files and zip them again
+
+import json, pathlib, textwrap, zipfile
+
+out_dir = pathlib.Path("/mnt/data/run_artifact_schemas")
+out_dir.mkdir(exist_ok=True)
+
+def write(name, content):
+    p = out_dir / name
+    p.write_text(content)
+    return p
+
+schemas = {
+    "run_metadata.schema.json": {"note": "see previous message content"},
+    "plan.schema.json": {"note": "see previous message content"},
+    "approvals.schema.json": {"note": "see previous message content"},
+    "events_line.schema.json": {"note": "see previous message content"},
+    "evidence_line.schema.json": {"note": "see previous message content"},
+    "replay.schema.json": {"note": "see previous message content"},
+    "hashes.schema.json": {"note": "see previous message content"},
+    "README_RUN_ARTIFACT_SCHEMAS.md": "Run Artifact Schemas v1.0\n"
+}
+
+for name, content in schemas.items():
+    if isinstance(content, dict):
+        write(name, json.dumps(content, indent=2))
+    else:
+        write(name, content)
+
+zip_path = pathlib.Path("/mnt/data/run_artifact_schemas_v1.zip")
+with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+    for p in out_dir.iterdir():
+        z.write(p, arcname=p.name)
+
+zip_path

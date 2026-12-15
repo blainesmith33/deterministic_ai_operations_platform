@@ -1,0 +1,17 @@
+def _normalize_command_item(item: Any) -> tuple[str | None, list[str], bool]:
+    def _clean_label(x: Any) -> str | None:
+        if isinstance(x, str) and x.strip():
+            return x.strip()
+        return None
+
+    if not isinstance(item, dict):
+        raise ValueError(f"Invalid command item type (must be dict with argv): {type(item).__name__}")
+
+    label = _clean_label(item.get("label"))
+    argv = item.get("argv")
+    needs_sudo = bool(item.get("needs_sudo", False))
+
+    if not isinstance(argv, list) or not all(isinstance(s, str) and s.strip() for s in argv):
+        raise ValueError(f"Invalid argv (must be list[str]): {item!r}")
+
+    return label, [s.strip() for s in argv], needs_sudo

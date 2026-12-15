@@ -1,0 +1,22 @@
+get or "local"})
+            transcript.render_event({"event": "command", "command": printable, "hash": h, "sudo": step_use_sudo, "dry_run": dry_run, "result": result, "target": target or "local"})
+
+
+# --- Persist run bundle artifacts (schemas-first, fail-closed) ---
+try:
+    # approvals.json
+    artifact.write_json("approvals.json", {
+        "schema_version": "1.0",
+        "run_id": run_id,
+        "created_utc": _utc_now_z(),
+        "approvals": approvals_out,
+    })
+
+# plan.json (authorized execution plan)
+if target:
+    target_obj = {
+        "type": "SSH",
+        "label": os.environ.get("TARGET_LABEL", "").strip() or target,
+        "host": target,
+        "user": os.environ.get("TARGET_USER", "").strip() or (os.environ.get("USER", "").strip() or "unknown"),
+        "port": int(os

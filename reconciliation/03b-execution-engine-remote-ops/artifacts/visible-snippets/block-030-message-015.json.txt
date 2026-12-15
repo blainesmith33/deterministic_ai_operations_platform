@@ -1,0 +1,22 @@
+    "io_policy": {
+      "type": "object",
+      "required": ["filesystem", "network"],
+      "properties": {
+        "filesystem": {
+          "type": "object",
+          "properties": {
+            "read_allow": { "type": "array", "items": { "type": "string" } },
+            "write_allow": { "type": "array", "items": { "type": "string" } },
+            "deny": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "network": {
+          "type": "object",
+          "properties": {
+            "allow_outbound": { "type": "boolean" },
+            "allow_inbound": { "type": "boolean" }
+          }
+        }
+      },
+      "additionalProperties": false
+    }

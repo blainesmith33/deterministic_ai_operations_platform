@@ -1,0 +1,5 @@
+('/mnt/data/capability_registry.v2.json',
+ '/mnt/data/capability_registry.schema.v2.json',
+ '/mnt/data/migration_notes.json',
+ 5,
+ 1)

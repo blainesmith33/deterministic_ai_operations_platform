@@ -1,0 +1,5 @@
+import re, textwrap
+lines=txt.splitlines()
+for i,l in enumerate(lines):
+    if "planned_argvs" in l:
+        print(i+1,l[:140])

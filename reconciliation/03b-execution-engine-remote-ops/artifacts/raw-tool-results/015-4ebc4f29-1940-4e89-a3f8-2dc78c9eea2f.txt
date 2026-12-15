@@ -1,0 +1,5 @@
+  Cell In[8], line 4
+    logger_code = textwrap.dedent(r"""
+                                  ^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+

@@ -1,0 +1,9 @@
+{
+  "step_hash": "...",
+  "risk": "red",
+  "approvers": ["kimberly"],
+  "method": "typed_phrase",
+  "timestamp": "...",
+  "capability_id": "...",
+  "target_binding": "..."
+}

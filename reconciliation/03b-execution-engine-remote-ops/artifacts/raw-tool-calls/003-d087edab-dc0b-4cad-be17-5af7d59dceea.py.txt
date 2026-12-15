@@ -1,0 +1,67 @@
+from pathlib import Path
+import re
+
+src = Path("/mnt/data/resolver.py").read_text()
+
+# Replace _coerce_commands_from_registry function body entirely
+pattern = re.compile(r"def _coerce_commands_from_registry\(cap: Dict\[str, Any\]\) -> List\[Dict\[str, Any\] \| str\]:.*?return out\n\n", re.S)
+replacement = """def _coerce_commands_from_registry(cap: Dict[str, Any]) -> List[Dict[str, Any]]:
+    \"\"\"
+    STRICT MODE (argv-only):
+    Convert registry 'steps' into the command-item format consumed by fixes.py:
+      - {"label": step_id, "argv": [...], "needs_sudo": bool}
+
+    'cmd' strings are forbidden. Steps missing argv will fail-closed.
+    \"\"\"
+    steps = cap.get("steps")
+    if not isinstance(steps, list) or not steps:
+        raise UnsupportedCapabilityError(f"{cap.get('capability_id')} has no steps")
+
+    out: List[Dict[str, Any]] = []
+    for st in steps:
+        if not isinstance(st, dict):
+            raise UnsupportedCapabilityError(f\"{cap.get('capability_id')} step is not an object\")  # type: ignore
+
+        step_id = st.get(\"step_id\")
+        argv = st.get(\"argv\")
+
+        if not isinstance(step_id, str) or not step_id.strip():
+            raise UnsupportedCapabilityError(f\"{cap.get('capability_id')} step missing step_id\")  # type: ignore
+
+        if \"cmd\" in st:
+            raise UnsupportedCapabilityError(
+                f\"{cap.get('capability_id')} step {step_id} uses forbidden field 'cmd' (strict argv-only mode)\"  # type: ignore
+            )
+
+        if not isinstance(argv, list) or not argv or not all(isinstance(a, str) and a.strip() for a in argv):
+            raise UnsupportedCapabilityError(
+                f\"{cap.get('capability_id')} step {step_id} missing argv[] (strict argv-only mode)\"  # type: ignore
+            )
+
+        out.append({
+            \"label\": step_id.strip(),
+            \"argv\": [a.strip() for a in argv],
+            \"needs_sudo\": bool(st.get(\"needs_sudo\", False)),
+        })
+
+    return out
+
+
+"""
+src2, n = pattern.subn(replacement, src)
+if n != 1:
+    raise RuntimeError(f"Failed to replace _coerce_commands_from_registry (matches={n})")
+
+# Update return type annotations in resolve_capabilities signature and resolved dict typing usage
+src2 = src2.replace(
+    "def resolve_capabilities(capabilities: List[Any]) -> Dict[Any, List[Dict[str, Any] | str]]:",
+    "def resolve_capabilities(capabilities: List[Any]) -> Dict[Any, List[Dict[str, Any]]]:",
+)
+src2 = src2.replace(
+    "resolved: Dict[Any, List[Dict[str, Any] | str]] = {}",
+    "resolved: Dict[Any, List[Dict[str, Any]]] = {}",
+)
+
+out = Path("/mnt/data/resolver_strict_argv.py")
+out.write_text(src2)
+out.name

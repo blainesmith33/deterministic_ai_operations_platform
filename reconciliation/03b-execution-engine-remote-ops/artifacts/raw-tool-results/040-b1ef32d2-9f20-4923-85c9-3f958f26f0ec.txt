@@ -1,0 +1,30 @@
+296:     allow_sudo: bool = False,
+297: ) -> None:
+298:     logger = RunLogger()
+299:     transcript = ExecutionTranscript()
+300: # Run artifact bundle (schemas-first)
+301: run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", "data/runs")) / os.environ.get("AIAGENT_RUN_ID", "run")
+302: run_dir = Path(os.environ.get("AIAGENT_RUN_DIR", str(run_dir)))
+303: artifact = RunArtifact(run_dir)
+304: 
+305: run_id, policy_hash, registry_hash = _load_metadata_hashes(run_dir)
+306: 
+307: approvals_out: list[dict] = []
+308: plan_steps: list[dict] = []
+309: plan_created_utc = _utc_now_z()
+310: 
+311:     resolved = resolve_capabilities(list(capabilities))
+312: 
+313:     mode = "DRY-RUN (no changes will be made)" if dry_run else "LIVE RUN (system may change)"
+314:     target = _get_target()
+315:     target_str = f" (remote: {target})" if target else " (local)"
+316:     step_approval = _step_approval_enabled()
+317: 
+318:     print(f"\n=== MODE: {mode}{target_str} ===\n")
+319:     transcript.write(f"mode: {mode}{target_str}")
+320:     transcript.write(f"step_approval: {'enabled' if step_approval else 'disabled'}")
+321: 
+322:     if target:
+323:         _verify_remote_host_pinned(target, transcript)
+324: 
+325:     for capability, commands in resolved.items():

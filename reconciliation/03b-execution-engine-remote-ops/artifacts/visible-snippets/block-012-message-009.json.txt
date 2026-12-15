@@ -1,0 +1,11 @@
+{
+  "session_id": "7c0f...",
+  "target_label": "steamdeck",
+  "target_user": "deck",
+  "target_host": "192.168.1.42",
+  "target_hostkey_sha256": "AAAAB3...",
+  "verified_hostkey_sha256": "AAAAB3...",
+  "policy_hash": "9f3a...",
+  "transport": "ssh",
+  "pin_verified": true
+}

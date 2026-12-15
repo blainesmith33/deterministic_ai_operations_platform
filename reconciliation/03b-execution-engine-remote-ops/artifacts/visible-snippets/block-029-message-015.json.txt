@@ -1,0 +1,20 @@
+    "sudo_policy": {
+      "type": "object",
+      "required": ["mode"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "none",
+            "sudo_nopass",
+            "sudo_with_approval",
+            "sudo_multi_approval"
+          ]
+        },
+        "allowed_commands": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },

@@ -1,0 +1,51 @@
+return os.environ.get("STEP_APPROVAL", "0").strip() == "1"
+
+
+def run_fixes(
+    capabilities: Iterable[Any],
+    *,
+    dry_run: bool = True,
+    allow_sudo: bool = False,
+) -> None:
+    logger = RunLogger()
+    transcript = ExecutionTranscript()
+
+    resolved = resolve_capabilities(list(capabilities))
+
+    mode = "DRY-RUN (no changes will be made)" if dry_run else "LIVE RUN (system may change)"
+    target = _get_target()
+    target_str = f" (remote: {target})" if target else " (local)"
+    step_approval = _step_approval_enabled()
+
+    print(f"\n=== MODE: {mode}{target_str} ===\n")
+    transcript.write(f"mode: {mode}{target_str}")
+    transcript.write(f"step_approval: {'enabled' if step_approval else 'disabled'}")
+
+    if target:
+        _verify_remote_host_pinned(target, transcript)
+
+    for capability, commands in resolved.items():
+        cap_name = getattr(capability, "value", None) or str(capability)
+
+        logger.emit("capability", {"name": cap_name})
+        transcript.render_event({"event": "capability", "name": cap_name})
+
+        normalized: list[tuple[str | None, list[str], bool]] = []
+        raw_commands: list[list[str]] = []
+        for item in commands:
+            label, argv, needs_sudo = _normalize_command_item(item)
+            normalized.append((label, argv, needs_sudo))
+            raw_commands.append(argv)
+
+        safety_check(raw_commands, allow_sudo=allow_sudo)
+
+        cap_decision = prompt_approval(f"Execute commands for capability '{cap_name}'?")
+
+        logger.emit("approval", {"capability": cap_name, "decision": cap_decision.name})
+        transcript.render_event({"event": "approval", "decision": cap_decision.name})
+
+        if cap_decision == ApprovalDecision.SKIP:
+            transcript.write("status: skipped")
+            continue
+
+  

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "evidence_id": "ev:hw:battery:wear:design_vs_full@host:ABCD1234",
+  "kind": "battery.wear",
+  "source": {
+    "tool": "upower",
+    "tool_version": "0.99.20",
+    "adapter": "linux.upower",
+    "command": "upower -d",
+    "exit_code": 0
+  },
+  "subject": {
+    "scope": "host",
+    "host_fingerprint": "host:ABCD1234",
+    "device_path": "/org/freedesktop/UPower/devices/battery_BAT0",
+    "hardware_id": "BAT0"
+  },
+  "time": {
+    "observed_at": "2026-01-18T20:15:22Z",
+    "collected_at": "2026-01-18T20:15:24Z"
+  },
+  "raw": {
+    "artifact_ref": "artifact://runs/20260118-201522/collect/upower.txt",
+    "excerpt": { "start_line": 120, "end_line": 168 },
+    "excerpt_sha256": "d7e3...9a2c",
+    "full_sha256": "a14b...33f0"
+  },
+  "parsed": {
+    "energy_full_design_wh": 58.0,
+    "energy_full_wh": 41.2,
+    "wear_fraction": 0.289655,
+    "wear_percent": 28.9655
+  },
+  "quality": {
+    "confidence": 0.98,
+    "confidence_basis": ["tool_trusted", "fields_complete", "range_valid"],
+    "severity": "info"
+  },
+  "tags": ["battery", "wear", "upower"],
+  "links": {
+    "related_evidence": ["ev:hw:battery:cycle_count@host:ABCD1234"]
+  }
+}

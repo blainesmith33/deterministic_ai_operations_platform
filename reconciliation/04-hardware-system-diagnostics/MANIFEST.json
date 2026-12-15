@@ -1,0 +1,230 @@
+{
+  "conversation": "4. Hardware & System Diagnostics",
+  "conversation_id": "696d4160-c1f0-832a-ae98-2ed44eff52b8",
+  "source_markdown": "exported chats/4. Hardware & System Diagnostics_696d4160-c1f0-832a-ae98-2ed44eff52b8.md",
+  "source_markdown_blob": "a317368b0cb9172da7b95b1283f334cc5bb1d75e",
+  "source_raw_json": "exported chats/4. Hardware & System Diagnostics_696d4160-c1f0-832a-ae98-2ed44eff52b8.raw.json",
+  "source_raw_blob": "4fdc555982f47c0199d87fddd9d83b303bb23f97",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "All seven active visible messages matched the paired raw graph. This conversation contains proposed evidence and platform contracts with illustrative JSON samples, not collected hardware measurements or delivered adapter code. The complete Evidence Model & Normalization Spec and platform design are preserved in the historical messages.",
+  "graph": {
+    "nodes": 12,
+    "active": 10,
+    "visible": 7,
+    "matched": 7,
+    "raw_only": 0,
+    "alternate_visible": 2
+  },
+  "payload_count": 19,
+  "entries": [
+    {
+      "path": "messages/000-user.md",
+      "kind": "historical-message",
+      "source_message_id": "583a384a-c45d-4ba4-8a8c-1b585a657ba4",
+      "source_markdown_lines": [
+        12,
+        32
+      ],
+      "role": "user",
+      "characters": 278
+    },
+    {
+      "path": "messages/001-user.md",
+      "kind": "historical-message",
+      "source_message_id": "407f6010-371d-4596-9d60-3ea012318626",
+      "source_markdown_lines": [
+        36,
+        70
+      ],
+      "role": "user",
+      "characters": 628
+    },
+    {
+      "path": "messages/002-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_markdown_lines": [
+        74,
+        233
+      ],
+      "role": "assistant",
+      "characters": 3289
+    },
+    {
+      "path": "messages/003-user.md",
+      "kind": "historical-message",
+      "source_message_id": "811e845e-0173-4adb-808f-4b66df922279",
+      "source_markdown_lines": [
+        237,
+        250
+      ],
+      "role": "user",
+      "characters": 538
+    },
+    {
+      "path": "messages/004-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "dc3266eb-35ed-406e-a1e6-c875bc1bf7c7",
+      "source_markdown_lines": [
+        254,
+        493
+      ],
+      "role": "assistant",
+      "characters": 8188
+    },
+    {
+      "path": "messages/005-user.md",
+      "kind": "historical-message",
+      "source_message_id": "eefb215c-84a7-46d2-bda7-a24ca5f52d1b",
+      "source_markdown_lines": [
+        497,
+        524
+      ],
+      "role": "user",
+      "characters": 620
+    },
+    {
+      "path": "messages/006-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "ea251b6a-8374-45bb-a421-ce45135d9632",
+      "source_markdown_lines": [
+        528,
+        690
+      ],
+      "role": "assistant",
+      "characters": 4762
+    },
+    {
+      "path": "blocks/002-000.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        37,
+        47
+      ],
+      "language": "json",
+      "characters": 227
+    },
+    {
+      "path": "blocks/002-001.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        51,
+        61
+      ],
+      "language": "json",
+      "characters": 184
+    },
+    {
+      "path": "blocks/002-002.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        63,
+        71
+      ],
+      "language": "json",
+      "characters": 157
+    },
+    {
+      "path": "blocks/002-003.txt",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        79,
+        81
+      ],
+      "language": "",
+      "characters": 39
+    },
+    {
+      "path": "blocks/002-004.txt",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        104,
+        106
+      ],
+      "language": "",
+      "characters": 22
+    },
+    {
+      "path": "blocks/002-005.txt",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "4ad49bfc-7821-466d-a22d-ce1784b06166",
+      "source_message_relative_lines": [
+        120,
+        127
+      ],
+      "language": "",
+      "characters": 155
+    },
+    {
+      "path": "blocks/004-006.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "dc3266eb-35ed-406e-a1e6-c875bc1bf7c7",
+      "source_message_relative_lines": [
+        10,
+        54
+      ],
+      "language": "json",
+      "characters": 1177
+    },
+    {
+      "path": "blocks/004-007.txt",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "dc3266eb-35ed-406e-a1e6-c875bc1bf7c7",
+      "source_message_relative_lines": [
+        166,
+        168
+      ],
+      "language": "",
+      "characters": 52
+    },
+    {
+      "path": "blocks/006-008.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ea251b6a-8374-45bb-a421-ce45135d9632",
+      "source_message_relative_lines": [
+        34,
+        41
+      ],
+      "language": "json",
+      "characters": 165
+    },
+    {
+      "path": "blocks/006-009.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ea251b6a-8374-45bb-a421-ce45135d9632",
+      "source_message_relative_lines": [
+        44,
+        51
+      ],
+      "language": "json",
+      "characters": 171
+    },
+    {
+      "path": "blocks/006-010.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ea251b6a-8374-45bb-a421-ce45135d9632",
+      "source_message_relative_lines": [
+        54,
+        61
+      ],
+      "language": "json",
+      "characters": 172
+    },
+    {
+      "path": "blocks/006-011.json",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ea251b6a-8374-45bb-a421-ce45135d9632",
+      "source_message_relative_lines": [
+        115,
+        125
+      ],
+      "language": "json",
+      "characters": 187
+    }
+  ]
+}

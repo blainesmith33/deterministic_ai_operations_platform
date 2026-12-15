@@ -1,0 +1,7 @@
+{
+  "evidence_id": "THERMAL_THROTTLE_03",
+  "source": "kernel",
+  "signal": "THERMAL_ZONE",
+  "event": "CPU throttled at 95C for 42s",
+  "confidence": 0.97
+}

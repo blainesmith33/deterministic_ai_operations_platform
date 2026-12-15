@@ -1,0 +1,9 @@
+{
+  "platform_class": "mobile",
+  "policy": {
+    "allow_destructive": false,
+    "allow_firmware_ops": false,
+    "allow_privilege_escalation": false,
+    "max_command_risk": "low"
+  }
+}

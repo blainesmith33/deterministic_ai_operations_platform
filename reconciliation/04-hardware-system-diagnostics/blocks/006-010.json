@@ -1,0 +1,6 @@
+{
+  "capability_id": "cap:battery.status",
+  "resolver": "android.hal",
+  "requires_admin": false,
+  "collects_evidence_kinds": ["battery.status", "battery.charge_curve"]
+}

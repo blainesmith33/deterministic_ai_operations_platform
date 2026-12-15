@@ -1,0 +1,6 @@
+{
+  "capability_id": "cap:battery.status",
+  "resolver": "windows.wmi",
+  "requires_admin": false,
+  "collects_evidence_kinds": ["battery.status", "battery.cycle_count"]
+}

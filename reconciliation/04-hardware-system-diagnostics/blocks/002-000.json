@@ -1,0 +1,9 @@
+{
+  "evidence_id": "BATTERY_WEAR_01",
+  "source": "upower",
+  "metric": "energy-full-design vs energy-full",
+  "value": "41.2 Wh vs 58.0 Wh",
+  "derived_wear": 28.9,
+  "confidence": 0.98,
+  "timestamp": "2026-01-18T19:44:12Z"
+}

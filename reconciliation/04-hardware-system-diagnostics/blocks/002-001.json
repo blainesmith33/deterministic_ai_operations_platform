@@ -1,0 +1,9 @@
+{
+  "evidence_id": "SMART_REALLOC_07",
+  "source": "smartctl",
+  "attribute": "Reallocated_Sector_Ct",
+  "raw": 312,
+  "threshold": 36,
+  "trend": "increasing",
+  "confidence": 0.995
+}

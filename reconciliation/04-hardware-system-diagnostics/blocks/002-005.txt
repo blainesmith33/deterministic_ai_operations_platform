@@ -1,0 +1,6 @@
+Proposed Fix: Replace Battery
+Based On:
+  - BATTERY_WEAR_01 (28.9% wear)
+  - DISCHARGE_DROP_02 (voltage collapse under 20W load)
+Confidence: 0.97
+Risk: Low

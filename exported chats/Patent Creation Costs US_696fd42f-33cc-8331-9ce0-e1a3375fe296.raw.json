@@ -1,0 +1,2889 @@
+{
+  "async_status": null,
+  "atlas_mode_enabled": null,
+  "blocked_urls": [],
+  "context_scopes": null,
+  "context_truncation_continuation": null,
+  "conversation_id": "696fd42f-33cc-8331-9ce0-e1a3375fe296",
+  "conversation_origin": null,
+  "conversation_template_id": "g-p-6974dd882fbc81919b678a65deaf0ca0",
+  "create_time": 1768936512.774626,
+  "current_node": "4f1fb309-bfe6-4003-aa5a-cc991b713bc7",
+  "default_model_slug": "gpt-5-2",
+  "disabled_tool_ids": [],
+  "gizmo_id": "g-p-6974dd882fbc81919b678a65deaf0ca0",
+  "gizmo_type": "snorlax",
+  "is_archived": false,
+  "is_do_not_remember": false,
+  "is_read_only": null,
+  "is_starred": null,
+  "is_study_mode": false,
+  "is_temporary_chat": false,
+  "mapping": {
+    "0065343d-0097-4e1c-9ada-f1e6fe5174b7": {
+      "children": [
+        "3e1ae487-01ba-473d-a84a-7ad072bec861",
+        "a4bc9682-47e7-42f9-9a4e-b52f52fee726"
+      ],
+      "id": "0065343d-0097-4e1c-9ada-f1e6fe5174b7",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Here’s a clear summary of **how much it costs (in the United States) to create something and get a patent** — from basic government fees up through typical attorney and total costs:\n\n---\n\n## 🧾 **1) Government (USPTO) Fees – What the Patent Office Charges**\n\nThe U.S. Patent and Trademark Office (USPTO) charges fees for filing and processing your patent application. These vary based on your **entity size**:  \n- **Micro entity** (very small inventors) – lowest fees  \n- **Small entity** (individual or small business) – mid-level  \n- **Large entity** (big companies) – highest fees citeturn0search9\n\n**Typical USPTO fees (2025–2026):**\n- **Provisional application filing fee** (establishes “patent pending”): ~$65–$325 citeturn0search9  \n- **Non-provisional (utility) patent filing fee:** ~$400–$2,000 citeturn0search9  \n- **Patent issue fee** (once approved): ~$240–$1,200 citeturn0search23  \n- **Maintenance fees** (to keep a granted patent active): hundreds to thousands later on (due at 3.5, 7.5, and 11.5 years) citeturn0search23  \n\n💡 So *government fees alone* (from filing to issue) can be roughly **$780–$3,000+** depending on entity status and patent type. citeturn0search12\n\n---\n\n## ⚖️ **2) Attorney & Professional Fees — The Big Part of the Cost**\n\nUnless you prepare and file everything yourself (which is possible but risky), most inventors hire a **patent attorney or agent**. That’s where most of the cost comes from:\n\n### **Provisional patent application (optional first step):**\n- **Attorney prep + filing:** ~$2,000–$6,000+ citeturn0search1\n\n### **Non-provisional (full utility) application:**\n- **Attorney prep + filing:** ~$7,000–$20,000+ (or higher for complex inventions) citeturn0search16turn0search25\n\n### **Other professional costs:**\n- **Patent drawings (professional):** ~$100–$500 per sheet citeturn0search19\n- **Patent search (optional but useful):** ~$1,000–$3,000 citeturn0search5\n\n---\n\n## 💵 **3) Total Estimated Costs**\n\nHere’s how total costs usually stack up, based on how you proceed:\n\n### ✅ **Do-it-yourself (USPTO fees only):**\n- **Estimated:** ~$780–$1,200+  \n- Includes provisional then non-provisional filing plus issue fees.  \n- Does **not include attorney help** or professional drawings. citeturn0search12\n\n### 📈 **Typical small inventor using an attorney:**\n- **Estimated:** ~$10,000–$30,000+ total  \n- Covers attorney prep for application, USPTO fees, drawings, and responses to USPTO actions. citeturn0search6turn0search21\n\n### 💡 **Comprehensive view (including prosecution & issue):**\n- Most utility patents (full functional inventions) run anywhere from **$9,000 to $25,000+** Total Cost to Get Issued. citeturn0search21\n\n👩‍🔬 Simple inventions or design patents (appearance rather than function) often cost **much less** — around **$2,000–$4,000** total. citeturn0search18\n\n---\n\n## 🗓️ **4) Time & Maintenance After Filing**\n- Patent applications take **2–5+ years** to be examined and granted.  \n- Once granted, maintenance fees are due at 3.5, 7.5, and 11.5 years (which can add **thousands more** over the life of the patent). citeturn0search23\n\n---\n\n## 📌 Summary\n\n| Category | Cost Range (US) |\n|----------|-----------------|\n| USPTO government fees only | ~$780–$3,000+ |\n| DIY inventor (no attorney) | ~$780–$1,500+ |\n| Typical inventor with attorney | ~$10,000–$30,000+ |\n| Complex inventions | $20,000–$40,000+ |\n| Design patent (simpler) | ~$2,000–$4,000 |\n\n*(All costs approximate and depend on complexity, attorney choice, and entity status.)*\n\n---\n\n## 🧠 Tips Before You Start\n- Filing a **provisional first** can give “patent pending” status at lower cost and buy you a year before full filing. citeturn0search48  \n- Doing your own filing saves money but greatly increases risk of errors and weaker protection.  \n- Most patent attorneys offer a **free initial consult** to estimate cost before you commit.\n\n---\n\nIf you want, I can also explain what kinds of patents there are (utility vs. design vs. plant), or help estimate expected costs based on your specific invention idea — just let me know!"
+          ]
+        },
+        "create_time": 1768936514.268983,
+        "end_turn": true,
+        "id": "0065343d-0097-4e1c-9ada-f1e6fe5174b7",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": "([Neustel Law Offices](https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com))",
+              "end_idx": 602,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Neustel Law Offices",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 9,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 19, 2025 — 1. Original Patent Filing Fees (Base Fees). ; Provisional Filing Fee, $325, $130, $65 ; Utility Filing Fee (Non-Provisional), $2,000, $730, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "USPTO Patent Fees",
+                  "url": "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search9",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://neustel.com/uspto-patent-fees/",
+                "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 583,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Neustel Law Offices](https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com))",
+              "end_idx": 742,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Neustel Law Offices",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 9,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 19, 2025 — 1. Original Patent Filing Fees (Base Fees). ; Provisional Filing Fee, $325, $130, $65 ; Utility Filing Fee (Non-Provisional), $2,000, $730, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "USPTO Patent Fees",
+                  "url": "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search9",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://neustel.com/uspto-patent-fees/",
+                "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 723,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Neustel Law Offices](https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com))",
+              "end_idx": 828,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Neustel Law Offices",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 9,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 19, 2025 — 1. Original Patent Filing Fees (Base Fees). ; Provisional Filing Fee, $325, $130, $65 ; Utility Filing Fee (Non-Provisional), $2,000, $730, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "USPTO Patent Fees",
+                  "url": "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search9",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://neustel.com/uspto-patent-fees/",
+                "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 809,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([chiacchioip.com](https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com))",
+              "end_idx": 904,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "chiacchioip.com",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 23,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "U.S. Patent and Trademark Office Fees ; Issue Fee – Design Patent, $740, $296, $148 ; First Maintenance Fee (due 3.5 years from issuance), $2,000, $800, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "U.S. Patent and Trademark Office Fees",
+                  "url": "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search23",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html",
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+              ],
+              "start_idx": 884,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([chiacchioip.com](https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com))",
+              "end_idx": 1050,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "chiacchioip.com",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 23,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "U.S. Patent and Trademark Office Fees ; Issue Fee – Design Patent, $740, $296, $148 ; First Maintenance Fee (due 3.5 years from issuance), $2,000, $800, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "U.S. Patent and Trademark Office Fees",
+                  "url": "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search23",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html",
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1030,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([patentfile.org](https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com))",
+              "end_idx": 1202,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "patentfile.org",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 12,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 1, 2026 — The cost to patent an idea can be as low as $60 (updated 2024) if you file a provisional patent application and only pay USPTO fees.",
+                  "supporting_websites": [],
+                  "title": "How much does it cost to patent an idea? (2026 update)",
+                  "url": "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search12",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://patentfile.org/howmuchdoesitcosttopatentanidea/",
+                "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1182,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([LegalZoom](https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com))",
+              "end_idx": 1580,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "LegalZoom",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 1,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jun 23, 2025 — USPTO provisional patent application minimum filing fees: ; Provisional patent application attorney fees: $2,000 to $6,000 or more ; Minimal ...Read more",
+                  "supporting_websites": [],
+                  "title": "How Much Does a Patent Cost?",
+                  "url": "https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search1",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.legalzoom.com/articles/how-much-does-a-patent-cost",
+                "https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1561,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([The Rapacke Law Group](https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com))",
+              "end_idx": 1750,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "The Rapacke Law Group",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 16,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 25,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Dec 17, 2024 — The estimated cost for filing a non-provisional patent application ranges from $10,000 to $20,000 or more, again depending on the invention's ...Read more",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Patent Trademark Blog | IP Q&A",
+                      "pub_date": null,
+                      "snippet": "To draft a utility patent from scratch, the initial filing cost of a nonprovisional patent application will range from $7,500 to $15,000 for a small entity ...Read more",
+                      "title": "How much does a nonprovisional utility patent application ...",
+                      "url": "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "How Much Does a Patent Cost: An In-Depth Guide to ...",
+                  "url": "https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search16turn0search25",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://arapackelaw.com/patents/how-much-does-a-patent-cost/",
+                "https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com",
+                "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/",
+                "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1716,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([MarketBlast](https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com))",
+              "end_idx": 1865,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "MarketBlast",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 19,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Professional patent drawings can cost anywhere from $100 to $500, depending on complexity. 2. Legal Fees (Patent Attorney). While it's possible to file a patent ...Read more",
+                  "supporting_websites": [],
+                  "title": "How Much Does It Cost to Submit a Patent",
+                  "url": "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search19",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/",
+                "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1845,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([IPWatchdog](https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com))",
+              "end_idx": 1943,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "IPWatchdog",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 5,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Apr 4, 2015 — Patent search with attorney opinion = $2,500 to $3,000 · Provisional patent application prepared and filed = $6,000 · Filing fee to the USPTO for ...Read more",
+                  "supporting_websites": [],
+                  "title": "The Cost of Obtaining a Patent in the US",
+                  "url": "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search5",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/",
+                "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 1924,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([patentfile.org](https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com))",
+              "end_idx": 2283,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "patentfile.org",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 12,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 1, 2026 — The cost to patent an idea can be as low as $60 (updated 2024) if you file a provisional patent application and only pay USPTO fees.",
+                  "supporting_websites": [],
+                  "title": "How much does it cost to patent an idea? (2026 update)",
+                  "url": "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search12",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://patentfile.org/howmuchdoesitcosttopatentanidea/",
+                "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2263,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Richards Patent Law](https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com))",
+              "end_idx": 2507,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Richards Patent Law",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 6,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    },
+                    {
+                      "ref_index": 21,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "With all costs included, a typical non-provisional patent application will cost around $20,000-$30,000 over the course of about three to four years, including ...Read more",
+                  "supporting_websites": [
+                    {
+                      "attribution": "Daniel Law Offices, P.A.",
+                      "pub_date": null,
+                      "snippet": "Jan 3, 2026 — Patent submission costs range from $9,000 to $25,000 for most inventors when you combine government fees, attorney time, drawings, and ...Read more",
+                      "title": "How Much Does Patent Submission Cost?",
+                      "url": "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com"
+                    }
+                  ],
+                  "title": "How much does a patent cost?",
+                  "url": "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search6turn0search21",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://danielpatents.com/how-much-does-patent-submission-cost/",
+                "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com",
+                "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/",
+                "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2474,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Daniel Law Offices, P.A.](https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com))",
+              "end_idx": 2710,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Daniel Law Offices, P.A.",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 21,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "Jan 3, 2026 — Patent submission costs range from $9,000 to $25,000 for most inventors when you combine government fees, attorney time, drawings, and ...Read more",
+                  "supporting_websites": [],
+                  "title": "How Much Does Patent Submission Cost?",
+                  "url": "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search21",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://danielpatents.com/how-much-does-patent-submission-cost/",
+                "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2690,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([BitLaw](https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com))",
+              "end_idx": 2865,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "BitLaw",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 18,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "In general, the total cost for drafting and filing a design patent application is about $2,000. This amount should include the fees for creating design patent ...Read more",
+                  "supporting_websites": [],
+                  "title": "Patent Application Cost (Bitlaw Guidance)",
+                  "url": "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search18",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html",
+                "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com"
+              ],
+              "start_idx": 2845,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([chiacchioip.com](https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com))",
+              "end_idx": 3142,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "chiacchioip.com",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 23,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "U.S. Patent and Trademark Office Fees ; Issue Fee – Design Patent, $740, $296, $148 ; First Maintenance Fee (due 3.5 years from issuance), $2,000, $800, $400.Read more",
+                  "supporting_websites": [],
+                  "title": "U.S. Patent and Trademark Office Fees",
+                  "url": "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search23",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html",
+                "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+              ],
+              "start_idx": 3122,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "([Wikipedia](https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com))",
+              "end_idx": 3722,
+              "error": null,
+              "fallback_items": null,
+              "items": [
+                {
+                  "attribution": "Wikipedia",
+                  "attribution_segments": null,
+                  "attributions": null,
+                  "hue": null,
+                  "pub_date": null,
+                  "refs": [
+                    {
+                      "ref_index": 48,
+                      "ref_type": "search",
+                      "turn_index": 0
+                    }
+                  ],
+                  "snippet": "",
+                  "supporting_websites": [],
+                  "title": "Provisional application",
+                  "url": "https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com"
+                }
+              ],
+              "matched_text": "citeturn0search48",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [
+                "https://en.wikipedia.org/wiki/Provisional_application",
+                "https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com"
+              ],
+              "start_idx": 3702,
+              "status": "done",
+              "style": null,
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 4107,
+              "has_images": false,
+              "matched_text": " ",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "attribution": "Neustel Law Offices",
+                  "title": "USPTO Patent Fees",
+                  "url": "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "chiacchioip.com",
+                  "title": "U.S. Patent and Trademark Office Fees",
+                  "url": "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "patentfile.org",
+                  "title": "How much does it cost to patent an idea? (2026 update)",
+                  "url": "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "LegalZoom",
+                  "title": "How Much Does a Patent Cost?",
+                  "url": "https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "The Rapacke Law Group",
+                  "title": "How Much Does a Patent Cost: An In-Depth Guide to ...",
+                  "url": "https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "MarketBlast",
+                  "title": "How Much Does It Cost to Submit a Patent",
+                  "url": "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "IPWatchdog",
+                  "title": "The Cost of Obtaining a Patent in the US",
+                  "url": "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "Richards Patent Law",
+                  "title": "How much does a patent cost?",
+                  "url": "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "Daniel Law Offices, P.A.",
+                  "title": "How Much Does Patent Submission Cost?",
+                  "url": "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "BitLaw",
+                  "title": "Patent Application Cost (Bitlaw Guidance)",
+                  "url": "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "Wikipedia",
+                  "title": "Provisional application",
+                  "url": "https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com"
+                }
+              ],
+              "start_idx": 4107,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "gpt-5-2",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "9d270837-20ac-4750-b354-48f6ba75a282",
+          "request_id": "2e98d7df-301e-481e-90c8-72efa616752e",
+          "safe_urls": [
+            "https://arapackelaw.com/patents/how-much-does-a-patent-cost/",
+            "https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com",
+            "https://danielpatents.com/how-much-does-patent-submission-cost/",
+            "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com",
+            "https://en.wikipedia.org/wiki/Provisional_application",
+            "https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com",
+            "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/",
+            "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com",
+            "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/",
+            "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com",
+            "https://neustel.com/uspto-patent-fees/",
+            "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com",
+            "https://patentfile.org/howmuchdoesitcosttopatentanidea/",
+            "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com",
+            "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html",
+            "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com",
+            "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html",
+            "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com",
+            "https://www.legalzoom.com/articles/how-much-does-a-patent-cost",
+            "https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com",
+            "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/",
+            "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/?utm_source=chatgpt.com",
+            "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/",
+            "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+          ],
+          "search_result_groups": [
+            {
+              "domain": "uspto.gov",
+              "entries": [
+                {
+                  "attribution": "uspto.gov",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 0,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Sep 1, 2025 — Patent fees​​ The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search ...Read more",
+                  "title": "USPTO fee schedule",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "uspto.gov",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 4,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Patent fees​​ The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search and examination ...",
+                  "title": "USPTO Fee Schedule - Current",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/sites/default/files/documents/USPTO-fee-schedule_current.pdf?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "uspto.gov",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 14,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 1, 2025 — The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search and ...Read more",
+                  "title": "Patent fees only",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/sites/default/files/documents/Patents-fees-effective-through_1-18-25.pdf?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ericksonlawgroup.com",
+              "entries": [
+                {
+                  "attribution": "ericksonlawgroup.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "... cost $3500 in attorney's fees to prepare a non-provisional application. The filing fee for a non-provisional application for a small entity is about $530.Read more",
+                  "title": "Start with a provisional or a non-provisional patent ...",
+                  "type": "search_result",
+                  "url": "https://www.ericksonlawgroup.com/law/patents/patentfaq/start-with-a-provisional-or-a-non-provisional-patent-application/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "upcounsel.com",
+              "entries": [
+                {
+                  "attribution": "upcounsel.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "May 20, 2025 — The provisional patent cost starts at $65, but attorney fees can raise the price. Learn about USPTO fees, filing benefits, and common ...",
+                  "title": "Provisional Patent Cost: Fees, Attorney Costs, and Filing Tips",
+                  "type": "search_result",
+                  "url": "https://www.upcounsel.com/provisional-patent-cost?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "nd.edu",
+              "entries": [
+                {
+                  "attribution": "nd.edu",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Provisional patent applications (PPAs) are inexpensive to file – the filing fee is just over $100. However, as described above, PPAs still require a complete ...",
+                  "title": "How much does a patent cost? Who pays for the patent on my ...",
+                  "type": "search_result",
+                  "url": "https://ideacenter.nd.edu/commercialization-engine/for-researchers/learn/inventors-guide-to-commercialization/how-much-does-a-patent-cost-who-pays-for-the-patent-on-my-invention/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "reddit.com",
+              "entries": [
+                {
+                  "attribution": "reddit.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "I usually quote $10-15k to prepare and file a utility. You will likely have another $8-10k in prosecution costs and fees to issuance (e.g. ...Read more",
+                  "title": "Total Cost Estimate for a US Utility Patent, other related ...",
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/Patents/comments/1913lrj/total_cost_estimate_for_a_us_utility_patent_other/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "reddit.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 26,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Provisional Patent Application (PPA)$70 - $280 (USPTO fees) + $1,000 - $3,000 (attorney fees). Many of these you can do yourself, but for some ...Read more",
+                  "title": "How expensive is it to patent?",
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/Patents/comments/1diblih/how_expensive_is_it_to_patent/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "sherinianlaw.net",
+              "entries": [
+                {
+                  "attribution": "sherinianlaw.net",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "What is the cost of filing a patent? Patent costs vary based on complexity. A utility patent can range from $5,000 to $15,000+, including USPTO and attorney ...Read more",
+                  "title": "Patent Costs, Fees & Prices | Our Advice Can Save You ...",
+                  "type": "search_result",
+                  "url": "https://sherinianlaw.net/patents/cost-fee-price/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "stellarpatent.com",
+              "entries": [
+                {
+                  "attribution": "stellarpatent.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 26, 2025 — To review the inventors' documentation before filing with the USPTO, the legal fee is typically between $250.00 and $2,000.00.Read more",
+                  "title": "How Much Does a Provisional Patent Application Cost?",
+                  "type": "search_result",
+                  "url": "https://www.stellarpatent.com/patent-resources/how_much_does_a_provisional_patent_application_cost.html?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "stellarpatent.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 29,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 26, 2025 — When needed, this is typically $500.00. This fee may include a final review of the patent application before paying the issue fee and an ...Read more",
+                  "title": "How much does a Patent Cost?",
+                  "type": "search_result",
+                  "url": "https://www.stellarpatent.com/patent-resources/how-much-does-patent-cost.html?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "inventiv.org",
+              "entries": [
+                {
+                  "attribution": "inventiv.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 13,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "On average, a quality non-provisional patent application costs $455 to $15,000. While it is possible for inventors to prepare their own applications without the ...Read more",
+                  "title": "How Much Does a Non Provisional Patent Cost? - inventiv",
+                  "type": "search_result",
+                  "url": "https://inventiv.org/blog/how-much-does-a-non-provisional-patent-cost/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "inventiv.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 27,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Typically, the fee for a non-provisional patent application ranges from $7,700 to $14,000. However, this amount may change depending on which law firm you ...Read more",
+                  "title": "Non Provisional Patent Application Fee - inventiv",
+                  "type": "search_result",
+                  "url": "https://inventiv.org/blog/non-provisional-patent-application-fee/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "dickinson-wright.com",
+              "entries": [
+                {
+                  "attribution": "dickinson-wright.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 15,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Applicants now face a $200 fee once their IDS submissions exceed 50 references, $500 for more than 100, and $800 for more than 200 references. These fees apply ...Read more",
+                  "title": "2025 Patent Filing Costs Rise: USPTO Fee Update and ...",
+                  "type": "search_result",
+                  "url": "https://www.dickinson-wright.com/news-alerts/blog-arndt-uspto-2025-patent-fee-increases?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "triangleip.com",
+              "entries": [
+                {
+                  "attribution": "triangleip.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 17,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "These fees do not include attorney costs, which typically range from $3,000 to $6,000 to prepare and file a well-drafted PCT application. While these upfront ...Read more",
+                  "title": "How Much Does a Patent Cost in 2025? A True Breakdown",
+                  "type": "search_result",
+                  "url": "https://triangleip.com/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "fr.com",
+              "entries": [
+                {
+                  "attribution": "fr.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 20,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 19, 2025 — Design patents ; Basic filing fee – design CPA. $220. $300 ; Design search fee or design CPA search fee. $160. $300 ; Design examination fee or ...Read more",
+                  "title": "New USPTO Patent Fees Go Into Effect January 19, 2025",
+                  "type": "search_result",
+                  "url": "https://www.fr.com/insights/thought-leadership/blogs/new-uspto-patent-fees-go-into-effect-january-19-2025/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ipisc.com",
+              "entries": [
+                {
+                  "attribution": "ipisc.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 22,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Mar 27, 2025 — Filing fee: $60 to $300 · Attorney fees: $300 to $600per hour · Total cost: $2,500 to $3,000 for mechanical or electrical inventions, up to $6,000 ...Read more",
+                  "title": "How much does it cost to get a patent?",
+                  "type": "search_result",
+                  "url": "https://ipisc.com/how-much-does-it-cost-to-get-a-patent/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "danielpatents.com",
+              "entries": [
+                {
+                  "attribution": "danielpatents.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 24,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Sep 6, 2025 — A basic provisional patent application might cost $1,500 to $3,500, while a full utility patent application could range from $7,000 to $15,000 ...Read more",
+                  "title": "Patent Application Filing Fees in Orlando, Florida ...",
+                  "type": "search_result",
+                  "url": "https://danielpatents.com/patent-application-filing-fees-in-orlando-florida-complete-breakdown/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "patenttrademarkblog.com",
+              "entries": [
+                {
+                  "attribution": "patenttrademarkblog.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 25,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "To draft a utility patent from scratch, the initial filing cost of a nonprovisional patent application will range from $7,500 to $15,000 for a small entity ...Read more",
+                  "title": "How much does a nonprovisional utility patent application ...",
+                  "type": "search_result",
+                  "url": "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/?utm_source=chatgpt.com"
+                },
+                {
+                  "attribution": "patenttrademarkblog.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 30,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "A nonprovisional utility patent application will cost between $7,600 to $16,000 to draft and file. Entrepreneurs may want to focus primarily on initial filing ...Read more",
+                  "title": "How much does a patent cost from start to finish?",
+                  "type": "search_result",
+                  "url": "https://www.patenttrademarkblog.com/how-much-patent-costs/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "jonesipl.com",
+              "entries": [
+                {
+                  "attribution": "jonesipl.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 28,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Dec 15, 2025 — The fee to examine your patent request is between $140 and $700 for design patents, $145 and $725 for plant patents, and $176 and $880 for ...Read more",
+                  "title": "How Much Does a Patent Cost",
+                  "type": "search_result",
+                  "url": "https://www.jonesipl.com/article/how-much-does-a-patent-cost/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "cisloandthomas.com",
+              "entries": [
+                {
+                  "attribution": "cisloandthomas.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 31,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Typical Fees ; U.S. Design Patent Application (one embodiment – simple), $3,100.00 – $3,750.00 ; Expediting fee, $1,250.00 ; U.S. Plant Patent Application ...Read more",
+                  "title": "Typical Fees | Cislo & Thomas LLP: Patent, Copyright, and ...",
+                  "type": "search_result",
+                  "url": "https://cisloandthomas.com/overview/typical-fees/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "menteso.com",
+              "entries": [
+                {
+                  "attribution": "menteso.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 32,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "May 18, 2023 — Basic Filing Fee: The basic filing fee for a utility patent application starts at $330 for a small entity and $660 for a large entity. · Search ...Read more",
+                  "title": "The Fees For Submitting Patents: A Complete Guide!",
+                  "type": "search_result",
+                  "url": "https://menteso.com/blog/the-fees-for-submitting-patents-a-complete-guide/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "armstrongteasdale.com",
+              "entries": [
+                {
+                  "attribution": "armstrongteasdale.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 33,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Dec 18, 2024 — Increased fees for RCEs: First RCE fee: $1,500 (increasing from $1,360); Second/subsequent RCE fee: $2,860 (increasing from $2,000) · Nominal ...Read more",
+                  "title": "Updated: USPTO Announces New Fees and Fee Increases ...",
+                  "type": "search_result",
+                  "url": "https://www.armstrongteasdale.com/thought-leadership/updated-uspto-announces-new-fees-and-fee-increases-for-patents-and-trademarks/?utm_source=chatgpt.com"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "search_source": "composer_auto",
+          "search_turns_count": 1,
+          "turn_exchange_id": "f26cfad1-92fb-407c-89b5-528d243b3cb3",
+          "web_search_excluded_hosts": [
+            "bps.openai.com",
+            "finance-index.openai.com",
+            "legal_index.openai.com"
+          ]
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "9d270837-20ac-4750-b354-48f6ba75a282"
+    },
+    "0ea1f87f-7b68-4fd8-a9f4-1443beb71958": {
+      "children": [
+        "74cfd15e-1e1d-4584-be0f-2510a85b937b"
+      ],
+      "id": "0ea1f87f-7b68-4fd8-a9f4-1443beb71958",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "how much does it cost in the US to create something and pattent it?"
+          ]
+        },
+        "create_time": 1768936512.392,
+        "end_turn": null,
+        "id": "0ea1f87f-7b68-4fd8-a9f4-1443beb71958",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "2e98d7df-301e-481e-90c8-72efa616752e",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "f26cfad1-92fb-407c-89b5-528d243b3cb3"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "client-created-root"
+    },
+    "2085b1b4-46ad-463d-ae57-f21d01d4e404": {
+      "children": [
+        "4f1fb309-bfe6-4003-aa5a-cc991b713bc7"
+      ],
+      "id": "2085b1b4-46ad-463d-ae57-f21d01d4e404",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content": "Thought for 14s",
+          "content_type": "reasoning_recap"
+        },
+        "create_time": 1768936887.231233,
+        "end_turn": false,
+        "id": "2085b1b4-46ad-463d-ae57-f21d01d4e404",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-2",
+          "finished_duration_sec": 14,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "810073f3-2a4e-4f52-844d-aff624379aaf",
+          "reasoning_status": "reasoning_ended",
+          "request_id": "bdedfd83-271e-4a93-888e-547d89b51964",
+          "turn_exchange_id": "88d2ba31-b3ba-44ae-8826-0ce6a8ba7c07"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "810073f3-2a4e-4f52-844d-aff624379aaf"
+    },
+    "3e1ae487-01ba-473d-a84a-7ad072bec861": {
+      "children": [
+        "502033ec-29e4-41dd-bc8e-4f4db1ffc499"
+      ],
+      "id": "3e1ae487-01ba-473d-a84a-7ad072bec861",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, with what you know of my project I'"
+          ]
+        },
+        "create_time": 1768936825.61,
+        "end_turn": null,
+        "id": "3e1ae487-01ba-473d-a84a-7ad072bec861",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "9d17c492-082b-4196-a7b3-66d77c4e34b7",
+          "selected_github_repos": [],
+          "selected_sources": [],
+          "serialization_metadata": {
+            "custom_symbol_offsets": []
+          },
+          "turn_exchange_id": "b21f412d-9a5e-46b8-a373-49e275ca477a"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0065343d-0097-4e1c-9ada-f1e6fe5174b7"
+    },
+    "4f1fb309-bfe6-4003-aa5a-cc991b713bc7": {
+      "children": [],
+      "id": "4f1fb309-bfe6-4003-aa5a-cc991b713bc7",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": "final",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Short answer: **yes, parts of what you’re building are very likely patentable in the U.S.**  \nBut not “AI that diagnoses computers” in the abstract — the patentable part is the **specific system architecture and control method you’ve designed.**\n\nBased on what you’ve already locked down, here’s how it maps to patent law:\n\n---\n\n## 1. What *cannot* be patented\n\nThese alone are not patentable:\n\n- “Using an LLM to diagnose computers”\n- “An AI that suggests fixes”\n- “A web dashboard for diagnostics”\n- “Human approval before running commands” (at a high level)\n\nThose are too abstract / obvious individually.\n\n---\n\n## 2. What *is* likely patentable in your design\n\nYour project has several **novel, concrete, technical mechanisms** that *are* exactly the kind of thing software patents cover:\n\n### A. Cryptographically-bound Capability Approval System\n\nYou described:\n\n- Canonical capability JSON\n- Hash (e.g., SHA-256) of that capability definition\n- Human approval bound to that exact hash\n- Execution blocked unless approval hash matches\n- Risk tiers (green/yellow/red) with escalating ritual\n- Typed phrases, multi-approver thresholds, audit trail\n\nThat is not “just approval.”  \nThat is a **deterministic safety interlock architecture for autonomous systems**.\n\nThis could be framed as:\n\n> A system and method for cryptographically binding human authorization to executable autonomous agent capabilities with risk-tiered enforcement and immutable audit linkage.\n\nThat’s very patentable.\n\n---\n\n### B. Evidence-Bound Reasoning with Dual Report Generation\n\nYou defined:\n\n- Evidence objects with stable IDs\n- Claim → evidence line binding\n- Normalization across OS/hardware sources\n- Technician transcript (full, raw, reproducible)\n- Client report (redacted, narrative, warranty-safe)\n- Provenance graph: claim → evidence → command → result\n- Deterministic LLM output schema (no freeform reasoning)\n\nThis is not just “logging.”  \nIt’s a **forensic-grade AI reasoning pipeline with legally defensible traceability**.\n\nThat could be:\n\n> A method for producing dual-layer diagnostic reports from autonomous system reasoning with cryptographically verifiable evidence linkage and redaction policy enforcement.\n\nAgain: patentable.\n\n---\n\n### C. Safety-Gated Autonomous Execution Engine\n\nYour design includes:\n\n- Capability registry with schema validation\n- Unknown capability rejection\n- Risk classification at proposal time\n- Approval required before execution\n- Remote execution with signed intent\n- Event-sourced immutable run history\n- OS-agnostic capability IDs with OS-specific resolvers\n\nThis is a **governance framework for AI agents**, not just a tool.\n\n---\n\n## 3. Is it *worth* patenting?\n\nStrategically:\n\n### If your goal is:\n- SaaS subscription\n- Enterprise IT / MSP market\n- Regulated environments (medical, aerospace, defense, infra)\n- Selling the platform or licensing the safety architecture\n\nThen yes, a patent (or provisional now) is very smart.\n\n### If your goal were:\n- Pure open source\n- Personal tool only\n\nThen maybe not.\n\nBut you already said:\n\n> “I plan to eventually have this hooked up to my AI beast computer … offer this as an online tool I can charge a subscription fee for.”\n\nThat is exactly when patents become valuable:\n- Investor confidence\n- Defensive moat\n- Licensing leverage\n- Acquisition value\n\n---\n\n## 4. What you would actually patent (structure)\n\nYou would not file one giant vague patent.  \nYou’d likely file **2–4 related applications** over time, for example:\n\n1. **Safety-Gated Autonomous Agent Execution System**\n   - Capability hashes\n   - Approval ritual\n   - Risk tiers\n   - Multi-party authorization\n   - Deterministic execution lock\n\n2. **Evidence-Bound AI Diagnostic Reasoning Pipeline**\n   - Evidence object model\n   - Claim-to-source binding\n   - Dual report generation\n   - Redaction rules\n\n3. **Deterministic LLM Contract & Schema Enforcement for Technical Decision Systems**\n   - Mandatory JSON output\n   - Refusal behavior\n   - Provenance requirements\n   - Non-creative mode guarantees\n\n4. **Remote Multi-System Diagnostic Orchestration with Cryptographic Trust Anchors**\n   - Secure remote runs\n   - Signed intents\n   - Auditability\n\n---\n\n## 5. Reality check on cost & next step\n\nGiven where you are right now, the smart move would be:\n\n### Step 1: File a **provisional patent application**\n\nCost:\n- $75–$300 USPTO (micro/small entity)\n- $0–$3,000 if you write it yourself\n- $2k–$5k if attorney-assisted\n\nPurpose:\n- Locks in your **priority date**\n- Gives you 12 months to refine\n- Lets you say “Patent Pending”\n- Preserves rights while you build\n\nYou already have enough technical detail to write one.\n\n---\n\n## 6. Blunt answer to your question\n\n> “With what you know of my project I'm building now, could I patent this concept?”\n\nYes — **not only could you, but your architecture is unusually well-suited for patent protection** because:\n\n- It is system-level, not just an algorithm\n- It is safety-critical and deterministic\n- It has cryptographic enforcement\n- It has legal / audit / compliance structure\n- It solves a real industry problem: *trust in autonomous remediation*\n\nMost AI projects are too fuzzy to patent well.  \nYours is the opposite: it is rigid, structured, and formal — which is exactly what patent examiners like.\n\n---\n\nIf you’d like, next we can:\n\n- Translate your current architecture into **patent claim language**\n- Identify what would be the **core independent claim**\n- Or sketch the outline of a **provisional application** using your existing specs."
+          ]
+        },
+        "create_time": 1768936886.822792,
+        "end_turn": true,
+        "id": "4f1fb309-bfe6-4003-aa5a-cc991b713bc7",
+        "metadata": {
+          "can_save": true,
+          "citations": [],
+          "content_references": [
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768930850.153286,
+                  "snippet": "Execution & Remote Control\n\nAI Diagnostician – Execution Engine & Remote Ops\n\nScope:\n\nfixes.py\n\nSSH transport\n\nLocal vs remote execution\n\nDry-run vs live\n\nRollback strategy\n\nFailure isolation\n\nPrivilege separation\n\nLogging and transcript correctness\n\nThis is where “actions happen”.\n",
+                  "title": "3a. Execution Engine & Remote Ops",
+                  "url": "https://chatgpt.com/c/696d405d-d244-8333-9962-7d9394ddedf0"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768930850.153286,
+                  "snippet": "Execution & Remote Control\n\nAI Diagnostician – Execution Engine & Remote Ops\n\nScope:\n\nfixes.py\n\nSSH transport\n\nLocal vs remote execution\n\nDry-run vs live\n\nRollback strategy\n\nFailure isolation\n\nPrivilege separation\n\nLogging and transcript correctness\n\nThis is where “actions happen”.\n",
+                  "title": "3a. Execution Engine & Remote Ops",
+                  "url": "https://chatgpt.com/c/696d405d-d244-8333-9962-7d9394ddedf0"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768772248.21141,
+                  "snippet": "🛡️ Safety & Trust Model\n\nAI Diagnostician – Safety, Capabilities & Approval\n\nScope:\n\nCapability registry\n\nOS resolvers\n\nDenylist / allowlist\n\nSudo policy\n\nThreat modeling\n\nApproval UX\n\nHuman-in-the-loop guarantees\n\nAudit trail semantics\n\nThis is where “nothing bad can happen” is proven.",
+                  "title": "2. Safety, Capabilities & Approval",
+                  "url": "https://chatgpt.com/c/696d3fb0-3ff0-8333-8992-76a8f374142a"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768772304.642869,
+                  "snippet": ".",
+                  "title": "6. UX, Workflow & Professional Use",
+                  "url": "https://chatgpt.com/c/696d420f-7748-832f-adf7-3c2a36743274"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768930850.153286,
+                  "snippet": "Execution & Remote Control\n\nAI Diagnostician – Execution Engine & Remote Ops\n\nScope:\n\nfixes.py\n\nSSH transport\n\nLocal vs remote execution\n\nDry-run vs live\n\nRollback strategy\n\nFailure isolation\n\nPrivilege separation\n\nLogging and transcript correctness\n\nThis is where “actions happen”.\n",
+                  "title": "3a. Execution Engine & Remote Ops",
+                  "url": "https://chatgpt.com/c/696d405d-d244-8333-9962-7d9394ddedf0"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768772248.21141,
+                  "snippet": "🛡️ Safety & Trust Model\n\nAI Diagnostician – Safety, Capabilities & Approval\n\nScope:\n\nCapability registry\n\nOS resolvers\n\nDenylist / allowlist\n\nSudo policy\n\nThreat modeling\n\nApproval UX\n\nHuman-in-the-loop guarantees\n\nAudit trail semantics\n\nThis is where “nothing bad can happen” is proven.",
+                  "title": "2. Safety, Capabilities & Approval",
+                  "url": "https://chatgpt.com/c/696d3fb0-3ff0-8333-8992-76a8f374142a"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768772304.642869,
+                  "snippet": ".",
+                  "title": "6. UX, Workflow & Professional Use",
+                  "url": "https://chatgpt.com/c/696d420f-7748-832f-adf7-3c2a36743274"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768930850.153286,
+                  "snippet": "Execution & Remote Control\n\nAI Diagnostician – Execution Engine & Remote Ops\n\nScope:\n\nfixes.py\n\nSSH transport\n\nLocal vs remote execution\n\nDry-run vs live\n\nRollback strategy\n\nFailure isolation\n\nPrivilege separation\n\nLogging and transcript correctness\n\nThis is where “actions happen”.\n",
+                  "title": "3a. Execution Engine & Remote Ops",
+                  "url": "https://chatgpt.com/c/696d405d-d244-8333-9962-7d9394ddedf0"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "items": [
+                {
+                  "attribution": "Past chat",
+                  "pub_date": 1768931237.461425,
+                  "snippet": "AI Diagnostician – Project Index",
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "start_idx": 0,
+              "style": "hidden",
+              "type": "grouped_webpages"
+            },
+            {
+              "alt": "",
+              "end_idx": 0,
+              "has_images": false,
+              "matched_text": "",
+              "prompt_text": null,
+              "refs": [],
+              "safe_urls": [],
+              "sources": [
+                {
+                  "title": "1. AI Diagnostician – Project Index",
+                  "url": "https://chatgpt.com/c/696d35a6-8f34-832c-8736-988423ecbb5c"
+                }
+              ],
+              "start_idx": 0,
+              "type": "sources_footnote"
+            }
+          ],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "stop_tokens": [
+              200002
+            ],
+            "type": "stop"
+          },
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "2085b1b4-46ad-463d-ae57-f21d01d4e404",
+          "request_id": "bdedfd83-271e-4a93-888e-547d89b51964",
+          "turn_exchange_id": "88d2ba31-b3ba-44ae-8826-0ce6a8ba7c07"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "2085b1b4-46ad-463d-ae57-f21d01d4e404"
+    },
+    "502033ec-29e4-41dd-bc8e-4f4db1ffc499": {
+      "children": [],
+      "id": "502033ec-29e4-41dd-bc8e-4f4db1ffc499",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "eb15e8df-4085-4df5-a3a6-3e8973edffcb",
+          "thoughts": [
+            {
+              "chunks": [
+                "Looking back at our past interactions"
+              ],
+              "content": "Looking back at our past interactions",
+              "finished": true,
+              "summary": "Remembering"
+            }
+          ]
+        },
+        "create_time": 1768936825.931604,
+        "end_turn": false,
+        "id": "502033ec-29e4-41dd-bc8e-4f4db1ffc499",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "finish_details": {
+            "reason": "client_stopped",
+            "type": "interrupted"
+          },
+          "is_complete": true,
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "3e1ae487-01ba-473d-a84a-7ad072bec861",
+          "reasoning_status": "is_reasoning",
+          "request_id": "9d17c492-082b-4196-a7b3-66d77c4e34b7",
+          "turn_exchange_id": "b21f412d-9a5e-46b8-a373-49e275ca477a"
+        },
+        "recipient": "q7dr546",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "3e1ae487-01ba-473d-a84a-7ad072bec861"
+    },
+    "74cfd15e-1e1d-4584-be0f-2510a85b937b": {
+      "children": [
+        "9d270837-20ac-4750-b354-48f6ba75a282"
+      ],
+      "id": "74cfd15e-1e1d-4584-be0f-2510a85b937b",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1768936512.7010608,
+        "end_turn": null,
+        "id": "74cfd15e-1e1d-4584-be0f-2510a85b937b",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "89abd1d8-8001-4407-a185-3648d0ef3158",
+          "request_id": "2e98d7df-301e-481e-90c8-72efa616752e",
+          "turn_exchange_id": "f26cfad1-92fb-407c-89b5-528d243b3cb3"
+        },
+        "recipient": "web",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0ea1f87f-7b68-4fd8-a9f4-1443beb71958"
+    },
+    "810073f3-2a4e-4f52-844d-aff624379aaf": {
+      "children": [
+        "2085b1b4-46ad-463d-ae57-f21d01d4e404"
+      ],
+      "id": "810073f3-2a4e-4f52-844d-aff624379aaf",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": "q7dr546",
+          "role": "tool"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "I found prior conversation notes (timestamped **2026-01-18T14:38:24.642869-07:00**) that are directly relevant to patentability review of your project:\n\nYou defined an **AI Diagnostician / Linux diagnostic & repair agent** product with three tightly linked components: a deterministic **Technician Transcript** and a redacted **Client Report**, plus a **local web dashboard (control plane)**. The Technician Transcript is evidence-first and reproducible: run metadata, capability timeline, evidence registry, reasoning graph, execution steps, verification, appendices, and an append-only `events.jsonl`. The Client Report is plain-language and redacted per rules (serials, usernames, paths, IPs hashed/omitted). Optional attachments support technicians (evidence bundle zip).\n\nOperationally, the dashboard enforces a **capability approval ritual**: a SHA-256 hash of canonical capability JSON is bound to an approval record (“no hash, no execute”), with typed confirmations for high-risk actions and risk color coding (green/yellow/red). Architecture notes: backend (FastAPI/Flask), execution engine, inference server (llama.cpp), run artifact folders storing all trace data. APIs cover runs, evidence, analysis, capabilities, approvals, execution, event streaming, and report generation. Redaction and dual (technician vs client) views are enforced by the backend. Versioning and signing for schemas/reports were specified.\n\nNo other relevant past-chat content was found."
+          ]
+        },
+        "create_time": 1768936886.812836,
+        "end_turn": null,
+        "id": "810073f3-2a4e-4f52-844d-aff624379aaf",
+        "metadata": {
+          "can_save": false,
+          "default_model_slug": "gpt-5-2",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "parent_id": "ab2d6653-1948-48cf-aa19-bb1a55c82451",
+          "reasoning_status": "is_reasoning",
+          "request_id": "bdedfd83-271e-4a93-888e-547d89b51964",
+          "turn_exchange_id": "88d2ba31-b3ba-44ae-8826-0ce6a8ba7c07"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "ab2d6653-1948-48cf-aa19-bb1a55c82451"
+    },
+    "9d270837-20ac-4750-b354-48f6ba75a282": {
+      "children": [
+        "0065343d-0097-4e1c-9ada-f1e6fe5174b7"
+      ],
+      "id": "9d270837-20ac-4750-b354-48f6ba75a282",
+      "message": {
+        "author": {
+          "metadata": {
+            "real_author": "tool:web"
+          },
+          "name": "web.run",
+          "role": "tool"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "create_time": 1768936513.5305815,
+        "end_turn": false,
+        "id": "9d270837-20ac-4750-b354-48f6ba75a282",
+        "metadata": {
+          "can_save": false,
+          "debug_sonic_thread_id": "thread_696fd4418db08326b490f8d7fb3c8a45",
+          "default_model_slug": "gpt-5-2",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "parent_id": "245ed880-b861-4318-a52e-463f10edf02e",
+          "request_id": "2e98d7df-301e-481e-90c8-72efa616752e",
+          "search_result_groups": [
+            {
+              "domain": "www.uspto.gov",
+              "entries": [
+                {
+                  "attribution": "www.uspto.gov",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 0,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Sep 1, 2025 — Patent fees​​ The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search ...Read more",
+                  "title": "USPTO fee schedule",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule"
+                },
+                {
+                  "attribution": "www.uspto.gov",
+                  "pub_date": 1766457711,
+                  "ref_id": {
+                    "ref_index": 4,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Patent fees​​ The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search and examination ...",
+                  "title": "USPTO Fee Schedule - Current",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/sites/default/files/documents/USPTO-fee-schedule_current.pdf"
+                },
+                {
+                  "attribution": "www.uspto.gov",
+                  "pub_date": 1737080755,
+                  "ref_id": {
+                    "ref_index": 14,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 1, 2025 — The $400/$200 non-electronic filing fee (fee codes 1090/2090/3090 or 1690/2690/3690) must be paid in addition to the filing, search and ...Read more",
+                  "title": "Patent fees only",
+                  "type": "search_result",
+                  "url": "https://www.uspto.gov/sites/default/files/documents/Patents-fees-effective-through_1-18-25.pdf"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.legalzoom.com",
+              "entries": [
+                {
+                  "attribution": "www.legalzoom.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 1,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jun 23, 2025 — USPTO provisional patent application minimum filing fees: ; Provisional patent application attorney fees: $2,000 to $6,000 or more ; Minimal ...Read more",
+                  "title": "How Much Does a Patent Cost?",
+                  "type": "search_result",
+                  "url": "https://www.legalzoom.com/articles/how-much-does-a-patent-cost"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.ericksonlawgroup.com",
+              "entries": [
+                {
+                  "attribution": "www.ericksonlawgroup.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 2,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "... cost $3500 in attorney's fees to prepare a non-provisional application. The filing fee for a non-provisional application for a small entity is about $530.Read more",
+                  "title": "Start with a provisional or a non-provisional patent ...",
+                  "type": "search_result",
+                  "url": "https://www.ericksonlawgroup.com/law/patents/patentfaq/start-with-a-provisional-or-a-non-provisional-patent-application/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.upcounsel.com",
+              "entries": [
+                {
+                  "attribution": "www.upcounsel.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 3,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "May 20, 2025 — The provisional patent cost starts at $65, but attorney fees can raise the price. Learn about USPTO fees, filing benefits, and common ...",
+                  "title": "Provisional Patent Cost: Fees, Attorney Costs, and Filing Tips",
+                  "type": "search_result",
+                  "url": "https://www.upcounsel.com/provisional-patent-cost"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ipwatchdog.com",
+              "entries": [
+                {
+                  "attribution": "ipwatchdog.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 5,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Apr 4, 2015 — Patent search with attorney opinion = $2,500 to $3,000 · Provisional patent application prepared and filed = $6,000 · Filing fee to the USPTO for ...Read more",
+                  "title": "The Cost of Obtaining a Patent in the US",
+                  "type": "search_result",
+                  "url": "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.richardspatentlaw.com",
+              "entries": [
+                {
+                  "attribution": "www.richardspatentlaw.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 6,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "With all costs included, a typical non-provisional patent application will cost around $20,000-$30,000 over the course of about three to four years, including ...Read more",
+                  "title": "How much does a patent cost?",
+                  "type": "search_result",
+                  "url": "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ideacenter.nd.edu",
+              "entries": [
+                {
+                  "attribution": "ideacenter.nd.edu",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 7,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Provisional patent applications (PPAs) are inexpensive to file – the filing fee is just over $100. However, as described above, PPAs still require a complete ...",
+                  "title": "How much does a patent cost? Who pays for the patent on my ...",
+                  "type": "search_result",
+                  "url": "https://ideacenter.nd.edu/commercialization-engine/for-researchers/learn/inventors-guide-to-commercialization/how-much-does-a-patent-cost-who-pays-for-the-patent-on-my-invention/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.reddit.com",
+              "entries": [
+                {
+                  "attribution": "www.reddit.com",
+                  "pub_date": 1704664100.161,
+                  "ref_id": {
+                    "ref_index": 8,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "I usually quote $10-15k to prepare and file a utility. You will likely have another $8-10k in prosecution costs and fees to issuance (e.g. ...Read more",
+                  "title": "Total Cost Estimate for a US Utility Patent, other related ...",
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/Patents/comments/1913lrj/total_cost_estimate_for_a_us_utility_patent_other/"
+                },
+                {
+                  "attribution": "www.reddit.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 26,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Provisional Patent Application (PPA)$70 - $280 (USPTO fees) + $1,000 - $3,000 (attorney fees). Many of these you can do yourself, but for some ...Read more",
+                  "title": "How expensive is it to patent?",
+                  "type": "search_result",
+                  "url": "https://www.reddit.com/r/Patents/comments/1diblih/how_expensive_is_it_to_patent/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "neustel.com",
+              "entries": [
+                {
+                  "attribution": "neustel.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 9,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 19, 2025 — 1. Original Patent Filing Fees (Base Fees). ; Provisional Filing Fee, $325, $130, $65 ; Utility Filing Fee (Non-Provisional), $2,000, $730, $400.Read more",
+                  "title": "USPTO Patent Fees",
+                  "type": "search_result",
+                  "url": "https://neustel.com/uspto-patent-fees/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "sherinianlaw.net",
+              "entries": [
+                {
+                  "attribution": "sherinianlaw.net",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 10,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "What is the cost of filing a patent? Patent costs vary based on complexity. A utility patent can range from $5,000 to $15,000+, including USPTO and attorney ...Read more",
+                  "title": "Patent Costs, Fees & Prices | Our Advice Can Save You ...",
+                  "type": "search_result",
+                  "url": "https://sherinianlaw.net/patents/cost-fee-price/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.stellarpatent.com",
+              "entries": [
+                {
+                  "attribution": "www.stellarpatent.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 11,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 26, 2025 — To review the inventors' documentation before filing with the USPTO, the legal fee is typically between $250.00 and $2,000.00.Read more",
+                  "title": "How Much Does a Provisional Patent Application Cost?",
+                  "type": "search_result",
+                  "url": "https://www.stellarpatent.com/patent-resources/how_much_does_a_provisional_patent_application_cost.html"
+                },
+                {
+                  "attribution": "www.stellarpatent.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 29,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 26, 2025 — When needed, this is typically $500.00. This fee may include a final review of the patent application before paying the issue fee and an ...Read more",
+                  "title": "How much does a Patent Cost?",
+                  "type": "search_result",
+                  "url": "https://www.stellarpatent.com/patent-resources/how-much-does-patent-cost.html"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "patentfile.org",
+              "entries": [
+                {
+                  "attribution": "patentfile.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 12,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 1, 2026 — The cost to patent an idea can be as low as $60 (updated 2024) if you file a provisional patent application and only pay USPTO fees.",
+                  "title": "How much does it cost to patent an idea? (2026 update)",
+                  "type": "search_result",
+                  "url": "https://patentfile.org/howmuchdoesitcosttopatentanidea/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "inventiv.org",
+              "entries": [
+                {
+                  "attribution": "inventiv.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 13,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "On average, a quality non-provisional patent application costs $455 to $15,000. While it is possible for inventors to prepare their own applications without the ...Read more",
+                  "title": "How Much Does a Non Provisional Patent Cost? - inventiv",
+                  "type": "search_result",
+                  "url": "https://inventiv.org/blog/how-much-does-a-non-provisional-patent-cost/"
+                },
+                {
+                  "attribution": "inventiv.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 27,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Typically, the fee for a non-provisional patent application ranges from $7,700 to $14,000. However, this amount may change depending on which law firm you ...Read more",
+                  "title": "Non Provisional Patent Application Fee - inventiv",
+                  "type": "search_result",
+                  "url": "https://inventiv.org/blog/non-provisional-patent-application-fee/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.dickinson-wright.com",
+              "entries": [
+                {
+                  "attribution": "www.dickinson-wright.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 15,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Applicants now face a $200 fee once their IDS submissions exceed 50 references, $500 for more than 100, and $800 for more than 200 references. These fees apply ...Read more",
+                  "title": "2025 Patent Filing Costs Rise: USPTO Fee Update and ...",
+                  "type": "search_result",
+                  "url": "https://www.dickinson-wright.com/news-alerts/blog-arndt-uspto-2025-patent-fee-increases"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "arapackelaw.com",
+              "entries": [
+                {
+                  "attribution": "arapackelaw.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 16,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Dec 17, 2024 — The estimated cost for filing a non-provisional patent application ranges from $10,000 to $20,000 or more, again depending on the invention's ...Read more",
+                  "title": "How Much Does a Patent Cost: An In-Depth Guide to ...",
+                  "type": "search_result",
+                  "url": "https://arapackelaw.com/patents/how-much-does-a-patent-cost/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "triangleip.com",
+              "entries": [
+                {
+                  "attribution": "triangleip.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 17,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "These fees do not include attorney costs, which typically range from $3,000 to $6,000 to prepare and file a well-drafted PCT application. While these upfront ...Read more",
+                  "title": "How Much Does a Patent Cost in 2025? A True Breakdown",
+                  "type": "search_result",
+                  "url": "https://triangleip.com/how-much-does-a-patent-cost/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.bitlaw.com",
+              "entries": [
+                {
+                  "attribution": "www.bitlaw.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 18,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "In general, the total cost for drafting and filing a design patent application is about $2,000. This amount should include the fees for creating design patent ...Read more",
+                  "title": "Patent Application Cost (Bitlaw Guidance)",
+                  "type": "search_result",
+                  "url": "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "marketblast.com",
+              "entries": [
+                {
+                  "attribution": "marketblast.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 19,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Professional patent drawings can cost anywhere from $100 to $500, depending on complexity. 2. Legal Fees (Patent Attorney). While it's possible to file a patent ...Read more",
+                  "title": "How Much Does It Cost to Submit a Patent",
+                  "type": "search_result",
+                  "url": "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.fr.com",
+              "entries": [
+                {
+                  "attribution": "www.fr.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 20,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 19, 2025 — Design patents ; Basic filing fee – design CPA. $220. $300 ; Design search fee or design CPA search fee. $160. $300 ; Design examination fee or ...Read more",
+                  "title": "New USPTO Patent Fees Go Into Effect January 19, 2025",
+                  "type": "search_result",
+                  "url": "https://www.fr.com/insights/thought-leadership/blogs/new-uspto-patent-fees-go-into-effect-january-19-2025/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "danielpatents.com",
+              "entries": [
+                {
+                  "attribution": "danielpatents.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 21,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Jan 3, 2026 — Patent submission costs range from $9,000 to $25,000 for most inventors when you combine government fees, attorney time, drawings, and ...Read more",
+                  "title": "How Much Does Patent Submission Cost?",
+                  "type": "search_result",
+                  "url": "https://danielpatents.com/how-much-does-patent-submission-cost/"
+                },
+                {
+                  "attribution": "danielpatents.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 24,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Sep 6, 2025 — A basic provisional patent application might cost $1,500 to $3,500, while a full utility patent application could range from $7,000 to $15,000 ...Read more",
+                  "title": "Patent Application Filing Fees in Orlando, Florida ...",
+                  "type": "search_result",
+                  "url": "https://danielpatents.com/patent-application-filing-fees-in-orlando-florida-complete-breakdown/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "ipisc.com",
+              "entries": [
+                {
+                  "attribution": "ipisc.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 22,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Mar 27, 2025 — Filing fee: $60 to $300 · Attorney fees: $300 to $600per hour · Total cost: $2,500 to $3,000 for mechanical or electrical inventions, up to $6,000 ...Read more",
+                  "title": "How much does it cost to get a patent?",
+                  "type": "search_result",
+                  "url": "https://ipisc.com/how-much-does-it-cost-to-get-a-patent/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.chiacchioip.com",
+              "entries": [
+                {
+                  "attribution": "www.chiacchioip.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 23,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "U.S. Patent and Trademark Office Fees ; Issue Fee – Design Patent, $740, $296, $148 ; First Maintenance Fee (due 3.5 years from issuance), $2,000, $800, $400.Read more",
+                  "title": "U.S. Patent and Trademark Office Fees",
+                  "type": "search_result",
+                  "url": "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.patenttrademarkblog.com",
+              "entries": [
+                {
+                  "attribution": "www.patenttrademarkblog.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 25,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "To draft a utility patent from scratch, the initial filing cost of a nonprovisional patent application will range from $7,500 to $15,000 for a small entity ...Read more",
+                  "title": "How much does a nonprovisional utility patent application ...",
+                  "type": "search_result",
+                  "url": "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/"
+                },
+                {
+                  "attribution": "www.patenttrademarkblog.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 30,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Our firm's fee for drafting a provisional patent application starts at $3,900, not including USPTO and illustrator fees.Read more",
+                  "title": "How much does a patent cost from start to finish?",
+                  "type": "search_result",
+                  "url": "https://www.patenttrademarkblog.com/how-much-patent-costs/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.jonesipl.com",
+              "entries": [
+                {
+                  "attribution": "www.jonesipl.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 28,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Dec 15, 2025 — The fee to examine your patent request is between $140 and $700 for design patents, $145 and $725 for plant patents, and $176 and $880 for ...Read more",
+                  "title": "How Much Does a Patent Cost",
+                  "type": "search_result",
+                  "url": "https://www.jonesipl.com/article/how-much-does-a-patent-cost/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "cisloandthomas.com",
+              "entries": [
+                {
+                  "attribution": "cisloandthomas.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 31,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Typical Fees ; U.S. Design Patent Application (one embodiment – simple), $3,100.00 – $3,750.00 ; Expediting fee, $1,250.00 ; U.S. Plant Patent Application ...Read more",
+                  "title": "Typical Fees | Cislo & Thomas LLP: Patent, Copyright, and ...",
+                  "type": "search_result",
+                  "url": "https://cisloandthomas.com/overview/typical-fees/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "menteso.com",
+              "entries": [
+                {
+                  "attribution": "menteso.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 32,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "May 18, 2023 — Basic Filing Fee: The basic filing fee for a utility patent application starts at $330 for a small entity and $660 for a large entity. · Search ...Read more",
+                  "title": "The Fees For Submitting Patents: A Complete Guide!",
+                  "type": "search_result",
+                  "url": "https://menteso.com/blog/the-fees-for-submitting-patents-a-complete-guide/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.armstrongteasdale.com",
+              "entries": [
+                {
+                  "attribution": "www.armstrongteasdale.com",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 33,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "Dec 18, 2024 — Increased fees for RCEs: First RCE fee: $1,500 (increasing from $1,360); Second/subsequent RCE fee: $2,860 (increasing from $2,000) · Nominal ...Read more",
+                  "title": "Updated: USPTO Announces New Fees and Fee Increases ...",
+                  "type": "search_result",
+                  "url": "https://www.armstrongteasdale.com/thought-leadership/updated-uspto-announces-new-fees-and-fee-increases-for-patents-and-trademarks/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.washingtonpost.com",
+              "entries": [
+                {
+                  "attribution": "www.washingtonpost.com",
+                  "pub_date": 1757930456.769,
+                  "ref_id": {
+                    "ref_index": 42,
+                    "ref_type": "news",
+                    "turn_index": 0
+                  },
+                  "snippet": "Hans Sauer, Vice President for Intellectual Property at the Biotechnology Innovation Organization, critiques a proposed change by the U.S. Commerce Department that would impose an annual tax of up to 5% of a patent’s assessed value. This shift from flat patent fees to value-based taxation is intended to boost government revenue and reduce the deficit. However, Sauer argues it would severely harm innovation, particularly for start-ups in high-risk sectors like biotechnology, clean energy, and quantum computing, which often lack revenue despite holding valuable intellectual property.\n\nHe warns that the tax could prevent these firms from retaining critical patents, deter investment, and threaten U.S. technological leadership. Many of these cutting-edge fields require long development timelines and face high failure rates, making early-stage innovators especially vulnerable. Sauer emphasizes that applying value-based taxes to potentially non-commercial inventions unfairly burdens entrepreneurs and may drive talent overseas. With other nations, such as China and European countries, bolstering their intellectual property ecosystems and incentivizing innovation, he contends this U.S. proposal is counterproductive and could erode the nation’s global competitiveness. Sauer urges policymakers to reject the plan to protect American innovation and economic growth.",
+                  "title": "This new fee proposal could upend American innovation",
+                  "type": "search_result",
+                  "url": "https://www.washingtonpost.com/opinions/2025/09/15/patent-fee-business-start-ups/"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.investopedia.com",
+              "entries": [
+                {
+                  "attribution": "www.investopedia.com",
+                  "pub_date": 1413585000,
+                  "ref_id": {
+                    "ref_index": 43,
+                    "ref_type": "news",
+                    "turn_index": 0
+                  },
+                  "snippet": "The article explains the concept of \"Patent Pending,\" which indicates that an inventor has filed a provisional patent application with the U.S. Patent and Trademark Office (USPTO), initiating the patent process. This notice serves as a deterrent to copycats, signaling that legal action may follow once a patent is granted. However, during the pending period, there’s no legal patent protection yet. Filing a provisional patent secures a priority date, crucial in determining who gets the patent if multiple applications are filed for the same idea.\n\nPatent-pending status typically lasts a year, during which inventors can market their products and refine their applications. The provisional application costs as little as $130 but could greatly increase, especially when involving legal assistance. Though the process takes around 22 months on average, it can extend over five years. If a patent is approved, damages or injunctions can be pursued, even retroactively to the filing date.\n\nWhile the notice can help deter infringement, enforcement is difficult, especially internationally. The article also highlights the risk of disclosing trade secrets and distinguishes between unintentional and willful infringement, with the latter carrying harsher penalties.",
+                  "title": "Understanding \"Patent Pending\": Definition, Process, and Benefits",
+                  "type": "search_result",
+                  "url": "https://www.investopedia.com/terms/p/patent-pending.asp"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "en.wikipedia.org",
+              "entries": [
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 44,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Leahy–Smith America Invents Act",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Leahy%E2%80%93Smith_America_Invents_Act"
+                },
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 45,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Patent caveat",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Patent_caveat"
+                },
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 46,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Backlog of unexamined patent applications",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Backlog_of_unexamined_patent_applications"
+                },
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 48,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Provisional application",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Provisional_application"
+                },
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 49,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Defensive publication",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Defensive_publication"
+                },
+                {
+                  "attribution": "en.wikipedia.org",
+                  "pub_date": null,
+                  "ref_id": {
+                    "ref_index": 51,
+                    "ref_type": "search",
+                    "turn_index": 0
+                  },
+                  "snippet": "",
+                  "title": "Maintenance fee (patent)",
+                  "type": "search_result",
+                  "url": "https://en.wikipedia.org/wiki/Maintenance_fee_%28patent%29"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.wsj.com",
+              "entries": [
+                {
+                  "attribution": "www.wsj.com",
+                  "pub_date": 1753732680,
+                  "ref_id": {
+                    "ref_index": 47,
+                    "ref_type": "news",
+                    "turn_index": 0
+                  },
+                  "snippet": "The Trump administration is considering a major overhaul of the U.S. patent system to raise tens of billions of dollars by introducing a new fee structure. The plan, spearheaded by Commerce Secretary Howard Lutnick, would charge patent holders 1% to 5% of the overall value of their patents, a significant increase from the current flat-fee model. This shift is intended to help narrow the federal budget deficit but has sparked concern among businesses, who view it as a potential tax on innovation.\n\nCritics argue the proposal could discourage innovation, raise legal issues due to international patent treaties, and face pushback from major patent holders like Samsung and Apple. The changes would mark a dramatic departure from the 235-year-old U.S. patent system, which currently funds the self-sufficient Patent and Trademark Office through modest fixed fees. The plan’s implementation could also be complicated by expiring fee-setting authority and anticipated legal and political challenges. Trump's nominee for Patent Office director, John Squires, is expected to advocate for the new structure if confirmed.",
+                  "title": "Trump Administration Weighs Patent System Overhaul to Raise Revenue",
+                  "type": "search_result",
+                  "url": "https://www.wsj.com/politics/policy/patent-system-overhaul-18e0f06f"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.wired.com",
+              "entries": [
+                {
+                  "attribution": "www.wired.com",
+                  "pub_date": 1647345600,
+                  "ref_id": {
+                    "ref_index": 50,
+                    "ref_type": "news",
+                    "turn_index": 0
+                  },
+                  "snippet": "This article explores the rapid and often unconventional ways Big Tech companies are engaging in the patent race. Employees at tech giants like Amazon, Apple, Google, Microsoft, and Meta are encouraged to submit patent ideas—no matter how loosely connected to their actual work—through internal incentive programs. These companies reward submissions with bonuses and legal support, even for ideas that may never be implemented. Fueled by legal strategy, brand protection, and future market preparation, companies are stockpiling patents, igniting a growing backlog at the U.S. Patent and Trademark Office, which now receives about 650,000 applications annually.\n\nThe trend began accelerating after the 2011 Leahy-Smith America Invents Act enabled companies to file patents on employees’ behalf. Today’s patents range from genuine innovations to outlandish designs—such as Google’s walking stick and Sony’s banana controller. Some patents are defensive tools for legal fights or bankruptcy protection, while others bolster branding or act as marketing tools to showcase innovation. With tens of thousands of patents granted annually to firms like IBM and Samsung, Big Tech has become both the biggest investor and wildcard in the modern patent ecosystem. Despite concerns about misuse or overreach, companies continue filing, betting on even the most improbable ideas to maintain future advantage.",
+                  "title": "Inside Big Tech's Race to Patent Everything",
+                  "type": "search_result",
+                  "url": "https://www.wired.com/story/big-tech-patent-intellectual-property"
+                }
+              ],
+              "type": "search_result_group"
+            },
+            {
+              "domain": "www.tomshardware.com",
+              "entries": [
+                {
+                  "attribution": "www.tomshardware.com",
+                  "pub_date": 1762619027,
+                  "ref_id": {
+                    "ref_index": 52,
+                    "ref_type": "news",
+                    "turn_index": 0
+                  },
+                  "snippet": "The Semiconductor Industry Association (SIA) has strongly opposed a proposal by the U.S. Patent and Trademark Office (USPTO) to replace the current flat-rate patent maintenance fees with annual fees based on government-assessed patent values. The proposal, part of a broader initiative by the U.S. Department of Commerce to revamp patent fees and raise additional revenue, could see fees ranging from 1% to 5% of a patent's determined value. The SIA argues that such a system would be a “tax on innovation,” particularly harming smaller companies and individual inventors unable to afford potentially high costs to retain patents. The letter criticizes the feasibility of valuing interlinked semiconductor patents and warns the move could discourage patent filings in the U.S., harming technological innovation and pushing research activity abroad. The plan, which aims to build on the estimated $440 million in revenue generated from fee hikes and new charges introduced in January 2025, is also drawing criticism from IP experts and other industry stakeholders who liken it to double taxation. The controversial proposal has sparked widespread concern about its potential negative impact on U.S. innovation and competitiveness.",
+                  "title": "Chipmaking industry pushes back on U.S. Patent Office considering imposing annual fee based on assessed value - \"tax on innovation\" draws strong opposition from Semiconductor Industry Association",
+                  "type": "search_result",
+                  "url": "https://www.tomshardware.com/tech-industry/semiconductors/chipmaking-industry-pushes-back-on-u-s-patent-office-considering-imposing-annual-fee-based-on-assessed-value-tax-on-innovation-draws-strong-statement-from-semiconductor-industry-association"
+                }
+              ],
+              "type": "search_result_group"
+            }
+          ],
+          "search_source": "composer_auto",
+          "search_turns_count": 1,
+          "turn_exchange_id": "f26cfad1-92fb-407c-89b5-528d243b3cb3",
+          "web_search_excluded_hosts": [
+            "bps.openai.com",
+            "finance-index.openai.com",
+            "legal_index.openai.com"
+          ]
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "74cfd15e-1e1d-4584-be0f-2510a85b937b"
+    },
+    "a4bc9682-47e7-42f9-9a4e-b52f52fee726": {
+      "children": [
+        "ab2d6653-1948-48cf-aa19-bb1a55c82451"
+      ],
+      "id": "a4bc9682-47e7-42f9-9a4e-b52f52fee726",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "user"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok, with what you know of my project I'm build now, could I pattent this concept?"
+          ]
+        },
+        "create_time": 1768936870.118,
+        "end_turn": null,
+        "id": "a4bc9682-47e7-42f9-9a4e-b52f52fee726",
+        "metadata": {
+          "can_save": false,
+          "message_source": null,
+          "request_id": "bdedfd83-271e-4a93-888e-547d89b51964",
+          "turn_exchange_id": "88d2ba31-b3ba-44ae-8826-0ce6a8ba7c07"
+        },
+        "recipient": "all",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "0065343d-0097-4e1c-9ada-f1e6fe5174b7"
+    },
+    "ab2d6653-1948-48cf-aa19-bb1a55c82451": {
+      "children": [
+        "810073f3-2a4e-4f52-844d-aff624379aaf"
+      ],
+      "id": "ab2d6653-1948-48cf-aa19-bb1a55c82451",
+      "message": {
+        "author": {
+          "metadata": {},
+          "name": null,
+          "role": "assistant"
+        },
+        "channel": null,
+        "content": {
+          "content_type": "thoughts",
+          "source_analysis_msg_id": "6dd163de-894c-470d-8b10-861c075b874e",
+          "thoughts": [
+            {
+              "chunks": [
+                "Looking back at our past interactions"
+              ],
+              "content": "Looking back at our past interactions",
+              "finished": true,
+              "summary": "Remembering"
+            }
+          ]
+        },
+        "create_time": 1768936871.542775,
+        "end_turn": false,
+        "id": "ab2d6653-1948-48cf-aa19-bb1a55c82451",
+        "metadata": {
+          "can_save": false,
+          "citations": [],
+          "content_references": [],
+          "default_model_slug": "gpt-5-2",
+          "message_type": "next",
+          "model_slug": "gpt-5-2",
+          "model_switcher_deny": [],
+          "parent_id": "a4bc9682-47e7-42f9-9a4e-b52f52fee726",
+          "reasoning_status": "is_reasoning",
+          "request_id": "bdedfd83-271e-4a93-888e-547d89b51964",
+          "turn_exchange_id": "88d2ba31-b3ba-44ae-8826-0ce6a8ba7c07"
+        },
+        "recipient": "q7dr546",
+        "status": "finished_successfully",
+        "update_time": null,
+        "weight": 1
+      },
+      "parent": "a4bc9682-47e7-42f9-9a4e-b52f52fee726"
+    },
+    "client-created-root": {
+      "children": [
+        "0ea1f87f-7b68-4fd8-a9f4-1443beb71958"
+      ],
+      "id": "client-created-root",
+      "message": null,
+      "parent": null
+    }
+  },
+  "memory_scope": "global_enabled",
+  "moderation_results": [],
+  "owner": null,
+  "pinned_time": null,
+  "plugin_ids": null,
+  "safe_urls": [
+    "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/",
+    "https://arapackelaw.com/patents/how-much-does-a-patent-cost/?utm_source=chatgpt.com",
+    "https://en.wikipedia.org/wiki/Provisional_application",
+    "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html",
+    "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/?utm_source=chatgpt.com",
+    "https://arapackelaw.com/patents/how-much-does-a-patent-cost/",
+    "https://neustel.com/uspto-patent-fees/?utm_source=chatgpt.com",
+    "https://www.legalzoom.com/articles/how-much-does-a-patent-cost",
+    "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html?utm_source=chatgpt.com",
+    "https://www.richardspatentlaw.com/faq/how-much-does-a-patent-cost/",
+    "https://www.bitlaw.com/guidance/patent/what-does-a-patent-application-cost.html?utm_source=chatgpt.com",
+    "https://www.openai.com",
+    "https://www.legalzoom.com/articles/how-much-does-a-patent-cost?utm_source=chatgpt.com",
+    "https://docs.google.com/spreadsheets/d/1HmkfBJulhu50S6L9wuRsaVC9VL1LpbxpmgRzn33SxsQ/edit?gid=676408861#gid=676408861",
+    "https://en.wikipedia.org/wiki/Provisional_application?utm_source=chatgpt.com",
+    "https://www.chiacchioip.com/u-s-patent-and-trademark-office-fees-patent.html",
+    "https://patentfile.org/howmuchdoesitcosttopatentanidea/?utm_source=chatgpt.com",
+    "https://github.com/my_company/my-private-repo/blob/main/examples/README.md",
+    "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/",
+    "https://docs.google.com/document/d/1WF0NB9fnxhDPEi_arGSp18Kev9KXdoX-IePIE8KJgCQ/edit?tab=t.0#heading=h.e3mmf6q9l82j",
+    "https://www.notion.so/9162f50b62b080124ca4db47ba6f2e54",
+    "https://danielpatents.com/how-much-does-patent-submission-cost/",
+    "https://www.patenttrademarkblog.com/how-much-utility-patent-cost/?utm_source=chatgpt.com",
+    "https://docs.google.com/document/d/1WF0NB9fnxhDPEi_arGSp18Kev9KXdoX-IePIE8KJgCQ",
+    "https://github.com/some_company/some-private-repo/blob/main/examples/README.md",
+    "https://patentfile.org/howmuchdoesitcosttopatentanidea/",
+    "https://ipwatchdog.com/2015/04/04/the-cost-of-obtaining-a-patent-in-the-us/?utm_source=chatgpt.com",
+    "https://danielpatents.com/how-much-does-patent-submission-cost/?utm_source=chatgpt.com",
+    "https://chatgpt.com/apps",
+    "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/",
+    "https://neustel.com/uspto-patent-fees/",
+    "https://marketblast.com/marketing_%26_selling/how_much_does_it_cost_to_submit_a_patent/?utm_source=chatgpt.com"
+  ],
+  "sectioned_conversation": null,
+  "sugar_item_id": null,
+  "sugar_item_visible": false,
+  "title": "Patent Creation Costs US",
+  "update_time": 1769266789.540086,
+  "voice": null
+}

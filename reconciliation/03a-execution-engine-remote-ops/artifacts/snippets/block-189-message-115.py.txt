@@ -1,0 +1,6 @@
+_llama_proc = subprocess.Popen(
+    [...],
+    stdout=...,
+    stderr=...,
+    start_new_session=True,   # <-- ADD THIS
+)

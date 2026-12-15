@@ -1,0 +1,6 @@
+start_llama_server()
+try:
+    # call analyze.py / analyze_diagnostics here
+    ...
+finally:
+    stop_llama_server()

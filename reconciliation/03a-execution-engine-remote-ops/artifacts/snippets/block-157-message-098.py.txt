@@ -1,0 +1,3 @@
+Allowed capability_ids: ["BATTERY_STATUS","POWER_TUNING",...]
+Pick up to 3.
+Return {"fixes":[{"capability_id":"...","title":"...","rationale":"...","fix_class":"AUTO_SAFE"}]}

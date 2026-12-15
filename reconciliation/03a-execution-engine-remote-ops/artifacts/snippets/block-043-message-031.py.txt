@@ -1,0 +1,6 @@
+def _ssh_argv(target: str, argv: list[str]) -> list[str]:
+    # Remote execution uses a strict non-interactive SSH session.
+    # We still have to pass a single remote command string to ssh,
+    # but we *construct it safely* from argv (quoted).
+    remote = " ".join(shlex.quote(a) for a in argv)
+    return ["ssh", "-o", "BatchMode=yes", "-o", "StrictHostKeyChecking=yes", target, remote]

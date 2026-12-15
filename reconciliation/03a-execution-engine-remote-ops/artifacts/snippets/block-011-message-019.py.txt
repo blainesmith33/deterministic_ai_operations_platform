@@ -1,0 +1,8 @@
+def allow_command(cmd, is_remote, is_sudo):
+    if is_remote and "tar" in cmd:
+        return False
+    if "scp" in cmd:
+        return False
+    if "/home" in cmd:
+        return False
+    return True

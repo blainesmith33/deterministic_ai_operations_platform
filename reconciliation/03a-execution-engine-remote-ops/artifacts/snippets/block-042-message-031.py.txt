@@ -1,0 +1,6 @@
+if target:
+    printable = f"[{target}] " + " ".join(final_argv)
+    exec_argv = _ssh_argv(target, final_argv)   # NOTE: we change _ssh_argv in Step 4
+else:
+    printable = " ".join(final_argv)
+    exec_argv = final_argv

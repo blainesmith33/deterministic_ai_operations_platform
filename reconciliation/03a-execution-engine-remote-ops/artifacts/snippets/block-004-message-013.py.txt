@@ -1,0 +1,6 @@
+gate = authorize_plan(plan, capability_defs, cfg, approvals, created_utc=now_utc)
+log_event(policy=gate.plan_decision)
+for d in gate.step_decisions: log_event(policy=d)
+
+if not gate.allow:
+    raise RuntimeError(f"Policy denied plan: {gate.plan_decision.reason}")

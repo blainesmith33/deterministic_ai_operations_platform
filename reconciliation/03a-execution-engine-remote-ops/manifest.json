@@ -1,0 +1,2306 @@
+{
+  "conversation_id": "696d405d-d244-8333-9962-7d9394ddedf0",
+  "source_commit": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "source_markdown_blob": "24e81049a8ef809b2b83ea69d7ea02833996bba0",
+  "source_raw_blob": "b7e733264a52628582edc344c81eb4f613e18c78",
+  "nodes": 230,
+  "active": 228,
+  "visible_text_messages": 178,
+  "matched_visible_text_messages": 172,
+  "raw_only_visible_messages": [
+    {
+      "message": 157,
+      "id": "e91c5fa3-07db-4b58-ac49-397e387b3459",
+      "chars": 701
+    },
+    {
+      "message": 159,
+      "id": "0c60b994-3d5c-4207-9ee8-bea47ecbfc93",
+      "chars": 637
+    },
+    {
+      "message": 163,
+      "id": "e59f1551-abbc-475e-9fb8-4f0c930222a8",
+      "chars": 15585
+    },
+    {
+      "message": 166,
+      "id": "740ccb89-1e90-467a-9754-644c6a35f208",
+      "chars": 486
+    },
+    {
+      "message": 167,
+      "id": "05668f3c-04c0-4a11-96f8-14bcfdb8407d",
+      "chars": 525
+    },
+    {
+      "message": 169,
+      "id": "43817f79-e7b6-4ce4-8e6d-11f4005e2eb1",
+      "chars": 1747
+    }
+  ],
+  "raw_multimodal_leads": [
+    {
+      "id": "85645fcf-9de0-4d33-aebd-87d3f46f2d2a",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "ab72d5ea-05c1-45dc-98d0-a535ce916a86",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "20c57d46-a4c9-4851-8e6e-a07abcbf930e",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "ea676365-4b0b-4940-babf-488fa65354d4",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "db15923d-5eb8-4408-a95b-26643d2a4079",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "21a3b604-c3ad-4dc7-99b8-2a8ead2b357b",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 35,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "442a44a0-341e-43ac-90d6-a6500da4dc54",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "a29cb2e6-ed72-41db-a00c-5206b1317098",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "01763876-cc59-41f0-addb-8372ad6e9548",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "0e06af75-2605-48c8-9fd9-9527a8ac061a",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "e817e1ac-0c45-4401-93e8-2259014462e4",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "d0113e8a-23ca-4eda-93de-6b1aa8cca57c",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "95836218-3f8f-41df-8d50-462e575543fb",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    },
+    {
+      "id": "92247048-d32b-4a82-af00-20f253e0d692",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 0,
+      "contentType": "multimodal_text"
+    }
+  ],
+  "alternate_nodes": [
+    {
+      "id": "08e65551-b383-4371-8f0e-6f7b670919bd",
+      "r": "user",
+      "t": "text",
+      "recipient": "all",
+      "chars": 1
+    },
+    {
+      "id": "38b6b89e-dbef-4eb2-ba23-1b520e6226bf",
+      "r": "assistant",
+      "t": "text",
+      "recipient": "all",
+      "chars": 0
+    }
+  ],
+  "extraction": "Fenced code, significant scripts/patches and user source/terminal messages preserved; repeated exact payloads deduplicated with additional source pointers. Raw-only visible messages are indexed (full replacement recovered). Original raw and Markdown preserved. Some concrete remote target and SSH fingerprints redacted only in new copies; original exports remain unchanged.",
+  "redacted_artifact_count": 7,
+  "artifacts": [
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-001-message-009.py.txt",
+      "source_message_id": "4d30648b-d5a3-46bb-b8c8-5fb004b5ba98",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        734,
+        734
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 102,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/execution/schemas.py",
+      "source_message_id": "78f19453-571f-4afb-8ce0-dbcaccf26077",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        867,
+        1111
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "full proposed Pydantic schema",
+      "historical_path": "ai-agent/execution/schemas.py",
+      "characters": 6381,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/execution/policy_gate.py",
+      "source_message_id": "75cbe960-1ba6-4f29-903e-e85016e1ed31",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1172,
+        1517
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "full proposed formal policy gate",
+      "historical_path": "ai-agent/execution/policy_gate.py",
+      "characters": 11346,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-004-message-013.py.txt",
+      "source_message_id": "75cbe960-1ba6-4f29-903e-e85016e1ed31",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1527,
+        1532
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 263,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-005-message-015.py.txt",
+      "source_message_id": "0fb4e157-3d2f-427c-8094-aa15de2fb65c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1583,
+        1599
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 558,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-006-message-015.py.txt",
+      "source_message_id": "0fb4e157-3d2f-427c-8094-aa15de2fb65c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1619,
+        1621
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 93,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/execution/run_artifact.py",
+      "source_message_id": "444d24ea-da86-4e35-8499-48c828187911",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1684,
+        1714
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "proposed helper",
+      "historical_path": "ai-agent/execution/run_artifact.py",
+      "characters": 862,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-008-message-017.py.txt",
+      "source_message_id": "444d24ea-da86-4e35-8499-48c828187911",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1726,
+        1765
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1347,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-009-message-017.py.txt",
+      "source_message_id": "444d24ea-da86-4e35-8499-48c828187911",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1784,
+        1786
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 94,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-011-message-019.py.txt",
+      "source_message_id": "e4a3c9b2-b6be-46a5-9d3c-ab215a9ef481",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1865,
+        1872
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 201,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-012-message-019.py.txt",
+      "source_message_id": "e4a3c9b2-b6be-46a5-9d3c-ab215a9ef481",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1878,
+        1881
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 109,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-024-message-025.py.txt",
+      "source_message_id": "70896084-c11e-4599-bc3d-c5d6f1b21982",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2438,
+        2439
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 91,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-025-message-025.py.txt",
+      "source_message_id": "70896084-c11e-4599-bc3d-c5d6f1b21982",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2455,
+        2480
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1087,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-026-message-025.py.txt",
+      "source_message_id": "70896084-c11e-4599-bc3d-c5d6f1b21982",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2492,
+        2500
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 225,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-027-message-025.py.txt",
+      "source_message_id": "70896084-c11e-4599-bc3d-c5d6f1b21982",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2506,
+        2526
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 588,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/01-shell-removal.py",
+      "source_message_id": "a1079b89-85f9-43c6-b70a-c999dc915e84",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2805,
+        2965
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant complete first gate replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 5846,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-035-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3121,
+        3159
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1444,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-038-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3193,
+        3194
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 75,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-039-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3204,
+        3205
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 105,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-040-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3211,
+        3212
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 96,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-041-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3229,
+        3234
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 184,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-042-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3240,
+        3245
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 220,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-043-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3259,
+        3264
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 390,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-044-message-031.py.txt",
+      "source_message_id": "6d5a0d0b-99dd-4d0a-8605-9919431b659c",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3278,
+        3304
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1031,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/02-incomplete-replacement.py.txt",
+      "source_message_id": "116f70d6-0cae-4f98-9bab-eec4e92b9b6d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3337,
+        null
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant claimed whole replacement but short partial payload; do not promote",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 724,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/03-argv-transport.py",
+      "source_message_id": "2fae377c-b283-4fb0-8234-f91615544575",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3491,
+        3731
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full argv replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 8440,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/04-host-pin.py",
+      "source_message_id": "8ac71a14-016f-4a73-aac4-9a900612f2ce",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3812,
+        4142
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full pinning replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 11256,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/05-ssh-lockdown.py",
+      "source_message_id": "cceb85ef-1046-4e2b-9cb8-e6e476a288cc",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4435,
+        4766
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full SSH lockdown replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 11296,
+      "source_exact": true,
+      "redacted": false,
+      "additional_sources": [
+        {
+          "source_message_id": "4cea709a-e005-4f9f-9615-65c5f4745dd3",
+          "source_role": "user",
+          "source_markdown_lines": [
+            6408,
+            6739
+          ],
+          "raw_only": false
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/approval/01-approval.py",
+      "source_message_id": "9397d997-b5fc-4983-acb8-016cea67cc8b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5009,
+        5128
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant audit-grade approval replacement",
+      "historical_path": "ai-agent/execution/approval.py",
+      "characters": 3305,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/transcript/01-transcript.py",
+      "source_message_id": "9397d997-b5fc-4983-acb8-016cea67cc8b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5141,
+        5251
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant audit-grade transcript replacement",
+      "historical_path": "ai-agent/execution/transcript.py",
+      "characters": 4295,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/06-audit-approval.py",
+      "source_message_id": "9397d997-b5fc-4983-acb8-016cea67cc8b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5267,
+        5551
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full audit approval replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 10561,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/approval/02-approval.py",
+      "source_message_id": "a69cee70-c629-4698-9d84-6e6a716c8dff",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5717,
+        5870
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant step approval replacement",
+      "historical_path": "ai-agent/execution/approval.py",
+      "characters": 4025,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/transcript/02-transcript.py",
+      "source_message_id": "a69cee70-c629-4698-9d84-6e6a716c8dff",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5878,
+        6000
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant step transcript replacement",
+      "historical_path": "ai-agent/execution/transcript.py",
+      "characters": 4881,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/approval/03-approval.py",
+      "source_message_id": "569382d1-9ab0-4fa0-b587-ddc29f84c35f",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6120,
+        6263
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant clarified approval replacement",
+      "historical_path": "ai-agent/execution/approval.py",
+      "characters": 3887,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/transcript/03-transcript.py",
+      "source_message_id": "569382d1-9ab0-4fa0-b587-ddc29f84c35f",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6273,
+        6383
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant clarified transcript replacement",
+      "historical_path": "ai-agent/execution/transcript.py",
+      "characters": 4277,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/07-per-step-approval.py",
+      "source_message_id": "80db335b-8b9d-40e3-b4bb-29782a52ca70",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6761,
+        7168
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant step approval full replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 14534,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/08-configurable-step-approval.py",
+      "source_message_id": "2fd0ec29-1df2-44fd-8a21-e6c8d2228e3d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        7259,
+        7687
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant configurable step approval full replacement; user reported replaced",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 16063,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/09-capability-import-shim.py",
+      "source_message_id": "0eef3e54-08d0-49d3-863c-539d61c06333",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        7776,
+        8145
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant import-fix full replacement",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 14279,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/capabilities/resolver-replacement.py",
+      "source_message_id": "95726b46-edbe-4395-bb17-33854c1181ed",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        8724,
+        8882
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant registry-era resolver replacement",
+      "historical_path": "ai-agent/capabilities/resolver.py",
+      "characters": 5245,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-094-message-070.py.txt",
+      "source_message_id": "284c7038-74dc-4746-83f4-323edca3f289",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        8935,
+        8950
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 471,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-099-message-071.py.txt",
+      "source_message_id": "5ba2823f-d3bd-4872-8002-2817704b85b9",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9030,
+        9032
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 120,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-102-message-072.py.txt",
+      "source_message_id": "58f0b6f5-8b37-44f0-85ee-c5523d9af59d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9088,
+        9096
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 343,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-103-message-072.py.txt",
+      "source_message_id": "58f0b6f5-8b37-44f0-85ee-c5523d9af59d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9121,
+        9137
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 622,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-104-message-072.py.txt",
+      "source_message_id": "58f0b6f5-8b37-44f0-85ee-c5523d9af59d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9145,
+        9153
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 250,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-109-message-077.py.txt",
+      "source_message_id": "d02a82e2-34d1-425a-bb3d-595f488f9b38",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9390,
+        9454
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 2355,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-111-message-079.py.txt",
+      "source_message_id": "b7b1623d-9f04-4c49-8917-23c8b541021b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9530,
+        9548
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 730,
+      "source_exact": true,
+      "redacted": false,
+      "additional_sources": [
+        {
+          "source_message_id": "4650eebd-8af1-4747-9fc9-67abaef7d5b4",
+          "source_role": "assistant",
+          "source_markdown_lines": [
+            9634,
+            9652
+          ],
+          "raw_only": false
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-116-message-081.py.txt",
+      "source_message_id": "4650eebd-8af1-4747-9fc9-67abaef7d5b4",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9664,
+        9666
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 99,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-122-message-083.py.txt",
+      "source_message_id": "46ce417e-6633-443b-aaed-6577d96feee2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9749,
+        9755
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 268,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-128-message-087.py.txt",
+      "source_message_id": "75e10082-22ea-4481-a2c6-20593e955582",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        9979,
+        9995
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 619,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-130-message-089.py.txt",
+      "source_message_id": "1a820ae9-e589-4716-a986-184d8b047b9e",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10081,
+        10089
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 365,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-132-message-089.py.txt",
+      "source_message_id": "1a820ae9-e589-4716-a986-184d8b047b9e",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10102,
+        10104
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 132,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-134-message-089.py.txt",
+      "source_message_id": "1a820ae9-e589-4716-a986-184d8b047b9e",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10133,
+        10138
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 231,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-135-message-091.py.txt",
+      "source_message_id": "61c98977-7a80-4784-a681-8fccfe7fc370",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10196,
+        10207
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 412,
+      "source_exact": true,
+      "redacted": false,
+      "additional_sources": [
+        {
+          "source_message_id": "20b52cfc-987b-44e0-a3f6-327ec126155a",
+          "source_role": "assistant",
+          "source_markdown_lines": [
+            10348,
+            10359
+          ],
+          "raw_only": false
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-136-message-091.py.txt",
+      "source_message_id": "61c98977-7a80-4784-a681-8fccfe7fc370",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10217,
+        10218
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 151,
+      "source_exact": true,
+      "redacted": false,
+      "additional_sources": [
+        {
+          "source_message_id": "20b52cfc-987b-44e0-a3f6-327ec126155a",
+          "source_role": "assistant",
+          "source_markdown_lines": [
+            10394,
+            10395
+          ],
+          "raw_only": false
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-142-message-092.py.txt",
+      "source_message_id": "344dcbc0-2142-4b60-bc16-8866658fbb17",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10308,
+        10309
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 143,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-149-message-094.py.txt",
+      "source_message_id": "20b52cfc-987b-44e0-a3f6-327ec126155a",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10401,
+        10408
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 296,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-154-message-098.py.txt",
+      "source_message_id": "d790b933-1f59-49a8-b713-9e5a4ddaec09",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10581,
+        10583
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 185,
+      "source_exact": true,
+      "redacted": false,
+      "additional_sources": [
+        {
+          "source_message_id": "42ba4cf8-7b37-44f2-8029-db35f272c328",
+          "source_role": "assistant",
+          "source_markdown_lines": [
+            10691,
+            10693
+          ],
+          "raw_only": false
+        }
+      ]
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-156-message-098.py.txt",
+      "source_message_id": "d790b933-1f59-49a8-b713-9e5a4ddaec09",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10605,
+        10608
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 87,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-157-message-098.py.txt",
+      "source_message_id": "d790b933-1f59-49a8-b713-9e5a4ddaec09",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10616,
+        10618
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 174,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-162-message-102.py.txt",
+      "source_message_id": "79b5f446-5b78-4eb3-ad61-dee7b2933de2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10821,
+        10822
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 150,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-163-message-102.py.txt",
+      "source_message_id": "79b5f446-5b78-4eb3-ad61-dee7b2933de2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10828,
+        10831
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 207,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-164-message-102.py.txt",
+      "source_message_id": "79b5f446-5b78-4eb3-ad61-dee7b2933de2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10839,
+        10839
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 100,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-169-message-104.py.txt",
+      "source_message_id": "53544335-bad1-4910-89bf-3d907bae59a1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10914,
+        10915
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 142,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-170-message-104.py.txt",
+      "source_message_id": "53544335-bad1-4910-89bf-3d907bae59a1",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        10921,
+        10921
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 95,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-189-message-115.py.txt",
+      "source_message_id": "087e3aac-8574-4479-a988-5bebd3085a92",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11281,
+        11286
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 121,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-190-message-115.py.txt",
+      "source_message_id": "087e3aac-8574-4479-a988-5bebd3085a92",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11297,
+        11331
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 942,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-191-message-115.py.txt",
+      "source_message_id": "087e3aac-8574-4479-a988-5bebd3085a92",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11342,
+        11351
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 178,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-192-message-115.py.txt",
+      "source_message_id": "087e3aac-8574-4479-a988-5bebd3085a92",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11357,
+        11361
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 85,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-193-message-115.py.txt",
+      "source_message_id": "087e3aac-8574-4479-a988-5bebd3085a92",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11372,
+        11379
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 193,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-198-message-119.py.txt",
+      "source_message_id": "d1d2588a-581f-464a-b747-ed80ffadc621",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11488,
+        11525
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1072,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-199-message-119.py.txt",
+      "source_message_id": "d1d2588a-581f-464a-b747-ed80ffadc621",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11541,
+        11543
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 80,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-200-message-119.py.txt",
+      "source_message_id": "d1d2588a-581f-464a-b747-ed80ffadc621",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11549,
+        11554
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 115,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-201-message-119.py.txt",
+      "source_message_id": "d1d2588a-581f-464a-b747-ed80ffadc621",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11565,
+        11572
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 196,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-205-message-121.py.txt",
+      "source_message_id": "fc8be31b-cb4c-4fbb-a721-4a6c969fb68d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11623,
+        11659
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 1021,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-210-message-121.py.txt",
+      "source_message_id": "fc8be31b-cb4c-4fbb-a721-4a6c969fb68d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11703,
+        11704
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 79,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-211-message-121.py.txt",
+      "source_message_id": "fc8be31b-cb4c-4fbb-a721-4a6c969fb68d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        11710,
+        11714
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 121,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/agent/02-agent-lifecycle.py",
+      "source_message_id": "9e397606-3667-4d4e-9195-f8ebee9e70b7",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        12388,
+        12692
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full llama lifecycle replacement; user reported copied",
+      "historical_path": "ai-agent/agent.py",
+      "characters": 9160,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-234-message-145.py.txt",
+      "source_message_id": "87d8a3f8-181a-4b7d-9433-bebf14b084f6",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        13083,
+        13085
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 107,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-235-message-145.py.txt",
+      "source_message_id": "87d8a3f8-181a-4b7d-9433-bebf14b084f6",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        13091,
+        13094
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 146,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/diagnostics/02-collect-with-pin.py",
+      "source_message_id": "c8778032-6aa6-4e40-94bc-b458d5014879",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        13209,
+        13368
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant full pinned collector replacement",
+      "historical_path": "ai-agent/collect_diagnostics.py",
+      "characters": 5423,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/diagnostics/03-collect-with-timestamp.py",
+      "source_message_id": "1747a6f9-c759-4199-bb3e-2f1466924fb5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        13386,
+        13518
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "assistant timestamped collector replacement",
+      "historical_path": "ai-agent/collect_diagnostics.py",
+      "characters": 4483,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-253-message-153.py.txt",
+      "source_message_id": "ada1b305-e0c4-44c9-8533-e3557342f03d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        13666,
+        13667
+      ],
+      "raw_only": false,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 106,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/snippets/block-266-message-159.py.txt",
+      "source_message_id": "0c60b994-3d5c-4207-9ee8-bea47ecbfc93",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "fenced_payload",
+      "classification": "historical partial snippet/example/patch; do not execute as standalone",
+      "historical_path": null,
+      "characters": 112,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/10-host-pin-raw-only.py",
+      "source_message_id": "e59f1551-abbc-475e-9fb8-4f0c930222a8",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "fenced_payload",
+      "classification": "full raw-JSON-only assistant replacement, absent from Markdown; historical candidate",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 14382,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/design/run-artifact.md",
+      "source_message_id": "c63c1ab3-f577-419b-b1c9-a822329f75b5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        92,
+        188
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "proposal",
+      "historical_path": null,
+      "characters": 4371,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/design/remote-trust-exfiltration.md",
+      "source_message_id": "f3a3c9a8-3138-4ba4-8bea-a2474de7cd13",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        217,
+        420
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "proposal",
+      "historical_path": null,
+      "characters": 5075,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/design/remote-scope.md",
+      "source_message_id": "2b162fcf-f905-41a5-bbcb-d582905e25a8",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        469,
+        675
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "proposal",
+      "historical_path": null,
+      "characters": 4506,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/design/hardening-order.md",
+      "source_message_id": "4d30648b-d5a3-46bb-b8c8-5fb004b5ba98",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        683,
+        846
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "proposal",
+      "historical_path": null,
+      "characters": 3735,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/fixes-execution-choke-point.txt",
+      "source_message_id": "33897659-2a2c-458b-baf4-609a3daeec1d",
+      "source_role": "user",
+      "source_markdown_lines": [
+        2355,
+        2422
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user pasted source excerpt",
+      "historical_path": null,
+      "characters": 2293,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/00-user-original.py",
+      "source_message_id": "328e10e9-4e96-49bc-98d2-c36d8a63c9ee",
+      "source_role": "user",
+      "source_markdown_lines": [
+        2596,
+        2798
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual original source",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 6867,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/execution/safety-user-original.py",
+      "source_message_id": "4883808b-f22c-403b-9e8a-18d720560bc2",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3757,
+        3790
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual source",
+      "historical_path": "ai-agent/execution/safety.py",
+      "characters": 923,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/approval/00-approval-user.py",
+      "source_message_id": "bd403844-db3b-4f79-966c-454351141cba",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4873,
+        4989
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual original source",
+      "historical_path": "ai-agent/execution/approval.py",
+      "characters": 3431,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/transcript/00-transcript-user.py",
+      "source_message_id": "ce5b7a8d-98f0-45e2-8da5-46757f799471",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5619,
+        5698
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual original source",
+      "historical_path": "ai-agent/execution/transcript.py",
+      "characters": 2571,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/transcript-mislabeled-as-approval.txt",
+      "source_message_id": "1e5a184a-f10c-4eab-99e6-15dcbe109ba0",
+      "source_role": "user",
+      "source_markdown_lines": [
+        6014,
+        6093
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user labeled approval.py despite transcript code; preserve discrepancy",
+      "historical_path": null,
+      "characters": 2587,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/legacy-capability-import-failure.txt",
+      "source_message_id": "eebc5857-cda6-4d0c-9c30-fee0bde30fd8",
+      "source_role": "user",
+      "source_markdown_lines": [
+        7749,
+        7756
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 530,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/legacy-resolver-import-failure.txt",
+      "source_message_id": "f36b1974-ffcf-477d-a2f4-41a36544e87d",
+      "source_role": "user",
+      "source_markdown_lines": [
+        8162,
+        8171
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 694,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/fallback-location.txt",
+      "source_message_id": "2a3b8520-604c-4ffa-93c7-906a96c39fda",
+      "source_role": "user",
+      "source_markdown_lines": [
+        9222,
+        9235
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal grep",
+      "historical_path": null,
+      "characters": 999,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/analyze-initial-excerpt.txt",
+      "source_message_id": "b2ce3dd9-b86d-4253-9531-f5a0cd773c45",
+      "source_role": "user",
+      "source_markdown_lines": [
+        9256,
+        9377
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user terminal source excerpt",
+      "historical_path": null,
+      "characters": 3930,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llm-unavailable-first-run.txt",
+      "source_message_id": "ac6c9fb0-ad4c-4f4c-be7a-c32a51a97d52",
+      "source_role": "user",
+      "source_markdown_lines": [
+        9473,
+        9502
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 681,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llm-debug-terminal.txt",
+      "source_message_id": "7a63c4f5-0724-4403-881d-09a040304a75",
+      "source_role": "user",
+      "source_markdown_lines": [
+        9823,
+        9958
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 3849,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llm-context-error.txt",
+      "source_message_id": "42a26864-9cb9-4ac1-8bb5-561b8782799b",
+      "source_role": "user",
+      "source_markdown_lines": [
+        10022,
+        10054
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal error observed",
+      "historical_path": null,
+      "characters": 910,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llm-context-retry.txt",
+      "source_message_id": "570315dd-0f65-4558-ba89-4c86a1a78dd1",
+      "source_role": "user",
+      "source_markdown_lines": [
+        10149,
+        10181
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal error observed",
+      "historical_path": null,
+      "characters": 939,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/clipping-did-not-reach-prompt.txt",
+      "source_message_id": "cf11e725-c8d5-425f-8914-3332abe9a756",
+      "source_role": "user",
+      "source_markdown_lines": [
+        10492,
+        10556
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal retries",
+      "historical_path": null,
+      "characters": 1852,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/analyze-prompt-excerpt.txt",
+      "source_message_id": "db18e5d0-b6cb-48b8-950b-fe3607c6a006",
+      "source_role": "user",
+      "source_markdown_lines": [
+        10702,
+        10804
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user terminal source excerpt",
+      "historical_path": null,
+      "characters": 3643,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llama-manual-stop.txt",
+      "source_message_id": "22643401-24a9-479e-8902-a1bc5c4a90ac",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11191,
+        11194
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 148,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/agent-llama-locations.txt",
+      "source_message_id": "0916c999-4181-4170-ad70-77d61b694363",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11231,
+        11261
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal grep",
+      "historical_path": null,
+      "characters": 1497,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/user-popen-excerpt.py.txt",
+      "source_message_id": "bae9e419-817d-4dcf-b0eb-79007f6aa7ea",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11416,
+        11423
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user source excerpt",
+      "historical_path": null,
+      "characters": 184,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/user-stop-llama-excerpt.py.txt",
+      "source_message_id": "fcb9d1cd-c62a-44b5-b820-848f37a9de84",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11454,
+        11471
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user source excerpt",
+      "historical_path": null,
+      "characters": 440,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/analyze-invocation-location.txt",
+      "source_message_id": "d9012767-1629-4a7d-9f25-69da215ba905",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11767,
+        11769
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal grep",
+      "historical_path": null,
+      "characters": 147,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/analyze/user-current-analyze.py",
+      "source_message_id": "de8dcd91-c513-4661-9280-e10f6cc23a04",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11788,
+        12089
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual source",
+      "historical_path": "ai-agent/analyze.py",
+      "characters": 9942,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/agent/01-agent-user.py",
+      "source_message_id": "b5c8350e-fc51-46d9-97bf-7026a472fb98",
+      "source_role": "user",
+      "source_markdown_lines": [
+        12110,
+        12383
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual source",
+      "historical_path": "ai-agent/agent.py",
+      "characters": 8117,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llama-timeout-post-cleanup.txt",
+      "source_message_id": "93b3ba6b-833b-4cc8-b4c4-7acf73e0d70e",
+      "source_role": "user",
+      "source_markdown_lines": [
+        12736,
+        12768
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 710,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llama-no-server-post-run.txt",
+      "source_message_id": "229c29a6-e491-4bc0-8da4-1fceb3f6ea91",
+      "source_role": "user",
+      "source_markdown_lines": [
+        12785,
+        12789
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output",
+      "historical_path": null,
+      "characters": 161,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/design/execution-resumption.md",
+      "source_message_id": "f78e93e6-fa93-47df-aa95-251a146eed0e",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        12816,
+        12867
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "historical assistant assessment",
+      "historical_path": null,
+      "characters": 1599,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/known-host-fingerprints.txt",
+      "source_message_id": "12e292b5-90cd-495c-b57b-0e0071a164eb",
+      "source_role": "user",
+      "source_markdown_lines": [
+        12923,
+        12927
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output; host identity metadata redacted",
+      "historical_path": null,
+      "characters": 345,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/remote-collection-before-pin.txt",
+      "source_message_id": "6557e37b-0622-45ce-8026-433493266756",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13003,
+        13036
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output; personal target redacted",
+      "historical_path": null,
+      "characters": 795,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/diagnostics/01-collect-user.py",
+      "source_message_id": "0855f8fd-a09f-4266-9f2a-ae7567464bfb",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13152,
+        13199
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual source",
+      "historical_path": "ai-agent/collect_diagnostics.py",
+      "characters": 1971,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/timestamp-deprecation-warning.txt",
+      "source_message_id": "26693295-71f3-43bd-bfea-6e4d9d44c81c",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13594,
+        13624
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output; target redacted",
+      "historical_path": null,
+      "characters": 1161,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/timestamp-corrected.txt",
+      "source_message_id": "7800a0e2-7333-4076-ab7b-229e63bd4886",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13685,
+        13711
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output; target redacted",
+      "historical_path": null,
+      "characters": 719,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/raw-only/157-host-check-suspected-skipped.md",
+      "source_message_id": "e91c5fa3-07db-4b58-ac49-397e387b3459",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "message",
+      "classification": "raw-only assistant message; not proof of failure",
+      "historical_path": null,
+      "characters": 689,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/pin-environment-confirmation.txt",
+      "source_message_id": "427723a0-b23f-47eb-8794-3016b4c7e503",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13835,
+        13837
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "terminal output; fingerprint redacted",
+      "historical_path": null,
+      "characters": 126,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/raw-only/159-host-check-debug.md",
+      "source_message_id": "0c60b994-3d5c-4207-9ee8-bea47ecbfc93",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "message",
+      "classification": "raw-only assistant message; fingerprint redacted",
+      "historical_path": null,
+      "characters": 637,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/fixes/09a-user-current.py",
+      "source_message_id": "935bc7f8-1ad5-4496-ac52-7c7ca4d766c9",
+      "source_role": "user",
+      "source_markdown_lines": [
+        13871,
+        14242
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "user actual source snapshot",
+      "historical_path": "ai-agent/fixes.py",
+      "characters": 14302,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/raw-only/166-pin-test-interpretation.md",
+      "source_message_id": "740ccb89-1e90-467a-9754-644c6a35f208",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "message",
+      "classification": "raw-only assistant assertion; not pass evidence",
+      "historical_path": null,
+      "characters": 475,
+      "source_exact": false,
+      "redacted": true
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/raw-only/167-pin-mismatch-unresolved.md",
+      "source_message_id": "05668f3c-04c0-4a11-96f8-14bcfdb8407d",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "message",
+      "classification": "raw-only assistant assertion; test output not available",
+      "historical_path": null,
+      "characters": 525,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/raw-only/169-status-and-backlog.md",
+      "source_message_id": "43817f79-e7b6-4ce4-8e6d-11f4005e2eb1",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "raw_only": true,
+      "kind": "message",
+      "classification": "raw-only assistant assessment",
+      "historical_path": null,
+      "characters": 1747,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/handoff/continuity-intent.md",
+      "source_message_id": "8e571bba-99f4-4ad0-b88a-4bbcfd972d8e",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        14362,
+        14424
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "continuity design",
+      "historical_path": null,
+      "characters": 2019,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/handoff/3a-final-status-and-3b-queue.md",
+      "source_message_id": "8365e3aa-5ab3-4003-8536-3c34e0558c13",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        14461,
+        14542
+      ],
+      "raw_only": false,
+      "kind": "message",
+      "classification": "historical handoff outline; full block promised not emitted here",
+      "historical_path": null,
+      "characters": 3252,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/capabilities/registry-user.py",
+      "source_message_id": "adf10c23-0a09-4fba-8e16-11d459196cf6",
+      "source_role": "user",
+      "source_markdown_lines": [
+        8217,
+        8695
+      ],
+      "raw_only": false,
+      "kind": "message_excerpt",
+      "classification": "user-pasted registry source extracted between filename markers",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 11755,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/capabilities/resolver-user.py",
+      "source_message_id": "adf10c23-0a09-4fba-8e16-11d459196cf6",
+      "source_role": "user",
+      "source_markdown_lines": [
+        8217,
+        8695
+      ],
+      "raw_only": false,
+      "kind": "message_excerpt",
+      "classification": "user-pasted legacy resolver source",
+      "historical_path": "ai-agent/capabilities/resolver.py",
+      "characters": 3795,
+      "source_exact": true,
+      "redacted": false
+    },
+    {
+      "path": "reconciliation/03a-execution-engine-remote-ops/artifacts/evidence/llama-process-memory-excerpt.txt",
+      "source_message_id": "1c145f38-57c9-458b-8a79-64771be5457b",
+      "source_role": "user",
+      "source_markdown_lines": [
+        11083,
+        11104
+      ],
+      "raw_only": false,
+      "kind": "message_excerpt",
+      "classification": "terminal excerpt: only relevant process row collected; other process details omitted",
+      "historical_path": null,
+      "characters": 425,
+      "source_exact": true,
+      "redacted": false
+    }
+  ]
+}

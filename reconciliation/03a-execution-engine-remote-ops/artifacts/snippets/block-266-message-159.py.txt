@@ -1,0 +1,1 @@
+print(f"Checking remote identity for {TARGET} with expected fingerprint: {os.environ['TARGET_HOSTKEY_SHA256']}")

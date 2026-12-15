@@ -1,0 +1,18 @@
+def stop_llama_server() -> None:
+    """
+    Only stop the server if we started it in this run.
+    """
+    global _llama_proc, _started_llama_here
+    if not _started_llama_here or _llama_proc is None:
+        return
+    try:
+        _llama_proc.terminate()
+        _llama_proc.wait(timeout=5)
+    except Exception:
+        try:
+            _llama_proc.kill()
+        except Exception:
+            pass
+
+
+atexit.register(stop_llama_server)

@@ -1,0 +1,3 @@
+print(f"DEBUG: diag_chars={len(diagnostics_text)} max_chars={max_chars}")
+print(f"DEBUG: system_prompt_chars={len(system_prompt)}")
+print(f"DEBUG: user_prompt_chars={len(user_prompt)}")

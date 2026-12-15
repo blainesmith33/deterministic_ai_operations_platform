@@ -1,0 +1,14 @@
+(1)(deck@steamdeck ai-agent)$ grep -n "fallback" -n analyze.py | head -n 50
+21:def _safe_fallback(diagnostics_text: str) -> list[Fix]:
+23:    Safe fallback if LLM is unavailable or output is invalid.
+39:            rationale="Diagnostics indicate battery or power-related data (fallback matcher)",
+51:            rationale="System shows signs of power or thermal inefficiency (fallback matcher)",
+63:            rationale="Diagnostics indicate possible system or package corruption (fallback matcher)",
+73:            rationale="No known diagnostic patterns matched (fallback matcher)",
+118:    If the server is down or output is invalid -> safe fallback matcher.
+216:            return _safe_fallback(diagnostics_text)
+223:        fallback = _safe_fallback(diagnostics_text)
+224:        # If fallback already found actionable things, return them; otherwise include an error note.
+225:        if any(f.command != "NONE" for f in fallback):
+226:            return fallback
+(deck@steamdeck ai-agent)$ 

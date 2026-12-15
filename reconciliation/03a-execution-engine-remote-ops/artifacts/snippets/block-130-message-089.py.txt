@@ -1,0 +1,9 @@
+def _clip_text_for_ctx(text: str, *, max_chars: int = 6000) -> str:
+    """
+    Cheap context guardrail: limits input size so we don't exceed small n_ctx (e.g. 2048).
+    We keep the *end* because it often contains the most recent errors + battery info.
+    """
+    text = text.strip()
+    if len(text) <= max_chars:
+        return text
+    return text[-max_chars:]

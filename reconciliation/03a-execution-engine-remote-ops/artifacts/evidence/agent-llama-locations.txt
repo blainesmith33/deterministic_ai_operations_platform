@@ -1,0 +1,31 @@
+(deck@steamdeck ai-agent)$ grep -n "llama" -n agent.py | head -n 120
+24:# llama.cpp binaries (repo-local)
+25:LLAMA_BIN_DIR = os.path.join(HERE, "vendor", "llama.cpp", "build", "bin")
+26:DEFAULT_LLAMA_SERVER_BIN = os.path.join(LLAMA_BIN_DIR, "llama-server")
+29:# Config: local llama server
+42:    f"/tmp/llama-server-{os.getpid()}.log",
+45:_llama_proc = None
+46:_started_llama_here = False
+56:def llama_server_is_up() -> bool:
+64:def start_llama_server() -> None:
+66:    Start llama-server if it's not already running.
+69:    global _llama_proc, _started_llama_here
+71:    if llama_server_is_up():
+104:        _llama_proc = subprocess.Popen(
+112:        print(f"\nERROR: llama-server not found at: {LLAMA_SERVER_BIN}\n")
+116:    _started_llama_here = True
+121:        if llama_server_is_up():
+123:        if _llama_proc.poll() is not None:
+124:            print(f"\nERROR: llama-server exited early. Check:\n  {LLAMA_SERVER_LOG}\n")
+125:            raise RuntimeError("llama-server failed to start")
+128:    print(f"\nERROR: llama-server did not become ready. Check:\n  {LLAMA_SERVER_LOG}\n")
+129:    raise TimeoutError("llama-server startup timeout")
+132:def stop_llama_server() -> None:
+136:    global _llama_proc, _started_llama_here
+137:    if not _started_llama_here or _llama_proc is None:
+140:        _llama_proc.terminate()
+141:        _llama_proc.wait(timeout=5)
+144:            _llama_proc.kill()
+149:atexit.register(stop_llama_server)
+185:start_llama_server()
+(deck@steamdeck ai-agent)$ 

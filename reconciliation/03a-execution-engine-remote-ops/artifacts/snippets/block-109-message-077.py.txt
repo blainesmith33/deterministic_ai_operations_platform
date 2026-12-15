@@ -1,0 +1,65 @@
+def _safe_fallback(diagnostics_text: str) -> list[Fix]:
+    """
+    Safe fallback if LLM is unavailable or output is invalid.
+    Uses registry-era capability_id strings (from capability_registry.json),
+    not Enum values.
+    """
+    fixes: list[Fix] = []
+    fix_id = 1
+
+    text = diagnostics_text.lower()
+    valid_caps = set(_capability_values())
+
+    def _cap_or_none(cap_id: str) -> str:
+        # Fail-closed: if registry doesn't contain the capability, don't emit it.
+        return cap_id if cap_id in valid_caps else "NONE"
+
+    if any(keyword in text for keyword in [
+        "battery", "power_supply", "charge", "acpi", "upower", "energy", "capacity"
+    ]):
+        fixes.append(Fix(
+            id=fix_id,
+            title="Analyze battery and power health",
+            command=_cap_or_none("BATTERY_STATUS"),
+            fix_class=FixClass.AUTO_SAFE,
+            rationale="Diagnostics indicate battery or power-related data (fallback matcher)",
+        ))
+        fix_id += 1
+
+    if any(keyword in text for keyword in [
+        "thermal", "throttle", "cpu frequency", "governor", "power save", "power mode"
+    ]):
+        fixes.append(Fix(
+            id=fix_id,
+            title="Apply safe power management tuning",
+            command=_cap_or_none("POWER_TUNING"),
+            fix_class=FixClass.AUTO_SAFE,
+            rationale="System shows signs of power or thermal inefficiency (fallback matcher)",
+        ))
+        fix_id += 1
+
+    if any(keyword in text for keyword in [
+        "corrupt", "failed", "missing", "integrity", "fsck", "sfc", "dism", "package"
+    ]):
+        fixes.append(Fix(
+            id=fix_id,
+            title="Check system integrity",
+            command=_cap_or_none("SYSTEM_INTEGRITY"),
+            fix_class=FixClass.AUTO_DANGEROUS,
+            rationale="Diagnostics indicate possible system or package corruption (fallback matcher)",
+        ))
+        fix_id += 1
+
+    # Remove any NONE entries we accidentally produced due to missing registry IDs
+    fixes = [f for f in fixes if f.command != "NONE"]
+
+    if not fixes:
+        fixes.append(Fix(
+            id=1,
+            title="No automated fixes applicable",
+            command="NONE",
+            fix_class=FixClass.IGNORE,
+            rationale="No known diagnostic patterns matched (fallback matcher)",
+        ))
+
+    return fixes

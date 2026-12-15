@@ -1,0 +1,27 @@
+def _policy_allows(argv: list[str], use_sudo: bool, target: str | None) -> tuple[bool, str]:
+    banned_tools = {"tar", "rsync", "scp", "sftp", "dd", "nc", "netcat", "base64", "curl", "wget"}
+    banned_paths = {"/home", "/root", "/etc/shadow"}
+    banned_substrings = {".ssh/", "id_rsa", "id_ed25519"}
+
+    # tool check (argv[0] is the program)
+    prog = argv[0].split("/")[-1]
+    if prog in banned_tools:
+        return False, f"Blocked dangerous tool: {prog}"
+
+    # argument checks
+    for a in argv[1:]:
+        for p in banned_paths:
+            if a.startswith(p) or a == p:
+                return False, f"Blocked sensitive path access: {a}"
+        for s in banned_substrings:
+            if s in a:
+                return False, f"Blocked sensitive reference: {a}"
+
+    # block shells explicitly
+    if prog in {"bash", "sh"}:
+        return False, "Blocked shell execution"
+
+    if target and prog in {"scp", "rsync", "tar"}:
+        return False, "Blocked remote data exfiltration attempt"
+
+    return True, "Allowed"

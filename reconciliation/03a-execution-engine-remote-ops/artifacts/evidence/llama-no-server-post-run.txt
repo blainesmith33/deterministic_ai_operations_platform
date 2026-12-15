@@ -1,0 +1,5 @@
+(deck@steamdeck ai-agent)$ pgrep -a llama-server || echo "no llama-server running"
+no llama-server running
+(deck@steamdeck ai-agent)$ 
+
+thsi makes me feel better

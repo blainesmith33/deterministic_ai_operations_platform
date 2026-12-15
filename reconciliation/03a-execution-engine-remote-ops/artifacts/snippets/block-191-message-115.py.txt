@@ -1,0 +1,10 @@
+def main() -> None:
+    try:
+        # your existing flow
+        start_llama_server()
+        ...
+    finally:
+        stop_llama_server()
+
+if __name__ == "__main__":
+    main()

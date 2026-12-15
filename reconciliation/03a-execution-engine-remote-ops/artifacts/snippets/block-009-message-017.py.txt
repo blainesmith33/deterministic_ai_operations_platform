@@ -1,0 +1,3 @@
+print(gate.plan_decision.model_dump())
+for d in gate.step_decisions:
+    print(d.model_dump())

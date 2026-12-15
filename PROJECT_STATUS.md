@@ -8,7 +8,7 @@ The canonical repository contains README/project status documentation, 12 paired
 
 ## Reconciliation
 
-Baseline import: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1`. [Recovery checkpoint and division of labor](reconciliation/README.md). First-pass 3/12 conversations completed, 116 historical payloads preserved. 2a reported stdlib PASS/strict FAIL; 2b records seven inline-sudo migration changes and strict PASS, plus two reported plan materialization dry-run outputs. No independent runtime confirmation. Green-plan authorization divergence remains unresolved. Next: 3a — Execution Engine & Remote Ops. ChatGPT handles historical evidence recovery; Codex handles local inventory, integration and executable verification. Historical artifacts and proposed contracts are not automatically active.
+Baseline import: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1`. [Recovery checkpoint and division of labor](reconciliation/README.md). First-pass 4/12 conversations completed, 247 historical payloads preserved. 2b records strict PASS after migration and two historical dry-run plans; 3a includes a rogue raw-only fixes.py replacement, observed model cleanup after timeout, remote identity enforcement unresolved, and no independently verified runtime. Green-plan authorization divergence remains unresolved. Next: 3b — Execution Engine & Remote Ops. ChatGPT handles historical evidence recovery; Codex handles local inventory, integration and executable verification. Historical artifacts and proposed contracts are not automatically active.
 
 ## Next engineering work
 

@@ -1,0 +1,103 @@
+(2)(deck@steamdeck ai-agent)$ sed -n '120,220p' analyze.py
+    start = text.find("{")
+    end = text.rfind("}")
+    if start != -1 and end != -1 and end > start:
+        obj = json.loads(text[start:end + 1])
+        if isinstance(obj, dict):
+            return obj
+
+    raise ValueError("No valid JSON object found in model output")
+
+
+def _clip_text_for_ctx(text: str, *, max_chars: int = 6000) -> str:
+    """
+    Cheap context guardrail: limits input size so we don't exceed small n_ctx (e.g. 2048).
+    We keep the *end* because it often contains the most recent errors + battery info.
+    """
+    text = text.strip()
+    if len(text) <= max_chars:
+        return text
+    return text[-max_chars:]
+
+
+def analyze_diagnostics(diagnostics_text: str) -> list[Fix]:
+    """
+    Uses local llama.cpp server to propose capability-based fixes.
+    Never emits shell commands; only selects from Capability enum values.
+
+    If the server is down or output is invalid -> safe fallback matcher.
+    """
+    caps = _capability_values()
+    caps_set = set(caps)
+
+    system_prompt = (
+        "You are a cautious Linux diagnostic assistant embedded in a local-first repair tool. "
+        "You must ONLY propose actions by selecting from the allowed capability strings. "
+        "Never output shell commands, package installs, or destructive actions. "
+        "Return STRICT JSON only—no prose."
+    )
+
+    # Make the model’s job easy: pick from a menu, and keep output schema strict.
+    user_prompt = (
+        "Choose up to 5 next diagnostic actions based on the diagnostics text.\n\n"
+        f"Allowed capabilities (use EXACT strings or NONE): {caps}\n\n"
+        "Return STRICT JSON matching exactly:\n"
+        "{\n"
+        '  "fixes": [\n'
+        "    {\n"
+        '      "title": "short title",\n'
+        '      "capability": "EXACT capability string from allowed list, or NONE",\n'
+        '      "fix_class": "AUTO_SAFE|AUTO_DANGEROUS|MANUAL_ONLY|IGNORE",\n'
+        '      "rationale": "one concise sentence referencing diagnostics"\n'
+        "    }\n"
+        "  ]\n"
+        "}\n\n"
+        "Diagnostics:\n-----\n"
+        f"{diagnostics_text}\n"
+        "-----\n"
+    )
+
+    try:
+        resp = _post_json(
+            f"{LLAMA_SERVER_URL}/v1/chat/completions",
+            {
+                "model": LLAMA_MODEL,
+                "messages": [
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                "temperature": 0.2,
+                "max_tokens": 600,
+            },
+            timeout_s=90,
+        )
+
+        content = resp["choices"][0]["message"]["content"]
+        obj = _extract_json_object(content)
+
+        fixes_in = obj.get("fixes", [])
+        if not isinstance(fixes_in, list):
+            raise ValueError("JSON schema error: fixes is not a list")
+
+        fixes: list[Fix] = []
+        fix_id = 1
+
+        for item in fixes_in:
+            if not isinstance(item, dict):
+                continue
+
+            title = str(item.get("title", "")).strip() or "Suggested action"
+            capability = str(item.get("capability", "")).strip()
+            fix_class_s = str(item.get("fix_class", "IGNORE")).strip()
+            rationale = str(item.get("rationale", "")).strip() or "No rationale provided"
+
+            # Fix class validation
+            try:
+                fix_class = FixClass(fix_class_s)
+            except Exception:
+                fix_class = FixClass.IGNORE
+
+            # Capability validation
+            if capability == "NONE":
+                cmd = "NONE"
+(deck@steamdeck ai-agent)$ 

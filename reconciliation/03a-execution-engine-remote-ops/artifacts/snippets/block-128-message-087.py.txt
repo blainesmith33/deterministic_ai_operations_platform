@@ -1,0 +1,17 @@
+    except Exception as e:
+        # Make the real failure visible in console + logs
+        print(f"\nLLM ERROR (raw): {e}\n")
+
+        # Keep it safe and useful: try heuristic fallback first
+        fallback = _safe_fallback(diagnostics_text)
+        if any(f.command != "NONE" for f in fallback):
+            return fallback
+
+        # Otherwise return a single IGNORE fix that contains the full error
+        return [Fix(
+            id=1,
+            title="LLM unavailable; no automated fixes",
+            command="NONE",
+            fix_class=FixClass.IGNORE,
+            rationale=f"LLM error: {e}",
+        )]

@@ -1,0 +1,4 @@
+target = os.environ.get("TARGET", "").strip()
+if target:
+    transcript = ExecutionTranscript()
+    _verify_remote_host_pinned(target, transcript)

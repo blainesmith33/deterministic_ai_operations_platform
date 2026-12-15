@@ -1,0 +1,5 @@
+try:
+    start_llama_server()
+    # existing work...
+finally:
+    stop_llama_server()

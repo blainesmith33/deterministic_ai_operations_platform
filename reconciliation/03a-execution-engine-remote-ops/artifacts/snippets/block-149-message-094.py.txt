@@ -1,0 +1,8 @@
+def analyze_diagnostics(diagnostics_text: str) -> list[Fix]:
+    """
+    Uses local llama.cpp server...
+    """
+    caps = _capability_values()
+
+    max_chars = int(os.environ.get("AI_AGENT_MAX_DIAG_CHARS", "1500"))
+    diagnostics_text = _clip_text_for_ctx(diagnostics_text, max_chars=max_chars)

@@ -1,0 +1,1 @@
+    print(f"DEBUG: diag_chars={len(diagnostics_text)} max_chars={max_chars} caps_count={len(caps)}")

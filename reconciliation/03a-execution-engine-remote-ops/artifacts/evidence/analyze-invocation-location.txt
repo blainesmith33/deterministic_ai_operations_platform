@@ -1,0 +1,3 @@
+(deck@steamdeck ai-agent)$ grep -n "analyze.py" agent.py
+213:subprocess.run([sys.executable, "analyze.py"], check=True)
+(deck@steamdeck ai-agent)$ 

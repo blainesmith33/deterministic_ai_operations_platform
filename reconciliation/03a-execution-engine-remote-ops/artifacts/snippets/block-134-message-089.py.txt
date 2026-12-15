@@ -1,0 +1,6 @@
+def _clip_text_for_ctx(text: str, *, max_chars: int = 6000) -> str:
+    text = text.strip()
+    if len(text) <= max_chars:
+        return text
+    half = max_chars // 2
+    return text[:half] + "\n\n...[snip]...\n\n" + text[-half:]

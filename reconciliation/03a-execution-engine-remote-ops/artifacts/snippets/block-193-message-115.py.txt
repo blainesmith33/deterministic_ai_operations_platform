@@ -1,0 +1,8 @@
+import signal
+
+def _handle_signal(signum, frame):
+    stop_llama_server()
+    raise KeyboardInterrupt
+
+signal.signal(signal.SIGINT, _handle_signal)
+signal.signal(signal.SIGTERM, _handle_signal)

@@ -1,0 +1,2 @@
+label, command = _normalize_command_item(item)
+final_command = f"sudo {command}" if use_sudo else command

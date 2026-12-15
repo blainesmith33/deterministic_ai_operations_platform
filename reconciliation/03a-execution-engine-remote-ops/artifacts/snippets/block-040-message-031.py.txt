@@ -1,0 +1,2 @@
+label, argv = _normalize_command_item(item)
+final_argv = (["sudo"] + argv) if use_sudo else argv

@@ -1,0 +1,2 @@
+_, argv = _normalize_command_item(item)
+raw_commands.append(" ".join(argv))

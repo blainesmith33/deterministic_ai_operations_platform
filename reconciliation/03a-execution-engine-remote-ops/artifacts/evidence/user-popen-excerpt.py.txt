@@ -1,0 +1,8 @@
+    try:
+        _llama_proc = subprocess.Popen(
+            cmd,
+            stdout=log_f,
+            stderr=log_f,
+            start_new_session=True,
+            env=env,
+        )

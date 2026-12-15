@@ -1,0 +1,38 @@
+def stop_llama_server() -> None:
+    """
+    Only stop the server if we started it in this run.
+
+    Hardened:
+      - because we use start_new_session=True, llama-server is leader of its own
+        process group/session. We terminate the *group* to avoid orphaning.
+      - works even if llama-server spawns helpers.
+    """
+    global _llama_proc, _started_llama_here
+
+    if not _started_llama_here or _llama_proc is None:
+        return
+
+    try:
+        if _llama_proc.poll() is not None:
+            return
+
+        import os
+        import signal
+
+        # Terminate the whole process group
+        try:
+            os.killpg(_llama_proc.pid, signal.SIGTERM)
+        except ProcessLookupError:
+            return
+
+        try:
+            _llama_proc.wait(timeout=5)
+        except Exception:
+            # Force kill the whole group if it didn't exit
+            try:
+                os.killpg(_llama_proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+    finally:
+        _llama_proc = None
+        _started_llama_here = False

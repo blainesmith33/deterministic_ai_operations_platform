@@ -1,0 +1,4 @@
+if not allow_command(cmd, is_remote, is_sudo):
+    raise Exception("Blocked by policy")
+
+run_the_command(cmd)

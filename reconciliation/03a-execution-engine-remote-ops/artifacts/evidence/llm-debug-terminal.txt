@@ -1,0 +1,136 @@
+(deck@steamdeck ai-agent)$ STEP_APPROVAL=1 python agent.py --dry-run
+
+=== STEP 1: Collecting diagnostics ===
+
+Running uptime...
+Running memory...
+Running disk...
+Running cpu...
+Running top...
+Running errors...
+Running battery_upower...
+Running battery_acpi...
+Running power_supplies...
+Running battery_capacity...
+Running battery_status...
+Running battery_full_vs_design...
+Diagnostics collected into xps_diagnostics.txt
+
+=== STEP 2: Starting local model (if needed) ===
+
+
+=== STEP 3: Analyzing diagnostics ===
+
+AI is analyzing ⠋ [total 00:00]Wrote suggested_fixes.txt
+- LLM unavailable; no automated fixes: NONE (IGNORE)
+
+
+No fixes suggested. Exiting.
+
+(deck@steamdeck ai-agent)$ STEP_APPROVAL=1 python agent.py --dry-run
+
+=== STEP 1: Collecting diagnostics ===
+
+Running uptime...
+Running memory...
+Running disk...
+Running cpu...
+Running top...
+Running errors...
+Running battery_upower...
+Running battery_acpi...
+Running power_supplies...
+Running battery_capacity...
+Running battery_status...
+Running battery_full_vs_design...
+Diagnostics collected into xps_diagnostics.txt
+
+=== STEP 2: Starting local model (if needed) ===
+
+
+=== STEP 3: Analyzing diagnostics ===
+
+AI is analyzing ⠋ [total 00:00]Wrote suggested_fixes.txt
+- LLM unavailable; no automated fixes: NONE (IGNORE)
+
+
+No fixes suggested. Exiting.
+
+(deck@steamdeck ai-agent)$ grep -n "LLM HTTP" -n analyze.py
+104:        raise RuntimeError(f"LLM HTTP {e.code}: {body}")
+(deck@steamdeck ai-agent)$ grep -n "LLM unavailable" -n analyze.py
+246:            title="LLM unavailable; no automated fixes",
+(deck@steamdeck ai-agent)$ sed -n '200,280p' analyze.py
+
+            # Fix class validation
+            try:
+                fix_class = FixClass(fix_class_s)
+            except Exception:
+                fix_class = FixClass.IGNORE
+
+            # Capability validation
+            if capability == "NONE":
+                cmd = "NONE"
+            elif capability in caps_set:
+                cmd = capability
+            else:
+                # Skip invalid capability strings entirely
+                continue
+
+            # De-dupe repeated capabilities (common with small models)
+            if cmd != "NONE" and any(f.command == cmd for f in fixes):
+                continue
+
+            fixes.append(Fix(
+                id=fix_id,
+                title=title,
+                command=cmd,
+                fix_class=fix_class,
+                rationale=rationale,
+            ))
+            fix_id += 1
+
+            if len(fixes) >= 5:
+                break
+
+        if not fixes:
+            return _safe_fallback(diagnostics_text)
+
+        return fixes
+
+    except Exception as e:
+        # Keep it safe and observable: include a single IGNORE fix with the error type,
+        # then still fall back to heuristic matches so the tool remains useful.
+        fallback = _safe_fallback(diagnostics_text)
+        # If fallback already found actionable things, return them; otherwise include an error note.
+        if any(f.command != "NONE" for f in fallback):
+            return fallback
+        return [Fix(
+            id=1,
+            title="LLM unavailable; no automated fixes",
+            command="NONE",
+            fix_class=FixClass.IGNORE,
+            rationale=f"LLM error: {e.__class__.__name__}",
+        )]
+
+
+def main() -> None:
+    with open("xps_diagnostics.txt", "r", encoding="utf-8", errors="ignore") as f:
+        text = f.read()
+
+    fixes = analyze_diagnostics(text)
+
+    executable = [fx.command for fx in fixes if fx.command != "NONE"]
+
+    with open("suggested_fixes.txt", "w", encoding="utf-8") as f:
+        for cmd in executable:
+            f.write(cmd + "\n")
+
+    print("Wrote suggested_fixes.txt")
+    for fx in fixes:
+        print(f"- {fx.title}: {fx.command} ({fx.fix_class.value})")
+
+
+if __name__ == "__main__":
+    main()
+(deck@steamdeck ai-agent)$ 

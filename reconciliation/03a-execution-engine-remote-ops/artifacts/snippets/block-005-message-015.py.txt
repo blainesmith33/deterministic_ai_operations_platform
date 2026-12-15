@@ -1,0 +1,17 @@
+gate = authorize_plan(plan, capability_defs, cfg, approvals, created_utc=now_utc)
+
+artifact.log_policy(gate.plan_decision)
+for d in gate.step_decisions:
+    artifact.log_policy(d)
+
+if not gate.allow:
+    raise RuntimeError(gate.plan_decision.reason)
+
+# build a lookup for step_id -> decision
+step_allow = {d.step_id: d for d in gate.step_decisions}
+
+for step in plan.steps:
+    d = step_allow[step.step_id]
+    if not d.allow:
+        raise RuntimeError(f"Denied step {step.step_id}: {d.reason}")
+    execute_step(step)   # <-- the ONLY place commands happen

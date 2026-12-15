@@ -1,0 +1,21 @@
+allowed, reason = _policy_allows(final_command, use_sudo, target)
+
+if not allowed:
+    logger.emit(
+        "error",
+        {"command": printable, "message": f"POLICY BLOCK: {reason}"},
+    )
+    transcript.render_event(
+        {"event": "blocked", "command": printable, "reason": reason}
+    )
+    raise RuntimeError(f"Execution blocked by policy: {reason}")
+
+if dry_run:
+    result = "dry-run"
+else:
+    try:
+        if target:
+            subprocess.run(exec_argv, check=True)
+        else:
+            subprocess.run(final_command, shell=True, check=True)
+        result = "success"

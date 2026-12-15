@@ -1,0 +1,26 @@
+def _policy_allows(command: str, use_sudo: bool, target: str | None) -> tuple[bool, str]:
+    # Absolute kill list – never allowed
+    banned_tools = ["tar", "rsync", "scp", "sftp", "dd", "nc", "netcat", "base64", "curl", "wget"]
+    banned_paths = ["/home", "/root", ".ssh", "id_rsa", "id_ed25519", "/etc/shadow"]
+
+    for tool in banned_tools:
+        if tool in command:
+            return False, f"Blocked dangerous tool: {tool}"
+
+    for path in banned_paths:
+        if path in command:
+            return False, f"Blocked sensitive path access: {path}"
+
+    # No interactive shells ever
+    if "bash" in command or "sh " in command or "shell=True" in command:
+        return False, "Blocked shell execution"
+
+    # No sudo unless explicitly allowed earlier (you already check allow_sudo)
+    if use_sudo and "sudo" not in command:
+        pass  # already handled by your logic
+
+    # No remote file exfiltration tools
+    if target and any(x in command for x in ["scp", "rsync", "tar"]):
+        return False, "Blocked remote data exfiltration attempt"
+
+    return True, "Allowed"

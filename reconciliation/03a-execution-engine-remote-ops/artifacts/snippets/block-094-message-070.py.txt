@@ -1,0 +1,16 @@
+# -----------------------------
+# Backwards compatibility shim
+# -----------------------------
+# Older parts of the codebase still do:
+#   from capabilities.registry import Capability
+# and expect an object with a `.value` attribute.
+# We are now registry-json driven, but we keep this tiny type to avoid import breakage.
+
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Capability:
+    value: str
+
+    def __str__(self) -> str:
+        return self.value

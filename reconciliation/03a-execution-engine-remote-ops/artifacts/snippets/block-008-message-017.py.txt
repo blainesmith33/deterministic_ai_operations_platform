@@ -1,0 +1,40 @@
+from datetime import datetime, timezone
+from execution.run_artifact import RunArtifact
+from execution.schemas import ExecutionEvent, EventType
+from execution.policy_gate import authorize_plan
+
+def now_utc() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+def execute_plan(plan, capability_defs, cfg, approvals, run_dir):
+    artifact = RunArtifact(run_dir=run_dir)
+
+    gate = authorize_plan(plan, capability_defs, cfg, approvals, created_utc=now_utc())
+
+    # Log the plan-level decision
+    artifact.log_event(ExecutionEvent(
+        ts_utc=now_utc(),
+        run_id=plan.plan_id,               # or your run_id
+        event_type=EventType.POLICY_DECISION,
+        target=plan.target,
+        policy=gate.plan_decision,
+        message="Policy decision for PLAN",
+    ))
+
+    # Log per-step decisions
+    for d in gate.step_decisions:
+        artifact.log_event(ExecutionEvent(
+            ts_utc=now_utc(),
+            run_id=plan.plan_id,
+            event_type=EventType.POLICY_DECISION,
+            target=plan.target,
+            capability_id=d.capability_id,
+            step_id=d.step_id,
+            policy=d,
+            message="Policy decision for STEP",
+        ))
+
+    if not gate.allow:
+        raise RuntimeError(f"Policy denied plan: {gate.plan_decision.reason}")
+
+    # ...only after this do you execute commands...

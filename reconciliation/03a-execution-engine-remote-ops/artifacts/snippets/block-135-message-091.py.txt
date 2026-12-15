@@ -1,0 +1,12 @@
+def _clip_text_for_ctx(text: str, *, max_chars: int) -> str:
+    """
+    Context guardrail for small n_ctx models/servers.
+    Keeps head+tail so we retain both system summary and most recent errors.
+    """
+    text = text.strip()
+    if max_chars <= 0:
+        return ""
+    if len(text) <= max_chars:
+        return text
+    half = max_chars // 2
+    return text[:half] + "\n\n...[snip]...\n\n" + text[-half:]

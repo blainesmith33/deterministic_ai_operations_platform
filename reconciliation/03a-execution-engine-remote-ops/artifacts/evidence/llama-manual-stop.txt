@@ -1,0 +1,4 @@
+(deck@steamdeck ai-agent)$ ps -p 18728 || echo "llama-server stopped"
+    PID TTY          TIME CMD
+llama-server stopped
+(deck@steamdeck ai-agent)$ 

@@ -1,0 +1,21 @@
+import os
+import shlex
+import subprocess
+from typing import Iterable, Any
+
+from capabilities.registry import Capability
+from capabilities.resolver import resolve_capabilities
+from execution.safety import safety_check
+from execution.approval import prompt_approval, ApprovalDecision
+from execution.logger import RunLogger
+from execution.transcript import ExecutionTranscript
+
+
+def _policy_allows(argv: list[str], use_sudo: bool, target: str | None) -> tuple[bool, str]:
+    """
+    HARD GATE: if this returns (False, reason), nothing executes.
+
+    This is intentionally conservative.
+    Expand allow rules later; do not weaken casually.
+    """
+    banned_tools = {"tar", "rsync", "scp", "sftp", "dd", "nc", "netcat", "base

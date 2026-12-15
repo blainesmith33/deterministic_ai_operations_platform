@@ -1,0 +1,69 @@
+
+        if use_sudo and not allow_sudo:
+            transcript.write("status: blocked (sudo not allowed)")
+            logger.emit(
+                "error",
+                {
+                    "capability": capability.value,
+                    "message": "sudo requested but policy disallows allow_sudo",
+                },
+            )
+            continue
+
+        for item in commands:
+            label, command = _normalize_command_item(item)
+
+            if label:
+                print(f"\n>>> {label}")
+                transcript.write(f"step: {label}")
+
+            final_command = f"sudo {command}" if use_sudo else command
+
+            if target:
+                printable = f"[{target}] {final_command}"
+                exec_argv = _ssh_argv(target, final_command)
+            else:
+                printable = final_command
+                exec_argv = None
+
+            print(f">>> {printable}")
+
+            if dry_run:
+                result = "dry-run"
+            else:
+                try:
+                    if target:
+                        subprocess.run(exec_argv, check=True)
+                    else:
+                        subprocess.run(final_command, shell=True, check=True)
+                    result = "success"
+                except subprocess.CalledProcessError as e:
+                    logger.emit(
+                        "error",
+                        {"command": printable, "message": f"exit {e.returncode}"},
+                    )
+                    transcript.render_event(
+                        {"event": "error", "message": f"{printable} failed"}
+                    )
+                    raise
+
+            logger.emit(
+                "command",
+                {
+                    "command": printable,
+                    "sudo": use_sudo,
+                    "dry_run": dry_run,
+                    "result": result,
+                    "target": target or "local",
+                },
+            )
+            transcript.render_event(
+                {
+                    "event": "command",
+                    "command": printable,
+                    "sudo": use_sudo,
+                    "dry_run": dry_run,
+                    "result": result,
+                    "target": target or "local",
+                }
+            )

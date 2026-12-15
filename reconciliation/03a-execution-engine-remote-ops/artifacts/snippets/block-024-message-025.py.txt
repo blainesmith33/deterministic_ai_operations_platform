@@ -1,0 +1,2 @@
+subprocess.run(exec_argv, check=True)
+subprocess.run(final_command, shell=True, check=True)

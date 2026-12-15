@@ -1,0 +1,7 @@
+except Exception as e:
+    print(f"\nLLM ERROR (raw): {e}\n")
+    fallback = _safe_fallback(diagnostics_text)
+    if any(f.command != "NONE" for f in fallback):
+        return fallback
+    # Keep your existing "no automated fixes" fallback behavior
+    return fallback

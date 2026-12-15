@@ -1,0 +1,9 @@
+def _safe_fallback(diagnostics_text: str) -> list[dict]:
+    # Registry-era fallback: use capability_id strings
+    # Pick the safest, always-available capability you have.
+    return [
+        {
+            "capability_id": "BATTERY_STATUS",
+            "why": "Fallback: unable to query model; collect battery status first.",
+        }
+    ]

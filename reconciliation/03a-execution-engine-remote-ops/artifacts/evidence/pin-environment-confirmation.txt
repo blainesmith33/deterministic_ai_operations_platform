@@ -1,0 +1,3 @@
+(130)(deck@steamdeck ai-agent)$ echo $TARGET_HOSTKEY_SHA256
+SHA256:[REDACTED_HOST_KEY_FINGERPRINT]
+(deck@steamdeck ai-agent)$ 

@@ -17,8 +17,8 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | 1. Project Index | First-pass complete | [01-project-index](01-project-index/FINDINGS.md) |
 | 2a. Safety, Capabilities & Approval | First-pass complete | [02a-safety-capabilities-approval](02a-safety-capabilities-approval/FINDINGS.md) |
 | 2b. Safety, Capabilities & Approval | First-pass complete | [02b-safety-capabilities-approval](02b-safety-capabilities-approval/FINDINGS.md) |
-| 3a. Execution Engine & Remote Ops | Next | Pending |
-| 3b. Execution Engine & Remote Ops | Pending | Pending |
+| 3a. Execution Engine & Remote Ops | First-pass complete | [03a-execution-engine-remote-ops](03a-execution-engine-remote-ops/FINDINGS.md) |
+| 3b. Execution Engine & Remote Ops | Next | Pending |
 | 3c. Execution Engine & Remote Ops | Pending | Pending |
 | 4. Hardware & System Diagnostics | Pending | Pending |
 | 5. Local LLM & Reasoning | Pending | Pending |
@@ -27,4 +27,4 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | Ai Diagnostician Analysis | Pending | Pending |
 | Patent Creation Costs US | Pending (ancillary context) | Pending |
 
-3/12 first-pass conversations completed. 116 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: 3a.
+4/12 first-pass conversations completed. 247 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: 3b.

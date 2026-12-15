@@ -1,0 +1,1 @@
+def authorize_remote_execution(capability, target, command, policy, approvals) -> Allow | Deny(reason)

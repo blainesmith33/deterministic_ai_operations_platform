@@ -1,0 +1,6 @@
+if target:
+    printable = f"[{target}] {final_command}"
+    exec_argv = _ssh_argv(target, final_command)
+else:
+    printable = final_command
+    exec_argv = shlex.split(final_command)

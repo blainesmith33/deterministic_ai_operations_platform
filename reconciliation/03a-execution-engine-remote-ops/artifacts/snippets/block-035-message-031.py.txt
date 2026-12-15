@@ -1,0 +1,39 @@
+def _normalize_command_item(item: Any) -> tuple[str | None, list[str]]:
+    """
+    Accept either:
+      - "some command string"            -> will be split into argv
+      - {"label": "...", "cmd": "..."}   -> cmd will be split into argv
+      - {"label": "...", "argv": [...]}  -> argv used directly (preferred)
+
+    Returns: (label, argv)
+    """
+    def _clean_label(x: Any) -> str | None:
+        if isinstance(x, str) and x.strip():
+            return x.strip()
+        return None
+
+    if isinstance(item, str):
+        argv = shlex.split(item)
+        if not argv:
+            raise ValueError(f"Empty command string: {item!r}")
+        return None, argv
+
+    if isinstance(item, dict):
+        label = _clean_label(item.get("label"))
+
+        argv = item.get("argv")
+        if argv is not None:
+            if not isinstance(argv, list) or not all(isinstance(s, str) and s.strip() for s in argv):
+                raise ValueError(f"Invalid argv (must be list[str]): {item!r}")
+            return label, [s.strip() for s in argv]
+
+        cmd = item.get("cmd")
+        if isinstance(cmd, str) and cmd.strip():
+            argv = shlex.split(cmd)
+            if not argv:
+                raise ValueError(f"Empty cmd after split: {item!r}")
+            return label, argv
+
+        raise ValueError(f"Invalid command item (missing cmd/argv): {item!r}")
+
+    raise ValueError(f"Invalid command item type: {type(item).__name__}: {item!r}")

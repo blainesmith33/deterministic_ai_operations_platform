@@ -1,0 +1,1 @@
+how much does it cost in the US to create something and pattent it?

@@ -1,0 +1,7 @@
+I found prior conversation notes (timestamped **2026-01-18T14:38:24.642869-07:00**) that are directly relevant to patentability review of your project:
+
+You defined an **AI Diagnostician / Linux diagnostic & repair agent** product with three tightly linked components: a deterministic **Technician Transcript** and a redacted **Client Report**, plus a **local web dashboard (control plane)**. The Technician Transcript is evidence-first and reproducible: run metadata, capability timeline, evidence registry, reasoning graph, execution steps, verification, appendices, and an append-only `events.jsonl`. The Client Report is plain-language and redacted per rules (serials, usernames, paths, IPs hashed/omitted). Optional attachments support technicians (evidence bundle zip).
+
+Operationally, the dashboard enforces a **capability approval ritual**: a SHA-256 hash of canonical capability JSON is bound to an approval record (“no hash, no execute”), with typed confirmations for high-risk actions and risk color coding (green/yellow/red). Architecture notes: backend (FastAPI/Flask), execution engine, inference server (llama.cpp), run artifact folders storing all trace data. APIs cover runs, evidence, analysis, capabilities, approvals, execution, event streaming, and report generation. Redaction and dual (technician vs client) views are enforced by the backend. Versioning and signing for schemas/reports were specified.
+
+No other relevant past-chat content was found.

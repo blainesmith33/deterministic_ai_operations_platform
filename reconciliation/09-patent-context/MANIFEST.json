@@ -1,0 +1,73 @@
+{
+  "conversation": "Patent Creation Costs US",
+  "conversation_id": "696fd42f-33cc-8331-9ce0-e1a3375fe296",
+  "source_markdown": "exported chats/Patent Creation Costs US_696fd42f-33cc-8331-9ce0-e1a3375fe296.md",
+  "source_markdown_blob": "b31d82bfb6d86c48802d35ba63ba38ef40b258d3",
+  "source_raw_json": "exported chats/Patent Creation Costs US_696fd42f-33cc-8331-9ce0-e1a3375fe296.raw.json",
+  "source_raw_blob": "551525619267872912f9a674e9e3b8cef9ef092e",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "Reviewed four active visible messages, one incomplete alternate user message and project-specific raw context-search tool result. The original cost response includes historical citation markers not independently recoverable here. Retained as ancillary historical IP discussion, not as legal advice, a patent application, a validated novelty opinion or a technical implementation.",
+  "graph": {
+    "nodes": 12,
+    "active": 10,
+    "visible": 4,
+    "matched": 3,
+    "raw_only": 1,
+    "alternate_visible": 2
+  },
+  "payload_count": 5,
+  "entries": [
+    {
+      "path": "messages/000-user.md",
+      "kind": "historical-message",
+      "source_message_id": "0ea1f87f-7b68-4fd8-a9f4-1443beb71958",
+      "source_markdown_lines": [
+        12,
+        12
+      ],
+      "role": "user",
+      "characters": 67
+    },
+    {
+      "path": "messages/001-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "0065343d-0097-4e1c-9ada-f1e6fe5174b7",
+      "source_markdown_lines": [
+        null,
+        null
+      ],
+      "role": "assistant",
+      "characters": 4117
+    },
+    {
+      "path": "messages/002-user.md",
+      "kind": "historical-message",
+      "source_message_id": "a4bc9682-47e7-42f9-9a4e-b52f52fee726",
+      "source_markdown_lines": [
+        16,
+        16
+      ],
+      "role": "user",
+      "characters": 81
+    },
+    {
+      "path": "messages/003-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "4f1fb309-bfe6-4003-aa5a-cc991b713bc7",
+      "source_markdown_lines": [
+        20,
+        208
+      ],
+      "role": "assistant",
+      "characters": 5532
+    },
+    {
+      "path": "raw-tool/project-context-summary.md",
+      "kind": "historical-tool-result",
+      "source_message_id": "810073f3-2a4e-4f52-844d-aff624379aaf",
+      "role": "tool",
+      "scope": "project-specific prior-chat summary (secondary evidence)",
+      "characters": 1472
+    }
+  ]
+}

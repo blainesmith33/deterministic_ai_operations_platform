@@ -25,6 +25,6 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | 6. UX, Workflow & Professional Use | First-pass complete | [06-ux-workflow-professional-use](06-ux-workflow-professional-use/FINDINGS.md) |
 | 7. Knowledge Base & Learning | First-pass complete | [07-knowledge-base-learning](07-knowledge-base-learning/FINDINGS.md) |
 | Ai Diagnostician Analysis | First-pass complete | [08-ai-diagnostician-analysis](08-ai-diagnostician-analysis/FINDINGS.md) |
-| Patent Creation Costs US | Next | Pending |
+| Patent Creation Costs US | First-pass complete | [09-patent-context](09-patent-context/FINDINGS.md) |
 
-11/12 first-pass conversations completed. 565 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. Next: Patent Creation Costs US.
+12/12 first-pass conversations completed. 570 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. First-pass complete.

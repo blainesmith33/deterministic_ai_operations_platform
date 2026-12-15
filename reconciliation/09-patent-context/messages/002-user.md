@@ -1,0 +1,1 @@
+ok, with what you know of my project I'm build now, could I pattent this concept?

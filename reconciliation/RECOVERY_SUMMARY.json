@@ -1,0 +1,108 @@
+{
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "conversation_recovery_head": "4aa9a8a7f69fdd4b63d7dbb2c7a6d7a189ea6d59",
+  "conversation_pairs": 12,
+  "original_blobs_verified_unchanged": 24,
+  "payload_count": 570,
+  "counts_verified_by_manifest_readback": true,
+  "local_runtime_verified": false,
+  "broader_DAIOP_corpus_included": false,
+  "packets": [
+    {
+      "slug": "01-project-index",
+      "manifest": "manifest.json",
+      "count": 21,
+      "conversation_id": "696d35a6-8f34-832c-8736-988423ecbb5c",
+      "source_markdown_blob": "c6665334ffc01299d354ba7c7f8a28ea111dc9a0",
+      "source_raw_blob": "64296dbca6a2dedd21e202cc24f86daebb9cf06b"
+    },
+    {
+      "slug": "02a-safety-capabilities-approval",
+      "manifest": "manifest.json",
+      "count": 52,
+      "conversation_id": "696d3fb0-3ff0-8333-8992-76a8f374142a",
+      "source_markdown_blob": "2beb08105b4352f411fce93f2c60397200ccc18a",
+      "source_raw_blob": "a4ccc79d580206b6e3789efde42dd9f925f43ca0"
+    },
+    {
+      "slug": "02b-safety-capabilities-approval",
+      "manifest": "manifest.json",
+      "count": 43,
+      "conversation_id": "697e10ab-32f8-8326-910d-1162965aeeb7",
+      "source_markdown_blob": "a8c763954e3af788c2f5fcc94bb5c5abc82b0989",
+      "source_raw_blob": "cc6fcd48b93c9f88c78fc9a5c7305233d24b6555"
+    },
+    {
+      "slug": "03a-execution-engine-remote-ops",
+      "manifest": "manifest.json",
+      "count": 131,
+      "conversation_id": "696d405d-d244-8333-9962-7d9394ddedf0",
+      "source_markdown_blob": "24e81049a8ef809b2b83ea69d7ea02833996bba0",
+      "source_raw_blob": "b7e733264a52628582edc344c81eb4f613e18c78"
+    },
+    {
+      "slug": "03b-execution-engine-remote-ops",
+      "manifest": "manifest.json",
+      "count": 228,
+      "conversation_id": "696fbdd7-6bb8-8325-9062-fca2eb0dcb77",
+      "source_markdown_blob": "a691b11fe05b9b93bf5651c8baf1703cfa19c9ef",
+      "source_raw_blob": "7bd11d719fd495df2073de5e4fdc21efd8b83f4a"
+    },
+    {
+      "slug": "03c-execution-engine-remote-ops",
+      "manifest": "MANIFEST.json",
+      "count": 35,
+      "conversation_id": "69740423-0510-8328-9c17-bb32940ad955",
+      "source_markdown_blob": "b1420bee2bf82b2ed6016516825b3f451deaa79e",
+      "source_raw_blob": "0a73786af064452630f3e01f7136d57d90fa4d04"
+    },
+    {
+      "slug": "04-hardware-system-diagnostics",
+      "manifest": "MANIFEST.json",
+      "count": 19,
+      "conversation_id": "696d4160-c1f0-832a-ae98-2ed44eff52b8",
+      "source_markdown_blob": "a317368b0cb9172da7b95b1283f334cc5bb1d75e",
+      "source_raw_blob": "4fdc555982f47c0199d87fddd9d83b303bb23f97"
+    },
+    {
+      "slug": "05-local-llm-reasoning",
+      "manifest": "MANIFEST.json",
+      "count": 5,
+      "conversation_id": "696d3ec7-5740-8330-80cf-9c9b0e932c7f",
+      "source_markdown_blob": "1f46c1f72a518351e464cea58ebe361ac26643ba",
+      "source_raw_blob": "40415e4b635d549c93bfb43c4957ad214423decd"
+    },
+    {
+      "slug": "06-ux-workflow-professional-use",
+      "manifest": "MANIFEST.json",
+      "count": 8,
+      "conversation_id": "696d420f-7748-832f-adf7-3c2a36743274",
+      "source_markdown_blob": "011518399859bb44b1d00b31cd57272b51ee8016",
+      "source_raw_blob": "b3969c5505943ce53025258ac240029e44493f32"
+    },
+    {
+      "slug": "07-knowledge-base-learning",
+      "manifest": "MANIFEST.json",
+      "count": 4,
+      "conversation_id": "696d42b6-349c-8329-aa8c-933a646e399d",
+      "source_markdown_blob": "20ecdb8a8f69fa364d711d439c727a7805e23b38",
+      "source_raw_blob": "9b4f575b9ff022f0463923ea166b95e74ab336cf"
+    },
+    {
+      "slug": "08-ai-diagnostician-analysis",
+      "manifest": "MANIFEST.json",
+      "count": 19,
+      "conversation_id": "6a6e6270-4728-83e8-b638-d1489bee77f5",
+      "source_markdown_blob": "f32a6d7b1ab49fa44b1999ec94df91f0dfaa8fbd",
+      "source_raw_blob": "39fa45f38fbef9a9c175b62d9b36a454d0abccbf"
+    },
+    {
+      "slug": "09-patent-context",
+      "manifest": "MANIFEST.json",
+      "count": 5,
+      "conversation_id": "696fd42f-33cc-8331-9ce0-e1a3375fe296",
+      "source_markdown_blob": "b31d82bfb6d86c48802d35ba63ba38ef40b258d3",
+      "source_raw_blob": "551525619267872912f9a674e9e3b8cef9ef092e"
+    }
+  ]
+}

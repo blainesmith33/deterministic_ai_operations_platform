@@ -6,7 +6,7 @@ It is designed to let AI observe systems, interpret evidence, and propose action
 
 > **AI proposes. Humans authorize. Governance executes.**
 
-> **Canonical repository status (2026-12-15):** This branch contains project documentation, 12 paired historical Markdown/raw JSON exports, and incremental [historical reconciliation evidence](reconciliation/README.md). Implementation and validation claims below refer to historical project work; source and test evidence have not yet been consolidated into the active runtime. Historical artifact recovery is tracked separately from runtime verification.
+> **Canonical repository status (2026-12-15):** Historical first-pass recovery of the 12 supplied Ai Diagnostician conversation pairs is complete: 570 archival payloads with source manifests and findings. All 24 original export blob IDs are unchanged. [Recovery register](reconciliation/README.md) · [Codex engineering handoff](reconciliation/CODEX_HANDOFF.md) · [Project status](PROJECT_STATUS.md). Recovered artifacts are evidence, not the active runtime. The separate broader DAIOP project corpus remains to be incorporated; no current integrated execution or test result is certified.
 
 ## Project status
 
@@ -31,7 +31,7 @@ An ordinary AI-assisted operations workflow may allow a model to:
 
 DAIOP addresses this problem by placing deterministic operational controls around probabilistic AI reasoning.
 
-The model may analyze and recommend. It may not independently invent and execute arbitrary operations. Every consequential action must be represented by a registered capability, evaluated by policy, explicitly authorized when required, executed through a controlled boundary, and recorded as part of an auditable run.
+The model may analyze and recommend. It may not independently invent and execute arbitrary operations. Every consequential action must be represented by a registered capability, evaluated by policy, explicitly authorized by a human under the owner's original all-action approval requirement, executed through a controlled boundary, and recorded as part of an auditable run.
 
 ## Core principles
 
@@ -86,7 +86,7 @@ The model requests a capability with structured parameters. The platform determi
 
 ### Applies policy and approval gates
 
-Before execution, the proposed plan is evaluated against applicable policy. Operations that require human approval cannot proceed until authorization is explicitly attached to the governed plan.
+Before execution, the proposed plan is evaluated against applicable policy. The original owner requirements specify human approval for every action and multiple approval methods/approvers for red-risk actions. Later draft artifacts conflict with those requirements; the recovery does not adopt the weaker drafts. Authorization must attach to the exact governed plan and remain valid at execution.
 
 ### Executes deterministic operations
 
@@ -131,7 +131,7 @@ The model may reason probabilistically. The operational system surrounding it mu
 
 ## Architecture
 
-DAIOP is organized into eleven governed subsystems:
+The broader DAIOP architecture identifies eleven governed subsystems. The maturity labels below describe historical design and reported prototype progress, not verified capabilities of this checkout:
 
 | Subsystem | Responsibility | Current maturity |
 |---|---|---|
@@ -197,7 +197,9 @@ The project originated in a local AI-assisted diagnostics workflow that demonstr
 6. execute in dry-run or explicitly authorized modes;
 7. preserve logs and transcripts.
 
-That prototype proved the central concept, but DAIOP has evolved beyond a single diagnostic or computer-repair application. The platform is intended to provide reusable governed operations infrastructure for technical systems in which AI recommendations may lead to consequential changes.
+That prototype demonstrated portions of the central concept, but DAIOP has evolved beyond a single diagnostic or computer-repair application. The platform is intended to provide reusable governed operations infrastructure for technical systems in which AI recommendations may lead to consequential changes.
+
+The original Ai Diagnostician project is the diagnostic reference application and implementation lineage; DAIOP is the reusable platform. The historical analysis records the owner's intent to migrate both together. Intermediate DAIDP, DAIRP and GAOI names are retained in archival evidence rather than treated as separate active products.
 
 ## Intended use cases
 

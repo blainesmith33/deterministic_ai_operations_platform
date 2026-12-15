@@ -28,3 +28,7 @@ Baseline: `13fc48a12dd53ad21eee11503f1c0bde2e985bc1` (24 exported files, 12 conv
 | Patent Creation Costs US | First-pass complete | [09-patent-context](09-patent-context/FINDINGS.md) |
 
 12/12 first-pass conversations completed. 570 standalone historical payloads preserved with manifests; source/runtime validation not independently performed. First-pass complete.
+
+## Consolidated handoff
+
+[CODEX_HANDOFF.md](CODEX_HANDOFF.md) contains prioritized local recovery and validation tasks, conflict register, manifest links, privacy handling and the missing broader DAIOP corpus boundary. [RECOVERY_SUMMARY.json](RECOVERY_SUMMARY.json) records the verified manifest entry counts and baseline source blob comparison. All 24 original export blob IDs matched the baseline. No local runtime validation performed.

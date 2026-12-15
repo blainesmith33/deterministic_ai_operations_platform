@@ -1,0 +1,394 @@
+{
+  "conversation": "3c. Execution Engine & Remote Ops",
+  "conversation_id": "69740423-0510-8328-9c17-bb32940ad955",
+  "source_markdown": "exported chats/3c. Execution Engine & Remote Ops_69740423-0510-8328-9c17-bb32940ad955.md",
+  "source_markdown_blob": "b1420bee2bf82b2ed6016516825b3f451deaa79e",
+  "source_raw_json": "exported chats/3c. Execution Engine & Remote Ops_69740423-0510-8328-9c17-bb32940ad955.raw.json",
+  "source_raw_blob": "0a73786af064452630f3e01f7136d57d90fa4d04",
+  "baseline": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "scope": "Reviewed all 18 active visible messages and four alternate visible messages against the paired raw graph. Recovered the substantive handoffs, terminal outputs and proposed commands; no new application source implementation exists in this conversation. Historical privileged commands are evidence only, not a current runbook.",
+  "graph": {
+    "nodes": 23,
+    "active": 19,
+    "visible": 18,
+    "matched": 18,
+    "raw_only": 0,
+    "alternate_visible": 4
+  },
+  "payload_count": 35,
+  "entries": [
+    {
+      "path": "messages/000-user.md",
+      "kind": "historical-message",
+      "source_message_id": "2916a110-51f6-4d07-8fc0-d80211244f18",
+      "source_markdown_lines": [
+        12,
+        168
+      ],
+      "role": "user",
+      "characters": 3144
+    },
+    {
+      "path": "messages/001-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "424486e1-4151-499a-9198-f760e101a85f",
+      "source_markdown_lines": [
+        172,
+        248
+      ],
+      "role": "assistant",
+      "characters": 2272
+    },
+    {
+      "path": "messages/005-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "52a86068-b9d9-40f8-b45d-ba632df22b88",
+      "source_markdown_lines": [
+        324,
+        353
+      ],
+      "role": "assistant",
+      "characters": 494
+    },
+    {
+      "path": "messages/006-user.md",
+      "kind": "historical-message",
+      "source_message_id": "6980936c-e212-4a87-adf2-a08ca0a8e91e",
+      "source_markdown_lines": [
+        357,
+        363
+      ],
+      "role": "user",
+      "characters": 228
+    },
+    {
+      "path": "messages/007-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "149a29be-67e0-4c20-b599-391acfbc2f18",
+      "source_markdown_lines": [
+        367,
+        386
+      ],
+      "role": "assistant",
+      "characters": 371
+    },
+    {
+      "path": "messages/008-user.md",
+      "kind": "historical-message",
+      "source_message_id": "8fa9000f-caf1-44de-bb23-637c8b352f1b",
+      "source_markdown_lines": [
+        390,
+        396
+      ],
+      "role": "user",
+      "characters": 297
+    },
+    {
+      "path": "messages/009-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "5a11a19d-4900-4d5f-b120-47feb88beee6",
+      "source_markdown_lines": [
+        400,
+        431
+      ],
+      "role": "assistant",
+      "characters": 573
+    },
+    {
+      "path": "messages/010-user.md",
+      "kind": "historical-message",
+      "source_message_id": "0c910739-beea-4b3f-9bd3-b83f80c8c886",
+      "source_markdown_lines": [
+        435,
+        440
+      ],
+      "role": "user",
+      "characters": 231
+    },
+    {
+      "path": "messages/011-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "660e2eaf-adc4-4027-bab9-c44f65f91901",
+      "source_markdown_lines": [
+        444,
+        473
+      ],
+      "role": "assistant",
+      "characters": 605
+    },
+    {
+      "path": "messages/012-user.md",
+      "kind": "historical-message",
+      "source_message_id": "ebc9314d-5cb5-4a80-a0c9-781a08601613",
+      "source_markdown_lines": [
+        477,
+        501
+      ],
+      "role": "user",
+      "characters": 2042
+    },
+    {
+      "path": "messages/013-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "ac16fd53-7b12-496d-ac6d-60fc0a8b0526",
+      "source_markdown_lines": [
+        505,
+        530
+      ],
+      "role": "assistant",
+      "characters": 577
+    },
+    {
+      "path": "messages/014-user.md",
+      "kind": "historical-message",
+      "source_message_id": "2ed0545b-5946-41d9-8fab-7c599450a719",
+      "source_markdown_lines": [
+        534,
+        619
+      ],
+      "role": "user",
+      "characters": 7305
+    },
+    {
+      "path": "messages/015-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "bfb1e83a-f0de-444e-8cf1-9147a281ccbf",
+      "source_markdown_lines": [
+        623,
+        642
+      ],
+      "role": "assistant",
+      "characters": 301
+    },
+    {
+      "path": "messages/016-user.md",
+      "kind": "historical-message",
+      "source_message_id": "c77ac539-a693-4c09-bf86-579565b74fc3",
+      "source_markdown_lines": [
+        646,
+        780
+      ],
+      "role": "user",
+      "characters": 10921
+    },
+    {
+      "path": "messages/017-assistant.md",
+      "kind": "historical-message",
+      "source_message_id": "3f4f2245-413a-436a-8ccd-889df413f36f",
+      "source_markdown_lines": [
+        784,
+        809
+      ],
+      "role": "assistant",
+      "characters": 608
+    },
+    {
+      "path": "alternate/32380b08-6018-42d6-b9d5-632697859c2b-user.md",
+      "kind": "alternate-branch-message",
+      "source_message_id": "32380b08-6018-42d6-b9d5-632697859c2b",
+      "role": "user",
+      "characters": 3045
+    },
+    {
+      "path": "alternate/4f3e79a4-610e-4684-84d2-31f2ac3fef1e-assistant.md",
+      "kind": "alternate-branch-message",
+      "source_message_id": "4f3e79a4-610e-4684-84d2-31f2ac3fef1e",
+      "role": "assistant",
+      "characters": 748
+    },
+    {
+      "path": "alternate/f389059e-ace5-4994-9345-f51902caf357-assistant.md",
+      "kind": "alternate-branch-message",
+      "source_message_id": "f389059e-ace5-4994-9345-f51902caf357",
+      "role": "assistant",
+      "characters": 3116
+    },
+    {
+      "path": "blocks/005-001.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "52a86068-b9d9-40f8-b45d-ba632df22b88",
+      "source_message_relative_lines": [
+        16,
+        21
+      ],
+      "language": "bash",
+      "characters": 102
+    },
+    {
+      "path": "blocks/005-002.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "52a86068-b9d9-40f8-b45d-ba632df22b88",
+      "source_message_relative_lines": [
+        25,
+        27
+      ],
+      "language": "bash",
+      "characters": 34
+    },
+    {
+      "path": "blocks/007-003.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "149a29be-67e0-4c20-b599-391acfbc2f18",
+      "source_message_relative_lines": [
+        6,
+        8
+      ],
+      "language": "bash",
+      "characters": 46
+    },
+    {
+      "path": "blocks/007-004.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "149a29be-67e0-4c20-b599-391acfbc2f18",
+      "source_message_relative_lines": [
+        12,
+        17
+      ],
+      "language": "bash",
+      "characters": 130
+    },
+    {
+      "path": "blocks/009-005.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "5a11a19d-4900-4d5f-b120-47feb88beee6",
+      "source_message_relative_lines": [
+        6,
+        8
+      ],
+      "language": "bash",
+      "characters": 29
+    },
+    {
+      "path": "blocks/009-006.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "5a11a19d-4900-4d5f-b120-47feb88beee6",
+      "source_message_relative_lines": [
+        12,
+        14
+      ],
+      "language": "bash",
+      "characters": 46
+    },
+    {
+      "path": "blocks/009-007.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "5a11a19d-4900-4d5f-b120-47feb88beee6",
+      "source_message_relative_lines": [
+        18,
+        20
+      ],
+      "language": "bash",
+      "characters": 28
+    },
+    {
+      "path": "blocks/009-008.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "5a11a19d-4900-4d5f-b120-47feb88beee6",
+      "source_message_relative_lines": [
+        24,
+        29
+      ],
+      "language": "bash",
+      "characters": 130
+    },
+    {
+      "path": "blocks/011-009.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "660e2eaf-adc4-4027-bab9-c44f65f91901",
+      "source_message_relative_lines": [
+        6,
+        14
+      ],
+      "language": "bash",
+      "characters": 169
+    },
+    {
+      "path": "blocks/011-010.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "660e2eaf-adc4-4027-bab9-c44f65f91901",
+      "source_message_relative_lines": [
+        18,
+        22
+      ],
+      "language": "bash",
+      "characters": 91
+    },
+    {
+      "path": "blocks/013-011.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ac16fd53-7b12-496d-ac6d-60fc0a8b0526",
+      "source_message_relative_lines": [
+        4,
+        7
+      ],
+      "language": "bash",
+      "characters": 88
+    },
+    {
+      "path": "blocks/013-012.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ac16fd53-7b12-496d-ac6d-60fc0a8b0526",
+      "source_message_relative_lines": [
+        11,
+        14
+      ],
+      "language": "bash",
+      "characters": 82
+    },
+    {
+      "path": "blocks/013-013.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "ac16fd53-7b12-496d-ac6d-60fc0a8b0526",
+      "source_message_relative_lines": [
+        18,
+        21
+      ],
+      "language": "bash",
+      "characters": 88
+    },
+    {
+      "path": "blocks/015-014.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "bfb1e83a-f0de-444e-8cf1-9147a281ccbf",
+      "source_message_relative_lines": [
+        6,
+        11
+      ],
+      "language": "bash",
+      "characters": 130
+    },
+    {
+      "path": "blocks/015-015.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "bfb1e83a-f0de-444e-8cf1-9147a281ccbf",
+      "source_message_relative_lines": [
+        15,
+        17
+      ],
+      "language": "bash",
+      "characters": 34
+    },
+    {
+      "path": "blocks/017-016.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "3f4f2245-413a-436a-8ccd-889df413f36f",
+      "source_message_relative_lines": [
+        9,
+        11
+      ],
+      "language": "bash",
+      "characters": 47
+    },
+    {
+      "path": "blocks/017-017.sh",
+      "kind": "historical-fenced-payload",
+      "source_message_id": "3f4f2245-413a-436a-8ccd-889df413f36f",
+      "source_message_relative_lines": [
+        15,
+        20
+      ],
+      "language": "bash",
+      "characters": 130
+    }
+  ]
+}

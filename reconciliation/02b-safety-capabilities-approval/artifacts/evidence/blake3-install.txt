@@ -1,0 +1,12 @@
+(1)(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m pip install blake3
+Collecting blake3
+  Using cached blake3-1.0.8-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.6 kB)
+Using cached blake3-1.0.8-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (386 kB)
+Installing collected packages: blake3
+Successfully installed blake3-1.0.8
+
+[notice] A new release of pip is available: 25.3 -> 26.0
+[notice] To update, run: pip install --upgrade pip
+(deck@steamdeck ai-agent)$ 
+
+ok, wtf is going on right now. why do I feel like you've been building off the wrong technology this entire time, and what else have you been building off of falsely

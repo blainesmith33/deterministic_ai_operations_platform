@@ -1,0 +1,10 @@
+# at top of cmd_plan_create
+strict_available = True
+try:
+    import jsonschema  # noqa
+except Exception:
+    strict_available = False
+
+plan_obj["forensics"]["policy_regime"] = {
+    "strict_validation_available": strict_available,
+}

@@ -1,0 +1,9 @@
+(2)(deck@steamdeck ai-agent)$ PYTHONPATH=. .venv/bin/python -m capabilities.registry --validate-strict
+VALIDATION FAILED (jsonschema): 'sudo' should not be valid under {'pattern': '^sudo$'}
+
+Failed validating 'not' in schema['items']['properties']['steps']['items']['allOf'][1]['then']['properties']['argv']['items']:
+    {'not': {'pattern': '^sudo$'}}
+
+On instance[4]['steps'][4]['argv'][0]:
+    'sudo'
+(1)(deck@steamdeck ai-agent)$ 

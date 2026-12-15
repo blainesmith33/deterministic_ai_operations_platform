@@ -1,0 +1,56 @@
+def cmd_plan_create(
+    capability_id: str,
+    params: Dict[str, Any],
+    *,
+    dry_run: bool,
+    out_dir: str,
+    force: bool,
+) -> int:
+    # Refuse to create plans from a registry that does not pass strict validation.
+    # This prevents "policy on paper only" drift (e.g., sudo in argv).
+    code, msg = capreg.validate_files_strict()
+    if code != 0:
+        print(msg, file=sys.stderr)
+        return code
+
+    try:
+        cap = capreg.get_capability(capability_id)
+    except KeyError as e:
+        print(f"ERROR: {e}", file=sys.stderr)
+        return 2
+
+    # Bind plan to exact registry bytes
+    registry_hash = compute_registry_hash()
+
+    # Materialize
+    plan_obj = materialize_plan(
+        capability=cap,
+        user_parameters=params,
+        registry_hash=registry_hash,
+    ).plan
+
+    plan_id = plan_obj["plan_id"]
+    rel_path = plan_storage_path(plan_id, base_dir=out_dir, schema_version=plan_obj["schema_version"])
+
+    # Ensure directory exists
+    plan_dir = os.path.dirname(rel_path)
+    _mkdir_p(plan_dir)
+
+    plan_json = json.dumps(plan_obj, indent=2, sort_keys=True)
+
+    if dry_run:
+        print(plan_json)
+        return 0
+
+    # Append-only policy unless force
+    if os.path.exists(rel_path) and not force:
+        print(
+            f"ERROR: Plan file already exists (append-only): {rel_path}\n"
+            f"       Use --force to overwrite (not recommended).",
+            file=sys.stderr,
+        )
+        return 1
+
+    _write_atomic(rel_path, plan_json + "\n")
+    print(rel_path)
+    return 0

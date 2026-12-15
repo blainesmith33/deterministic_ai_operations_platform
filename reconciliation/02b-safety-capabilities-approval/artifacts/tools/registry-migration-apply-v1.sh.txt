@@ -1,0 +1,23 @@
+cp capabilities/capability_registry.json capabilities/capability_registry.json.bak
+
+PYTHONPATH=. .venv/bin/python - <<'PY'
+import json
+
+path="capabilities/capability_registry.json"
+with open(path,"r",encoding="utf-8") as f:
+    reg=json.load(f)
+
+rewritten=0
+for cap in reg:
+    for st in cap.get("steps",[]):
+        argv=st.get("argv")
+        if isinstance(argv,list) and len(argv)>=1 and argv[0]=="sudo":
+            st["argv"]=argv[1:]
+            rewritten += 1
+
+with open(path,"w",encoding="utf-8") as f:
+    json.dump(reg,f,indent=2,sort_keys=True)
+    f.write("\n")
+
+print(f"Rewrote {rewritten} step(s). Backup saved at capabilities/capability_registry.json.bak")
+PY

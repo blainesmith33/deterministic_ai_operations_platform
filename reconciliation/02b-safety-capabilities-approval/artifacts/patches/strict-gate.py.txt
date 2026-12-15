@@ -1,0 +1,4 @@
+code, msg = capreg.validate_files_strict()
+if code != 0:
+    print(msg, file=sys.stderr)
+    return code

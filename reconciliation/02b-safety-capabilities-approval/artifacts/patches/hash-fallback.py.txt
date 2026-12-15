@@ -1,0 +1,12 @@
+import hashlib
+
+def content_hash_hex(data: bytes) -> str:
+    """
+    Preferred: BLAKE3 if available.
+    Fallback: SHA-256 (stdlib) with an explicit prefix so hashes are not ambiguous.
+    """
+    try:
+        from blake3 import blake3  # type: ignore
+        return "blake3:" + blake3(data).hexdigest()
+    except Exception:
+        return "sha256:" + hashlib.sha256(data).hexdigest()

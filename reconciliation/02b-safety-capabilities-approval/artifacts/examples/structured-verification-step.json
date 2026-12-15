@@ -1,0 +1,10 @@
+{
+  "step_id": "verify_active",
+  "needs_sudo": true,
+  "remote_ok": true,
+  "timeout_seconds": 10,
+  "expected_exit_codes": [0],
+  "artifacts": ["exit_code"],
+  "evidence_outputs": ["EVID_SERVICE_ACTIVE"],
+  "argv": ["systemctl", "is-active", "--quiet", "{{service_name}}"]
+}

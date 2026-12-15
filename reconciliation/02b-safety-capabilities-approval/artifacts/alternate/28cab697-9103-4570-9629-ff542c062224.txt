@@ -1,0 +1,13 @@
+Fine. Here are **copy-paste, fixed blocks** — no guessing, no “insert somewhere around X”, no extra asks.
+
+You will paste **Block A** into `planner/cli.py` (replace the entire `cmd_plan_create` function).  
+You will paste **Block B** into `planner/materialize_plan.py` (replace the entire `materialize_plan` function).
+
+---
+
+## BLOCK A — `planner/cli.py` (REPLACE `cmd_plan_create` ENTIRELY)
+
+```python
+def cmd_plan_create(
+    capability_id: str,
+   

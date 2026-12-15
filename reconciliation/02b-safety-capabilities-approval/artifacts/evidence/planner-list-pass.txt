@@ -1,0 +1,7 @@
+(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m planner.cli list
+SYSTEM_INFO_COLLECT
+SERVICE_RESTART_SYSTEMD
+PACKAGE_REINSTALL_APT
+FILESYSTEM_REPAIR_FSCK
+FIRMWARE_UPDATE_FWUPD
+(deck@steamdeck ai-agent)$ 

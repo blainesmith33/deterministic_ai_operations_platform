@@ -1,0 +1,574 @@
+{
+  "source_commit": "13fc48a12dd53ad21eee11503f1c0bde2e985bc1",
+  "source_markdown_blob": "a8c763954e3af788c2f5fcc94bb5c5abc82b0989",
+  "source_raw_blob": "cc6fcd48b93c9f88c78fc9a5c7305233d24b6555",
+  "conversation_id": "697e10ab-32f8-8326-910d-1162965aeeb7",
+  "nodes": 66,
+  "active": 62,
+  "visible": 50,
+  "matched": 50,
+  "rawOnly": [
+    {
+      "id": "f1d1c4e0-52b8-40db-8544-9b4e454e4697",
+      "r": "user",
+      "t": "multimodal_text",
+      "recipient": "all",
+      "chars": 53,
+      "contentType": "multimodal_text"
+    }
+  ],
+  "artifact_extraction": "Exact raw text messages, fenced inner payloads, exact terminal JSON objects, and visible raw-only alternate branch messages. Historic code is archival. Repeated snippets are mapped to original conversation rather than duplicated indiscriminately.",
+  "artifacts": [
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/examples/execution-plan.json",
+      "source_message_id": "0c1a3b36-9f7e-4968-8de3-517c51dafa0a",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        143,
+        201
+      ],
+      "kind": "fenced_payload",
+      "classification": "illustrative plan structure",
+      "historical_path": null,
+      "characters": 1028
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v01/materialize_plan.py",
+      "source_message_id": "5cd24c92-f81b-4784-84ba-8a02c1cf4c62",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        372,
+        821
+      ],
+      "kind": "fenced_payload",
+      "classification": "first full replacement draft",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 15915
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v02/materialize_plan.py",
+      "source_message_id": "3186fd00-dac9-4f90-a19b-4904f30846ee",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1410,
+        1766
+      ],
+      "kind": "fenced_payload",
+      "classification": "registry-shape revision (strict assumption)",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 11973
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v03/materialize_plan.py",
+      "source_message_id": "e4c1860a-92d2-446c-91b6-4c5660d33858",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        1843,
+        2191
+      ],
+      "kind": "fenced_payload",
+      "classification": "configurable sudo enforcement variant",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 10950
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v04/materialize_plan.py",
+      "source_message_id": "7ace4095-485a-48ad-99b5-f4647fd51041",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        2727,
+        3097
+      ],
+      "kind": "fenced_payload",
+      "classification": "later registry-aligned replacement, before final guard",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 12239
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v01/cli.py",
+      "source_message_id": "1be446ec-b883-478d-a55f-15454b922f94",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3149,
+        3458
+      ],
+      "kind": "fenced_payload",
+      "classification": "initial full planner CLI",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 8135
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/hash-fallback.py.txt",
+      "source_message_id": "3a114087-e694-4a00-9ff6-98c619335206",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3854,
+        3865
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed BLAKE3/SHA256 fallback; do not canonicalize",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 386
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/tools/policy-proof-bundle.sh.txt",
+      "source_message_id": "9836f851-a1dc-4fac-811c-e5c3c0d48aa5",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4017,
+        4094
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical evidence collection script (non-executed here)",
+      "historical_path": null,
+      "characters": 2091
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/strict-gate.py.txt",
+      "source_message_id": "9c581d71-db78-494b-b42d-b0e73ccfe860",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4363,
+        4366
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed strict validation gate",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 104
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/policy-regime-record.py.txt",
+      "source_message_id": "581e3b8a-2b60-40f9-989f-e30b243eac3d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4549,
+        4558
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed policy-regime marker",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 232
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/tools/registry-migration-dry-run.sh.txt",
+      "source_message_id": "c9c4530d-75b9-46bd-a8dd-f07d62d788bc",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4865,
+        4883
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical migration preview script; not executed here",
+      "historical_path": null,
+      "characters": 617
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/tools/registry-migration-apply-v1.sh.txt",
+      "source_message_id": "c9c4530d-75b9-46bd-a8dd-f07d62d788bc",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        4892,
+        4914
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical migration proposal; not executed here",
+      "historical_path": null,
+      "characters": 674
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/tools/registry-migration-apply-v2.sh.txt",
+      "source_message_id": "6fa81c0c-87e4-4f6b-a914-cec5ca0da49b",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5023,
+        5045
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical apply script with backup; later strict pass observed",
+      "historical_path": null,
+      "characters": 666
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/strict-gate-v2.py.txt",
+      "source_message_id": "358ce639-2b62-4336-9cc8-6e490c7e505d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5115,
+        5120
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed patch",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 253
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/no-sudo-guard-v2.py.txt",
+      "source_message_id": "358ce639-2b62-4336-9cc8-6e490c7e505d",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5138,
+        5140
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed materializer patch",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 247
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/cmd-plan-create.py.txt",
+      "source_message_id": "37c9f035-7bd1-43ea-954d-5a04f5b7c1b7",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5506,
+        5561
+      ],
+      "kind": "fenced_payload",
+      "classification": "complete function replacement proposal",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 1544
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v03/cli.py",
+      "source_message_id": "8ebbf870-1bbf-4c15-bda9-f8695eaf8ed2",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        5605,
+        5917
+      ],
+      "kind": "fenced_payload",
+      "classification": "complete strict-gated CLI replacement",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 8464
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/examples/verification-free-text.json",
+      "source_message_id": "e980e396-f34c-494b-96d8-6d87410231fd",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6215,
+        6217
+      ],
+      "kind": "fenced_payload",
+      "classification": "historical residual shell-text verification issue",
+      "historical_path": null,
+      "characters": 68
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/examples/structured-verification-step.json",
+      "source_message_id": "e980e396-f34c-494b-96d8-6d87410231fd",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6232,
+        6241
+      ],
+      "kind": "fenced_payload",
+      "classification": "proposed replacement verification step",
+      "historical_path": null,
+      "characters": 276
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/patches/no-sudo-guard-final.py.txt",
+      "source_message_id": "e980e396-f34c-494b-96d8-6d87410231fd",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6254,
+        6255
+      ],
+      "kind": "fenced_payload",
+      "classification": "final proposed guard; no user-reported application in this chat",
+      "historical_path": "ai-agent/planner/materialize_plan.py",
+      "characters": 138
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/handoff/opening.md",
+      "source_message_id": "4615ca47-7499-4b6b-86bd-27ea1580a206",
+      "source_role": "user",
+      "source_markdown_lines": [
+        12,
+        66
+      ],
+      "kind": "message",
+      "classification": "historical continuation charter",
+      "historical_path": null,
+      "characters": 1667
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/design/plan-materialization.md",
+      "source_message_id": "0c1a3b36-9f7e-4968-8de3-517c51dafa0a",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        74,
+        348
+      ],
+      "kind": "message",
+      "classification": "historical pure materialization design",
+      "historical_path": null,
+      "characters": 5091
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/capability_registry-pre-migration.json",
+      "source_message_id": "12d1fa6f-5fad-46a8-a9a2-14869030e7f7",
+      "source_role": "user",
+      "source_markdown_lines": [
+        834,
+        1392
+      ],
+      "kind": "message",
+      "classification": "actual user-pasted argv registry with seven inline sudo tokens",
+      "historical_path": "ai-agent/capabilities/capability_registry.json",
+      "characters": 12581
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/registry.py",
+      "source_message_id": "3c6f3b76-0d69-4fae-8acf-d1adccfb515d",
+      "source_role": "user",
+      "source_markdown_lines": [
+        2272,
+        2694
+      ],
+      "kind": "message",
+      "classification": "user-pasted exact actual registry.py snapshot",
+      "historical_path": "ai-agent/capabilities/registry.py",
+      "characters": 13703
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/initial-package-error.txt",
+      "source_message_id": "5486f23f-c25a-40df-b55d-52f2cd3ce268",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3480,
+        3488
+      ],
+      "kind": "message",
+      "classification": "user terminal output",
+      "historical_path": null,
+      "characters": 1025
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/planner-package-tree.txt",
+      "source_message_id": "e35a12a9-cdf2-45cd-9e34-b381e70b4350",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3560,
+        3568
+      ],
+      "kind": "message",
+      "classification": "user terminal listing",
+      "historical_path": null,
+      "characters": 349
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/planner-list-pass.txt",
+      "source_message_id": "6a5f8ae7-f8f5-4aa5-aa6d-18ec0cf4ace4",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3734,
+        3740
+      ],
+      "kind": "message",
+      "classification": "user terminal output: five ids",
+      "historical_path": null,
+      "characters": 205
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/blake3-missing.txt",
+      "source_message_id": "1827cb92-19d4-4438-b636-132eaf252ee1",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3768,
+        3824
+      ],
+      "kind": "message",
+      "classification": "user terminal failure",
+      "historical_path": null,
+      "characters": 2952
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/blake3-install.txt",
+      "source_message_id": "a70680ea-7354-46be-8c8a-17e29477eadb",
+      "source_role": "user",
+      "source_markdown_lines": [
+        3887,
+        3898
+      ],
+      "kind": "message",
+      "classification": "user reported package install",
+      "historical_path": null,
+      "characters": 666
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/design/assumption-correction.md",
+      "source_message_id": "b5b2fea6-b2c5-4491-9cb6-559c58b7d7e6",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        3902,
+        3985
+      ],
+      "kind": "message",
+      "classification": "historical assistant acknowledgement of inconsistent assumptions",
+      "historical_path": null,
+      "characters": 4531
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/policy-proof-bundle.txt",
+      "source_message_id": "c91e9444-564b-4ae7-bd6d-446774dfb15b",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4129,
+        4262
+      ],
+      "kind": "message",
+      "classification": "actual user terminal output including reported hashes and sudo lines",
+      "historical_path": null,
+      "characters": 4615
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/stdlib-pass-strict-unavailable.txt",
+      "source_message_id": "bd871d49-d0b6-438c-883b-ca3078ab0351",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4400,
+        4404
+      ],
+      "kind": "message",
+      "classification": "user terminal output",
+      "historical_path": null,
+      "characters": 320
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/venv-jsonschema.txt",
+      "source_message_id": "f544a962-f9ba-4bc1-a2eb-a2a820a59919",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4695,
+        4704
+      ],
+      "kind": "message",
+      "classification": "user terminal output: installed jsonschema",
+      "historical_path": null,
+      "characters": 860
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/strict-validation-fail.txt",
+      "source_message_id": "43aefb97-d9dd-4329-8f42-65000354871f",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4827,
+        4835
+      ],
+      "kind": "message",
+      "classification": "reported strict validation fail before migration",
+      "historical_path": null,
+      "characters": 434
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/migration-preview.txt",
+      "source_message_id": "de4a1883-90a0-4794-a026-e958f9108099",
+      "source_role": "user",
+      "source_markdown_lines": [
+        4985,
+        5012
+      ],
+      "kind": "message",
+      "classification": "user terminal output: seven candidate changes",
+      "historical_path": null,
+      "characters": 1594
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/strict-validation-pass.txt",
+      "source_message_id": "65403208-2dd2-4a13-b642-d10b2ffe5421",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5096,
+        5098
+      ],
+      "kind": "message",
+      "classification": "reported strict validation pass after migration",
+      "historical_path": null,
+      "characters": 187
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/v02/cli.py",
+      "source_message_id": "4276e26a-b541-4a0e-b1f8-921dfd0f355a",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5179,
+        5490
+      ],
+      "kind": "message",
+      "classification": "actual user-pasted planner CLI",
+      "historical_path": "ai-agent/planner/cli.py",
+      "characters": 8176
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/plan-smoke-output.txt",
+      "source_message_id": "273fd7a2-4862-4e21-8a2e-d5d420b116a6",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5930,
+        6196
+      ],
+      "kind": "message",
+      "classification": "user-reported dry-run plans (not execution)",
+      "historical_path": null,
+      "characters": 6534
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/handoff/closing.md",
+      "source_message_id": "e980e396-f34c-494b-96d8-6d87410231fd",
+      "source_role": "assistant",
+      "source_markdown_lines": [
+        6200,
+        6269
+      ],
+      "kind": "message",
+      "classification": "historical final assessment and remaining work",
+      "historical_path": null,
+      "characters": 2711
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/observed-plan-SYSTEM_INFO_COLLECT.json",
+      "source_message_id": "273fd7a2-4862-4e21-8a2e-d5d420b116a6",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5930,
+        6196
+      ],
+      "kind": "terminal_payload",
+      "classification": "exact observed plan JSON excerpt; dry-run only",
+      "historical_path": null,
+      "characters": 3536
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/evidence/observed-plan-SERVICE_RESTART_SYSTEMD.json",
+      "source_message_id": "273fd7a2-4862-4e21-8a2e-d5d420b116a6",
+      "source_role": "user",
+      "source_markdown_lines": [
+        5930,
+        6196
+      ],
+      "kind": "terminal_payload",
+      "classification": "exact observed plan JSON excerpt; dry-run only",
+      "historical_path": null,
+      "characters": 2584
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/alternate/28cab697-9103-4570-9629-ff542c062224.txt",
+      "source_message_id": "28cab697-9103-4570-9629-ff542c062224",
+      "source_role": "assistant",
+      "source_markdown_lines": null,
+      "kind": "raw_only_alternate",
+      "classification": "alternate historical branch payload; unfinished assistant code fragment or user request",
+      "characters": 451
+    },
+    {
+      "path": "reconciliation/02b-safety-capabilities-approval/artifacts/alternate/32048301-d271-417f-85c9-2fa00f14574b.txt",
+      "source_message_id": "32048301-d271-417f-85c9-2fa00f14574b",
+      "source_role": "user",
+      "source_markdown_lines": null,
+      "kind": "raw_only_alternate",
+      "classification": "alternate historical branch payload; unfinished assistant code fragment or user request",
+      "characters": 66
+    }
+  ]
+}

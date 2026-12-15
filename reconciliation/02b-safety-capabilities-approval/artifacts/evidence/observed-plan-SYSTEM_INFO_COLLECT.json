@@ -1,0 +1,156 @@
+{
+  "approvals": {
+    "required": false,
+    "satisfied": false
+  },
+  "capability": {
+    "capability_id": "SYSTEM_INFO_COLLECT",
+    "registry_hash": "67a621559e630a1eb140e8afa3304913f34de406c3d5902a20dd822356aa9dd8",
+    "version": "1.0"
+  },
+  "created_at": "2026-01-31T15:03:45.277557Z",
+  "evidence": {
+    "evidence_required": [],
+    "postconditions": [],
+    "preconditions": [],
+    "verification": [
+      "stdout for EVID_OS_RELEASE contains ID= or NAME=",
+      "stdout for EVID_LSBLK is non-empty"
+    ]
+  },
+  "execution": {
+    "engine": "argv",
+    "steps": [
+      {
+        "argv": [
+          "uname",
+          "-a"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_UNAME_A"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "collect_uname",
+        "timeout_seconds": 5
+      },
+      {
+        "argv": [
+          "cat",
+          "/etc/os-release"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_OS_RELEASE"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "collect_os_release",
+        "timeout_seconds": 5
+      },
+      {
+        "argv": [
+          "lsblk",
+          "-a",
+          "-o",
+          "NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT,MODEL,SERIAL"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_LSBLK"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "collect_disk_overview",
+        "timeout_seconds": 10
+      },
+      {
+        "argv": [
+          "free",
+          "-h"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FREE_H"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "collect_free",
+        "timeout_seconds": 10
+      },
+      {
+        "argv": [
+          "lscpu"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_LSCPU"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "collect_lscpu",
+        "timeout_seconds": 10
+      }
+    ]
+  },
+  "forensics": {
+    "derivation_inputs": [
+      "capability.capability_id",
+      "capability.version",
+      "intent.parameters",
+      "schema_version",
+      "registry_hash",
+      "evidence.preconditions/postconditions/verification (resolved)",
+      "execution.steps.argv (resolved)"
+    ],
+    "plan_hash": "fea62af81bdaa34f753d949e1f62c2a1f0a5470d2dae7ef928dcfffe479e6da4"
+  },
+  "intent": {
+    "parameters": {}
+  },
+  "plan_id": "fea62af81bdaa34f753d949e1f62c2a1f0a5470d2dae7ef928dcfffe479e6da4",
+  "properties": {
+    "destructive": false,
+    "legal_to_propose": true,
+    "remote_safe": true,
+    "requires_sudo": false,
+    "reversible": true
+  },
+  "risk": {
+    "approval_class": "auto",
+    "risk_disclosure": "Read-only system information collection. No system changes are made.",
+    "risk_tier": "green"
+  },
+  "schema_version": "execution-plan-v1"
+}

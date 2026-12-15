@@ -1,0 +1,134 @@
+(deck@steamdeck ai-agent)$ set -euo pipefail
+
+echo "== CONTEXT =="
+pwd
+python -V
+echo
+
+echo "== RELEVANT TREE (depth 3) =="
+find . -maxdepth 3 -type f \( \
+  -path "./capabilities/*" -o \
+  -path "./planner/*" -o \
+  -path "./schemas/*" \
+\) -print | sort
+echo
+
+echo "== FILE HASHES (blake3 if available, else sha256) =="
+python - <<'PY'
+import hashlib, os, sys, json
+paths = [
+  "capabilities/registry.py",
+  "capabilities/capability_registry.json",
+  "capabilities/capability_registry.schema.json",
+  "planner/cli.py",
+  "planner/materialize_plan.py",
+]
+def h_bytes(b: bytes) -> str:
+  try:
+    from blake3 import blake3
+    return "blake3:" + blake3(b).hexdigest()
+  except Exception:
+    return "sha256:" + hashlib.sha256(b).hexdigest()
+
+for p in paths:
+  if os.path.exists(p):
+    b = open(p, "rb").read()
+    print(f"{p}  {h_bytes(b)}  bytes={len(b)}")
+  else:
+    print(f"{p}  MISSING")
+PY
+echo
+
+echo "== POLICY PROBES (grep) =="
+echo "-- occurrences of 'sudo' in registry json:"
+grep -n --color=never '"sudo"' -n capabilities/capability_registry.json || true
+echo
+echo "-- occurrences of 'sudo' in schema:"
+grep -n --color=never 'sudo' capabilities/capability_registry.schema.json || true
+echo
+echo "-- argv rules in schema (lines around 'argv'):"
+python - <<'PY'
+import json, itertools
+p="capabilities/capability_registry.schema.json"
+try:
+  sch=json.load(open(p,"r",encoding="utf-8"))
+except Exception as e:
+  print("s
+== CONTEXT ==
+/home/deck/ai-computer-diagnostician/ai-agent
+Python 3.13.1
+
+== RELEVANT TREE (depth 3) ==
+./capabilities/approval_contract.json
+./capabilities/approval_policy.json
+./capabilities/approval_record.schema.json
+./capabilities/capability_registry.json
+./capabilities/capability_registry.schema.json
+./capabilities/__init__.py
+./capabilities/linux.py
+./capabilities/linux_steamos.py
+./capabilities/migration_notes.json
+./capabilities/__pycache__/__init__.cpython-312.pyc
+./capabilities/__pycache__/__init__.cpython-313.pyc
+./capabilities/__pycache__/linux.cpython-312.pyc
+./capabilities/__pycache__/linux.cpython-313.pyc
+./capabilities/__pycache__/linux_steamos.cpython-312.pyc
+./capabilities/__pycache__/linux_steamos.cpython-313.pyc
+./capabilities/__pycache__/registry.cpython-312.pyc
+./capabilities/__pycache__/registry.cpython-313.pyc
+./capabilities/__pycache__/resolver.cpython-312.pyc
+./capabilities/__pycache__/resolver.cpython-313.pyc
+./capabilities/__pycache__/windows.cpython-312.pyc
+./capabilities/__pycache__/windows.cpython-313.pyc
+./capabilities/registry.py
+./capabilities/resolver.py
+./capabilities/windows.py
+./planner/cli.py
+./planner/__init__.py
+./planner/materialize_plan.py
+./planner/__pycache__/cli.cpython-313.pyc
+./planner/__pycache__/__init__.cpython-313.pyc
+./planner/__pycache__/materialize_plan.cpython-313.pyc
+./schemas/execution_plan.schema.json
+./schemas/run_artifacts/approvals.schema.json
+./schemas/run_artifacts/events_line.schema.json
+./schemas/run_artifacts/evidence_line.schema.json
+./schemas/run_artifacts/hashes.schema.json
+./schemas/run_artifacts/plan.schema.json
+./schemas/run_artifacts/README_RUN_ARTIFACT_SCHEMAS.md
+./schemas/run_artifacts/replay.schema.json
+./schemas/run_artifacts/run_metadata.schema.json
+
+== FILE HASHES (blake3 if available, else sha256) ==
+capabilities/registry.py  blake3:f4aaf8665760a7f3f5ff0a3fe6eb0c3ca2e75def6c6bf7fc77f9a1707f3106a4  bytes=13704
+capabilities/capability_registry.json  blake3:d985677fa21602bb692124dc8660ab46357d78db4dd713820bf80250f61b3a18  bytes=12581
+capabilities/capability_registry.schema.json  blake3:21ce68ad40cfb70368a396a48372f636017008aae0f1f3505bc6961a4888ef8f  bytes=7292
+planner/cli.py  blake3:7296f2eebf8f1fad1cac24d01390153af9cdc0b7b60a73c93aaf0013d5c77d80  bytes=8136
+planner/materialize_plan.py  blake3:c13d0eb426eb1c5911b25e1f52e6983687390c26cbb63803909735ce5936fc2c  bytes=12244
+
+== POLICY PROBES (grep) ==
+-- occurrences of 'sudo' in registry json:
+181:          "sudo",
+252:          "sudo",
+274:          "sudo",
+380:          "sudo",
+406:          "sudo",
+500:          "sudo",
+545:          "sudo",
+
+-- occurrences of 'sudo' in schema:
+19:        "requires_sudo",
+51:        "requires_sudo": {
+166:              "requires_sudo": {
+171:              "requires_sudo"
+180:                    "needs_sudo"
+183:                    "needs_sudo": {
+200:        "needs_sudo",
+212:        "needs_sudo": {
+295:              "needs_sudo": {
+300:              "needs_sudo"
+308:                    "pattern": "^sudo$"
+311:                "description": "Do not include 'sudo' in argv; use needs_sudo=true for privilege elevation."
+
+-- argv rules in schema (lines around 'argv'):
+> 

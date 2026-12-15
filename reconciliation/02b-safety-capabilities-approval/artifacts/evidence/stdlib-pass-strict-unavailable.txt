@@ -1,0 +1,5 @@
+(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m capabilities.registry --validate
+PYTHONPATH=. python -m capabilities.registry --validate-strict
+OK: capability_registry.json passes built-in safety validation
+ERROR: jsonschema not available in this python env: No module named 'jsonschema'
+(2)(deck@steamdeck ai-agent)$ 

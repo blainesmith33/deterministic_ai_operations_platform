@@ -1,0 +1,559 @@
+[
+  {
+    "capability_id": "SYSTEM_INFO_COLLECT",
+    "version": "1.0",
+    "risk_tier": "green",
+    "destructive": false,
+    "requires_sudo": false,
+    "remote_safe": true,
+    "reversible": true,
+    "legal_to_propose": true,
+    "evidence_required": [],
+    "approval_class": "auto",
+    "risk_disclosure": "Read-only system information collection. No system changes are made.",
+    "preconditions": [],
+    "steps": [
+      {
+        "step_id": "collect_uname",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 5,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_UNAME_A"
+        ],
+        "argv": [
+          "uname",
+          "-a"
+        ]
+      },
+      {
+        "step_id": "collect_os_release",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 5,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_OS_RELEASE"
+        ],
+        "argv": [
+          "cat",
+          "/etc/os-release"
+        ]
+      },
+      {
+        "step_id": "collect_disk_overview",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 10,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_LSBLK"
+        ],
+        "argv": [
+          "lsblk",
+          "-a",
+          "-o",
+          "NAME,SIZE,TYPE,FSTYPE,MOUNTPOINT,MODEL,SERIAL"
+        ]
+      },
+      {
+        "step_id": "collect_free",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 10,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FREE_H"
+        ],
+        "argv": [
+          "free",
+          "-h"
+        ]
+      },
+      {
+        "step_id": "collect_lscpu",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 10,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_LSCPU"
+        ],
+        "argv": [
+          "lscpu"
+        ]
+      }
+    ],
+    "postconditions": [],
+    "verification": [
+      "stdout for EVID_OS_RELEASE contains ID= or NAME=",
+      "stdout for EVID_LSBLK is non-empty"
+    ]
+  },
+  {
+    "capability_id": "SERVICE_RESTART_SYSTEMD",
+    "version": "1.0",
+    "risk_tier": "yellow",
+    "destructive": true,
+    "requires_sudo": true,
+    "remote_safe": true,
+    "reversible": true,
+    "legal_to_propose": true,
+    "evidence_required": [
+      "EVID_SYSTEMD_PRESENT",
+      "EVID_SERVICE_NAME"
+    ],
+    "approval_class": "human_confirm",
+    "risk_disclosure": "Restarts a systemd service. Temporary disruption is possible (service downtime).",
+    "preconditions": [
+      "command_exists(systemctl) == true",
+      "param.service_name matches /^[a-zA-Z0-9_.@-]+\\.service$/"
+    ],
+    "steps": [
+      {
+        "step_id": "verify_systemd",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 5,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_SYSTEMD_PRESENT"
+        ],
+        "argv": [
+          "which",
+          "systemctl"
+        ]
+      },
+      {
+        "step_id": "restart_service",
+        "needs_sudo": true,
+        "remote_ok": true,
+        "timeout_seconds": 30,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_SERVICE_RESTART_RESULT"
+        ],
+        "argv": [
+          "sudo",
+          "systemctl",
+          "restart",
+          "{{service_name}}"
+        ]
+      }
+    ],
+    "postconditions": [
+      "service_active({{service_name}}) == true"
+    ],
+    "verification": [
+      "sudo systemctl is-active --quiet {{service_name}}"
+    ]
+  },
+  {
+    "capability_id": "PACKAGE_REINSTALL_APT",
+    "version": "1.0",
+    "risk_tier": "yellow",
+    "destructive": true,
+    "requires_sudo": true,
+    "remote_safe": true,
+    "reversible": true,
+    "legal_to_propose": true,
+    "evidence_required": [
+      "EVID_APT_PRESENT",
+      "EVID_PACKAGE_NAME"
+    ],
+    "approval_class": "human_confirm",
+    "risk_disclosure": "Reinstalls a package via apt. May change package versions and configuration depending on system state.",
+    "preconditions": [
+      "command_exists(apt-get) == true",
+      "param.package_name matches /^[a-z0-9][a-z0-9+.-]+$/"
+    ],
+    "steps": [
+      {
+        "step_id": "verify_apt",
+        "needs_sudo": false,
+        "remote_ok": true,
+        "timeout_seconds": 5,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_APT_PRESENT"
+        ],
+        "argv": [
+          "which",
+          "apt-get"
+        ]
+      },
+      {
+        "step_id": "apt_update",
+        "needs_sudo": true,
+        "remote_ok": true,
+        "timeout_seconds": 300,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_APT_UPDATE"
+        ],
+        "argv": [
+          "sudo",
+          "apt-get",
+          "update"
+        ]
+      },
+      {
+        "step_id": "reinstall_package",
+        "needs_sudo": true,
+        "remote_ok": true,
+        "timeout_seconds": 600,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_APT_REINSTALL"
+        ],
+        "argv": [
+          "sudo",
+          "apt-get",
+          "install",
+          "--reinstall",
+          "-y",
+          "{{package_name}}"
+        ]
+      }
+    ],
+    "postconditions": [
+      "package_installed({{package_name}}) == true"
+    ],
+    "verification": [
+      "dpkg -s {{package_name}} >/dev/null 2>&1"
+    ]
+  },
+  {
+    "capability_id": "FILESYSTEM_REPAIR_FSCK",
+    "version": "1.0",
+    "risk_tier": "red",
+    "destructive": true,
+    "requires_sudo": true,
+    "remote_safe": false,
+    "reversible": false,
+    "legal_to_propose": true,
+    "evidence_required": [
+      "EVID_TARGET_BLOCKDEV",
+      "EVID_NOT_MOUNTED",
+      "EVID_FS_TYPE"
+    ],
+    "approval_class": "explicit_phrase",
+    "risk_disclosure": "Filesystem repair can cause irreversible data loss. Must NOT be run on a mounted filesystem. Ensure backups exist.",
+    "preconditions": [
+      "param.blockdev matches ^/dev/[a-zA-Z0-9_/.-]+$",
+      "blockdev_exists({{blockdev}}) == true",
+      "is_mounted({{blockdev}}) == false"
+    ],
+    "steps": [
+      {
+        "step_id": "verify_not_mounted",
+        "needs_sudo": false,
+        "remote_ok": false,
+        "timeout_seconds": 10,
+        "expected_exit_codes": [
+          1
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_NOT_MOUNTED"
+        ],
+        "argv": [
+          "findmnt",
+          "-rn",
+          "-S",
+          "{{blockdev}}"
+        ]
+      },
+      {
+        "step_id": "identify_fs_type",
+        "needs_sudo": false,
+        "remote_ok": false,
+        "timeout_seconds": 10,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FS_TYPE"
+        ],
+        "argv": [
+          "blkid",
+          "-o",
+          "value",
+          "-s",
+          "TYPE",
+          "{{blockdev}}"
+        ]
+      },
+      {
+        "step_id": "fsck_precheck_readonly",
+        "needs_sudo": true,
+        "remote_ok": false,
+        "timeout_seconds": 600,
+        "expected_exit_codes": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FSCK_PRECHECK"
+        ],
+        "argv": [
+          "sudo",
+          "fsck",
+          "-n",
+          "{{blockdev}}"
+        ]
+      },
+      {
+        "step_id": "fsck_repair",
+        "needs_sudo": true,
+        "remote_ok": false,
+        "timeout_seconds": 1800,
+        "expected_exit_codes": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FSCK_REPAIR_RESULT"
+        ],
+        "argv": [
+          "sudo",
+          "fsck",
+          "-y",
+          "{{blockdev}}"
+        ]
+      }
+    ],
+    "postconditions": [
+      "fsck_reports_clean({{blockdev}}) == true"
+    ],
+    "verification": [
+      "sudo fsck -n {{blockdev}} exits with code 0 or 1 (clean or repaired-clean)"
+    ]
+  },
+  {
+    "capability_id": "FIRMWARE_UPDATE_FWUPD",
+    "version": "1.0",
+    "risk_tier": "red",
+    "destructive": true,
+    "requires_sudo": true,
+    "remote_safe": false,
+    "reversible": false,
+    "legal_to_propose": true,
+    "evidence_required": [
+      "EVID_FWUPD_PRESENT",
+      "EVID_DEVICE_LIST",
+      "EVID_UPDATE_AVAILABLE"
+    ],
+    "approval_class": "explicit_phrase",
+    "risk_disclosure": "Firmware updates can brick hardware, require reboots, and may affect warranty. Do not run over unreliable power or remote sessions.",
+    "preconditions": [
+      "command_exists(fwupdmgr) == true",
+      "on_ac_power == true",
+      "remote_session == false"
+    ],
+    "steps": [
+      {
+        "step_id": "verify_fwupdmgr",
+        "needs_sudo": false,
+        "remote_ok": false,
+        "timeout_seconds": 5,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FWUPD_PRESENT"
+        ],
+        "argv": [
+          "which",
+          "fwupdmgr"
+        ]
+      },
+      {
+        "step_id": "list_devices",
+        "needs_sudo": false,
+        "remote_ok": false,
+        "timeout_seconds": 30,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_DEVICE_LIST"
+        ],
+        "argv": [
+          "fwupdmgr",
+          "get-devices"
+        ]
+      },
+      {
+        "step_id": "refresh_metadata",
+        "needs_sudo": true,
+        "remote_ok": false,
+        "timeout_seconds": 180,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FWUPD_REFRESH"
+        ],
+        "argv": [
+          "sudo",
+          "fwupdmgr",
+          "refresh",
+          "--force"
+        ]
+      },
+      {
+        "step_id": "check_updates",
+        "needs_sudo": false,
+        "remote_ok": false,
+        "timeout_seconds": 60,
+        "expected_exit_codes": [
+          0,
+          2
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_UPDATE_AVAILABLE"
+        ],
+        "argv": [
+          "fwupdmgr",
+          "get-updates"
+        ]
+      },
+      {
+        "step_id": "apply_updates",
+        "needs_sudo": true,
+        "remote_ok": false,
+        "timeout_seconds": 1800,
+        "expected_exit_codes": [
+          0
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_FWUPD_UPDATE_RESULT"
+        ],
+        "argv": [
+          "sudo",
+          "fwupdmgr",
+          "update",
+          "-y"
+        ]
+      }
+    ],
+    "postconditions": [
+      "firmware_version_changed_or_confirmed() == true"
+    ],
+    "verification": [
+      "fwupdmgr get-history"
+    ]
+  }
+]

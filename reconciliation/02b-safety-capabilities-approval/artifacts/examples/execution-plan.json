@@ -1,0 +1,59 @@
+{
+  "schema_version": "execution-plan-v1",
+
+  "plan_id": "blake3(...)",
+  "created_at": "RFC3339",
+
+  "capability": {
+    "id": "filesystem.delete",
+    "version": "1.2.0",
+    "registry_hash": "blake3(capability_registry.json)"
+  },
+
+  "risk": {
+    "tier": "red",
+    "approval_class": "human_explicit"
+  },
+
+  "intent": {
+    "description": "Delete /tmp/test.txt",
+    "parameters": {
+      "path": "/tmp/test.txt",
+      "recursive": false
+    }
+  },
+
+  "execution": {
+    "engine": "argv",
+    "steps": [
+      {
+        "argv": ["rm", "/tmp/test.txt"],
+        "working_dir": "/",
+        "env": {}
+      }
+    ]
+  },
+
+  "evidence": {
+    "preconditions": [
+      "path_exists:/tmp/test.txt"
+    ],
+    "postconditions": [
+      "path_absent:/tmp/test.txt"
+    ]
+  },
+
+  "approvals": {
+    "required": true,
+    "satisfied": false
+  },
+
+  "forensics": {
+    "plan_hash": "blake3(canonical_plan_bytes)",
+    "derivation_inputs": [
+      "capability_id",
+      "capability_version",
+      "normalized_parameters"
+    ]
+  }
+}

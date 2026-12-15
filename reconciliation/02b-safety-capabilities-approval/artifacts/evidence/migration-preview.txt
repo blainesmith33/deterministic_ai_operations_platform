@@ -1,0 +1,28 @@
+(1)(deck@steamdeck ai-agent)$ PYTHONPATH=. .venv/bin/python - <<'PY'
+import json, copy
+
+path="capabilities/capability_registry.json"
+with open(path,"r",encoding="utf-8") as f:
+    reg=json.load(f)
+
+changes=[]
+for ci,cap in enumerate(reg):
+    for si,st in enumerate(cap.get("steps",[])):
+        argv=st.get("argv")
+        if isinstance(argv,list) and len(argv)>=1 and argv[0]=="sudo":
+            new_argv=argv[1:]
+            changes.append((cap.get("capability_id"), st.get("step_id"), argv, new_argv))
+
+print(f"Found {len(changes)} step(s) with argv[0]=='sudo':")
+for cid,sid,old,new in changes:
+    print(f"- {cid}.{sid}: {old} -> {new}")
+PY
+Found 7 step(s) with argv[0]=='sudo':
+- SERVICE_RESTART_SYSTEMD.restart_service: ['sudo', 'systemctl', 'restart', '{{service_name}}'] -> ['systemctl', 'restart', '{{service_name}}']
+- PACKAGE_REINSTALL_APT.apt_update: ['sudo', 'apt-get', 'update'] -> ['apt-get', 'update']
+- PACKAGE_REINSTALL_APT.reinstall_package: ['sudo', 'apt-get', 'install', '--reinstall', '-y', '{{package_name}}'] -> ['apt-get', 'install', '--reinstall', '-y', '{{package_name}}']
+- FILESYSTEM_REPAIR_FSCK.fsck_precheck_readonly: ['sudo', 'fsck', '-n', '{{blockdev}}'] -> ['fsck', '-n', '{{blockdev}}']
+- FILESYSTEM_REPAIR_FSCK.fsck_repair: ['sudo', 'fsck', '-y', '{{blockdev}}'] -> ['fsck', '-y', '{{blockdev}}']
+- FIRMWARE_UPDATE_FWUPD.refresh_metadata: ['sudo', 'fwupdmgr', 'refresh', '--force'] -> ['fwupdmgr', 'refresh', '--force']
+- FIRMWARE_UPDATE_FWUPD.apply_updates: ['sudo', 'fwupdmgr', 'update', '-y'] -> ['fwupdmgr', 'update', '-y']
+(deck@steamdeck ai-agent)$ 

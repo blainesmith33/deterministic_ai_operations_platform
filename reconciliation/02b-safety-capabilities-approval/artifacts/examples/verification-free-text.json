@@ -1,0 +1,3 @@
+"verification": [
+  "sudo systemctl is-active --quiet ssh.service"
+]

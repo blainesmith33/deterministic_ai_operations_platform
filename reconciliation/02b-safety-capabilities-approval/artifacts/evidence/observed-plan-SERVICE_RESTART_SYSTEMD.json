@@ -1,0 +1,106 @@
+{
+  "approvals": {
+    "required": true,
+    "satisfied": false
+  },
+  "capability": {
+    "capability_id": "SERVICE_RESTART_SYSTEMD",
+    "registry_hash": "67a621559e630a1eb140e8afa3304913f34de406c3d5902a20dd822356aa9dd8",
+    "version": "1.0"
+  },
+  "created_at": "2026-01-31T15:03:45.487724Z",
+  "evidence": {
+    "evidence_required": [
+      "EVID_SYSTEMD_PRESENT",
+      "EVID_SERVICE_NAME"
+    ],
+    "postconditions": [
+      "service_active(ssh.service) == true"
+    ],
+    "preconditions": [
+      "command_exists(systemctl) == true",
+      "param.service_name matches /^[a-zA-Z0-9_.@-]+\\.service$/"
+    ],
+    "verification": [
+      "sudo systemctl is-active --quiet ssh.service"
+    ]
+  },
+  "execution": {
+    "engine": "argv",
+    "steps": [
+      {
+        "argv": [
+          "which",
+          "systemctl"
+        ],
+        "artifacts": [
+          "stdout",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_SYSTEMD_PRESENT"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": false,
+        "remote_ok": true,
+        "step_id": "verify_systemd",
+        "timeout_seconds": 5
+      },
+      {
+        "argv": [
+          "systemctl",
+          "restart",
+          "ssh.service"
+        ],
+        "artifacts": [
+          "stdout",
+          "stderr",
+          "exit_code"
+        ],
+        "evidence_outputs": [
+          "EVID_SERVICE_RESTART_RESULT"
+        ],
+        "expected_exit_codes": [
+          0
+        ],
+        "needs_sudo": true,
+        "remote_ok": true,
+        "step_id": "restart_service",
+        "timeout_seconds": 30
+      }
+    ]
+  },
+  "forensics": {
+    "derivation_inputs": [
+      "capability.capability_id",
+      "capability.version",
+      "intent.parameters",
+      "schema_version",
+      "registry_hash",
+      "evidence.preconditions/postconditions/verification (resolved)",
+      "execution.steps.argv (resolved)"
+    ],
+    "plan_hash": "7926362f69f70446cb5720cd32e2a93e2cf436951918a764bba239f35c296dee"
+  },
+  "intent": {
+    "parameters": {
+      "service_name": "ssh.service"
+    }
+  },
+  "plan_id": "7926362f69f70446cb5720cd32e2a93e2cf436951918a764bba239f35c296dee",
+  "properties": {
+    "destructive": true,
+    "legal_to_propose": true,
+    "remote_safe": true,
+    "requires_sudo": true,
+    "reversible": true
+  },
+  "risk": {
+    "approval_class": "human_confirm",
+    "risk_disclosure": "Restarts a systemd service. Temporary disruption is possible (service downtime).",
+    "risk_tier": "yellow"
+  },
+  "schema_version": "execution-plan-v1"
+}

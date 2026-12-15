@@ -1,0 +1,2 @@
+if any(tok == "sudo" for tok in argv_resolved):
+    raise CapabilityShapeError("Forbidden: 'sudo' in argv. Use needs_sudo=true metadata.")

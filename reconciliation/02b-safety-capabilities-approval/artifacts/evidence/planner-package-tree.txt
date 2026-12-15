@@ -1,0 +1,9 @@
+(1)(deck@steamdeck ai-agent)$ mkdir -p planner
+touch planner/__init__.py
+(deck@steamdeck ai-agent)$ ls -la planner
+# should show: __init__.py  cli.py  materialize_plan.py
+total 8
+drwxr-xr-x  2 deck deck 4096 Jan 31 07:43 .
+drwxr-xr-x 16 deck deck 4096 Jan 31 07:43 ..
+-rw-r--r--  1 deck deck    0 Jan 31 07:43 __init__.py
+(deck@steamdeck ai-agent)$ 

@@ -1,0 +1,6 @@
+    # Refuse to create plans from a registry that does not pass strict validation.
+    # This prevents "policy on paper only" drift.
+    code, msg = capreg.validate_files_strict()
+    if code != 0:
+        print(msg, file=sys.stderr)
+        return code

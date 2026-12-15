@@ -1,0 +1,57 @@
+(deck@steamdeck ai-agent)$ PYTHONPATH=. python -m planner.cli plan SYSTEM_INFO_COLLECT --dry-run
+PYTHONPATH=. python -m planner.cli plan SERVICE_RESTART_SYSTEMD --param service_name=ssh.service --dry-run
+Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 37, in _blake3_hex
+    from blake3 import blake3  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'blake3'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 310, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 297, in main
+    return cmd_plan_create(
+        args.capability_id,
+    ...<3 lines>...
+        force=args.force,
+    )
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 199, in cmd_plan_create
+    registry_hash = compute_registry_hash()
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 51, in compute_registry_hash
+    return _blake3_hex(raw)
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 39, in _blake3_hex
+    raise RuntimeError("Missing dependency: blake3. Install the 'blake3' Python package.") from e
+RuntimeError: Missing dependency: blake3. Install the 'blake3' Python package.
+Traceback (most recent call last):
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 37, in _blake3_hex
+    from blake3 import blake3  # type: ignore
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'blake3'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 310, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 297, in main
+    return cmd_plan_create(
+        args.capability_id,
+    ...<3 lines>...
+        force=args.force,
+    )
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 199, in cmd_plan_create
+    registry_hash = compute_registry_hash()
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 51, in compute_registry_hash
+    return _blake3_hex(raw)
+  File "/home/deck/ai-computer-diagnostician/ai-agent/planner/cli.py", line 39, in _blake3_hex
+    raise RuntimeError("Missing dependency: blake3. Install the 'blake3' Python package.") from e
+RuntimeError: Missing dependency: blake3. Install the 'blake3' Python package.
+(1)(deck@steamdeck ai-agent)$ 

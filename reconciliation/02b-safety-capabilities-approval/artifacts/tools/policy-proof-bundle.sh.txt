@@ -1,0 +1,78 @@
+set -euo pipefail
+
+echo "== CONTEXT =="
+pwd
+python -V
+echo
+
+echo "== RELEVANT TREE (depth 3) =="
+find . -maxdepth 3 -type f \( \
+  -path "./capabilities/*" -o \
+  -path "./planner/*" -o \
+  -path "./schemas/*" \
+\) -print | sort
+echo
+
+echo "== FILE HASHES (blake3 if available, else sha256) =="
+python - <<'PY'
+import hashlib, os, sys, json
+paths = [
+  "capabilities/registry.py",
+  "capabilities/capability_registry.json",
+  "capabilities/capability_registry.schema.json",
+  "planner/cli.py",
+  "planner/materialize_plan.py",
+]
+def h_bytes(b: bytes) -> str:
+  try:
+    from blake3 import blake3
+    return "blake3:" + blake3(b).hexdigest()
+  except Exception:
+    return "sha256:" + hashlib.sha256(b).hexdigest()
+
+for p in paths:
+  if os.path.exists(p):
+    b = open(p, "rb").read()
+    print(f"{p}  {h_bytes(b)}  bytes={len(b)}")
+  else:
+    print(f"{p}  MISSING")
+PY
+echo
+
+echo "== POLICY PROBES (grep) =="
+echo "-- occurrences of 'sudo' in registry json:"
+grep -n --color=never '"sudo"' -n capabilities/capability_registry.json || true
+echo
+echo "-- occurrences of 'sudo' in schema:"
+grep -n --color=never 'sudo' capabilities/capability_registry.schema.json || true
+echo
+echo "-- argv rules in schema (lines around 'argv'):"
+python - <<'PY'
+import json, itertools
+p="capabilities/capability_registry.schema.json"
+try:
+  sch=json.load(open(p,"r",encoding="utf-8"))
+except Exception as e:
+  print("schema load failed:", e); raise SystemExit(0)
+s=json.dumps(sch, indent=2)
+lines=s.splitlines()
+hits=[i for i,l in enumerate(lines) if '"argv"' in l]
+for i in hits[:8]:
+  lo=max(0,i-6); hi=min(len(lines), i+14)
+  print(f"\n--- context around line {i+1} ---")
+  for j in range(lo,hi):
+    print(f"{j+1:4d} {lines[j]}")
+PY
+echo
+
+echo "== VALIDATION RUNS =="
+echo "-- stdlib validate:"
+PYTHONPATH=. python -m capabilities.registry --validate || true
+echo
+echo "-- strict validate:"
+PYTHONPATH=. python -m capabilities.registry --validate-strict || true
+echo
+
+echo "== PLANNER IMPORT PROBE =="
+PYTHONPATH=. python -c "import planner.cli, planner.materialize_plan; print('planner import OK')"
+echo

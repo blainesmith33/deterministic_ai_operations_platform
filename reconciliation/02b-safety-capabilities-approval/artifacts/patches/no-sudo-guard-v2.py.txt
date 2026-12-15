@@ -1,0 +1,3 @@
+        # Schema invariant: never allow 'sudo' in argv; privilege is modeled via needs_sudo.
+        if any(tok == "sudo" for tok in argv_resolved):
+            raise CapabilityShapeError("Forbidden: 'sudo' in argv. Use needs_sudo=true metadata.")
